@@ -2975,8 +2975,8 @@ function renderStats() {
   host.innerHTML = `
     <div class="cs-backdrop" id="st-cs-backdrop"></div>
     <header class="stats-header">${STATS_BARS_ICON}<h1>Statistik</h1></header>
-    <div class="stats-scope cs-overlay" id="st-scope"></div>
     <div id="st-aret"></div>
+    <div class="stats-scope cs-overlay" id="st-scope"></div>
     <div id="st-body"></div>`;
   aretBanner($("st-aret"));
 
@@ -3236,6 +3236,13 @@ function aretsAr(idag) {
   return null;
 }
 
+// Hur raden överst i Statistik ser ut. REN funktion (testas): gul och iögonfallande
+// bara året ut, i januari en stillsam rad – berättelsen finns kvar men tar ingen plats.
+function aretBannerSort(idag) {
+  const m = (idag || new Date()).getMonth();
+  return m === 11 ? "gul" : m === 0 ? "stilla" : null;
+}
+
 // Hela årets siffror. REN funktion (testas i test/50-aret.test.mjs): recs är
 // passloggen redan filtrerad till profilen, amnen profilens ämnen.
 function aretsData(recs, amnen, srsMap, fsMap, ar) {
@@ -3392,7 +3399,9 @@ const ARET_ELD = '<svg viewBox="0 0 24 24" fill="none" stroke="#ff8a3d" stroke-w
 const ARET_KLOCKA = '<svg viewBox="0 0 24 24" fill="none" stroke="#f4c542" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
 
 let aretLaget = null;          // öppen berättelse: { ar, d, ids, i, namn, klar, bild }
-let aretVisadVidStart = false; // startvisningen prövas högst en gång per appstart
+let aretVisadVidStart = false;
+let aretFinger = null;      // var fingret sattes ner (svep i sidled)
+let aretSveptes = 0;        // när senaste svepet bläddrade // startvisningen prövas högst en gång per appstart
 
 function aretOrdtal(n) { return ARET_ORDTAL[n] || String(n); }
 function aretStapel(etikett, andel, varde, smal) {
@@ -3559,7 +3568,28 @@ function aretGa(steg) {
   st.i = ny;
   aretRita();
 }
+// Svep i sidled som komplement till knapparna. REN funktion (testas): -1 = bakåt,
+// 1 = framåt, 0 = inget svep. Kräver en tydlig rörelse i sidled, så att ett tryck
+// med lite darr eller ett drag uppåt/nedåt inte bläddrar.
+function aretSvep(dx, dy) {
+  if (Math.abs(dx) < 48 || Math.abs(dx) < Math.abs(dy) * 1.5) return 0;
+  return dx < 0 ? 1 : -1;
+}
+function aretTouchStart(ev) {
+  const t = ev.touches.length === 1 ? ev.touches[0] : null;
+  aretFinger = t ? { x: t.clientX, y: t.clientY } : null;
+}
+function aretTouchSlut(ev) {
+  const f = aretFinger, t = ev.changedTouches[0];
+  aretFinger = null;
+  if (!f || !t) return;
+  const steg = aretSvep(t.clientX - f.x, t.clientY - f.y);
+  if (!steg) return;
+  aretSveptes = Date.now();   // klicket som kan följa på svepet ska inte bläddra en gång till
+  aretGa(steg);
+}
 function aretKlick(ev) {
+  if (Date.now() - aretSveptes < 400) return;
   const b = ev.target.closest("[data-aret]");
   const vad = b ? b.dataset.aret : "nasta";   // tryck var som helst på ytan = nästa
   if (vad === "stang") aretStang();
@@ -3590,6 +3620,9 @@ function aretOppna(kalla) {
   rot.innerHTML = '<div class="aret-yta"><div class="aret-ram"></div></div>';
   document.body.appendChild(rot);
   rot.addEventListener("click", aretKlick);
+  rot.addEventListener("touchstart", aretTouchStart, { passive: true });
+  rot.addEventListener("touchend", aretTouchSlut, { passive: true });
+  rot.addEventListener("touchcancel", () => { aretFinger = null; }, { passive: true });
   document.addEventListener("keydown", aretTangent);
   window.addEventListener("resize", aretSkala);
   aretSkala();
@@ -3630,11 +3663,13 @@ function aretBanner(host) {
   host.innerHTML = "";
   const ar = aretPa() ? aretsAr() : null;
   if (!ar) return;
-  const d = aretNu(ar), lage = aretsLage(d);
+  const d = aretNu(ar), lage = aretsLage(d), sort = aretBannerSort();
   if (lage === "berattelse") {
-    host.innerHTML = `<button type="button" class="aret-banner" id="st-aret-btn"><span class="aret-banner-hog" aria-hidden="true"><i></i><i></i></span><span class="aret-banner-txt"><b>Året ${ar}</b><span>Se ditt år med Flippa</span></span>${ARET_PIL}</button>`;
+    host.innerHTML = sort === "gul"
+      ? `<button type="button" class="aret-banner" id="st-aret-btn"><span class="aret-banner-hog" aria-hidden="true"><i></i><i></i></span><span class="aret-banner-txt"><b>Året ${ar}</b><span>Se ditt år med Flippa</span></span>${ARET_PIL}</button>`
+      : `<button type="button" class="aret-banner-stilla" id="st-aret-btn"><span>Året ${ar} med Flippa</span>${ARET_PIL}</button>`;
     $("st-aret-btn").onclick = () => aretOppna("statistik");
-  } else if (lage === "rad") {
+  } else if (lage === "rad" && sort === "gul") {   // "i år" stämmer bara året ut
     host.innerHTML = `<p class="aret-banner-rad"><b>Året ${ar}.</b> Det blev ${d.dagar === 1 ? "en dag" : d.dagar + " dagar"} med Flippa i år. Fortsätt flippa, så har du ett helt år att se tillbaka på nästa december.</p>`;
   }
 }
@@ -8562,7 +8597,7 @@ function hfStartListening(resetTimer) {
 // =========================================================================
 //  PWA + start
 // =========================================================================
-const APP_VERSION = "v446";
+const APP_VERSION = "v447";
 const versionTag = $("version-tag"); // kan saknas om en gammal cachad index.html serveras
 let availableVersion = null; // version som ligger på servern, om den skiljer sig
 // Är appen sparad för offline? Går annars inte att veta förrän man står utan nät och

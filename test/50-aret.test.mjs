@@ -10,7 +10,7 @@ const SPRAKNAMN = { it: "Italienska", ro: "Rumänska", fr: "Franska" };
 const aret = sandlada(
   [
     ...["ARET_MIN_DAGAR", "ARET_SITTER_LADA", "ARET_PASS_TAK_MS", "ARET_MANADER", "ARET_MAN_KORT"].map((n) => konstant("app.js", n)),
-    ...["aretsAr", "aretsData", "aretsLage", "aretSidIds", "aretGenitiv", "aretDatum", "aretTal"].map((n) => funktion("app.js", n)),
+    ...["aretsAr", "aretBannerSort", "aretSvep", "aretsData", "aretsLage", "aretSidIds", "aretGenitiv", "aretDatum", "aretTal"].map((n) => funktion("app.js", n)),
   ],
   {
     // Som i appen: ämnets eget språk, annars en gissning på namnet
@@ -161,4 +161,26 @@ test("typsnittet finns i repot och i service workerns lista (offline)", () => {
     sant(existsSync(join(rot, fil)), `${fil} saknas i repot`);
     sant(las("sw.js").includes(`"./${fil}"`), `${fil} saknas i ASSETS i sw.js`);
   }
+});
+
+test("bannern i Statistik är gul bara året ut, stillsam i januari", () => {
+  lika(aret.aretBannerSort(new Date(2026, 11, 1)), "gul", "1 december");
+  lika(aret.aretBannerSort(new Date(2026, 11, 31)), "gul", "nyårsafton");
+  lika(aret.aretBannerSort(new Date(2027, 0, 1)), "stilla", "nyårsdagen");
+  lika(aret.aretBannerSort(new Date(2027, 0, 31)), "stilla", "31 januari");
+  lika(aret.aretBannerSort(new Date(2027, 1, 1)), null, "februari");
+});
+
+test("bannern ligger ovanför ämnesväljaren i Statistik", () => {
+  const src = las("app.js");
+  sant(src.indexOf('id="st-aret"') > 0 && src.indexOf('id="st-aret"') < src.indexOf('id="st-scope"'),
+    "annars ser året ut att gälla bara det valda ämnet");
+});
+
+test("svep i sidled bläddrar, men inte ett tryck eller ett drag på höjden", () => {
+  lika(aret.aretSvep(-80, 5), 1, "svep åt vänster → nästa");
+  lika(aret.aretSvep(80, -5), -1, "svep åt höger → tillbaka");
+  lika(aret.aretSvep(-12, 3), 0, "ett tryck med lite darr");
+  lika(aret.aretSvep(-60, 90), 0, "mest på höjden");
+  lika(aret.aretSvep(0, 0), 0, "stilla");
 });
