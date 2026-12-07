@@ -1326,6 +1326,9 @@ function boot() {
   // installerar appen.
   if (content.length || !currentUser) renderSubjects();
   else showStatus("Ansluter …");
+  // Året med Flippa: visa direkt ur cachen (funkar offline) – men inte när starten
+  // har ett annat ärende (återställning efter uppdatering, öppnad från en notis).
+  if (!pendingRestore && !pendingPushOpen) aretVidStart();
   updatePendingStatus();
 
   auth.signInAnonymously().catch((err) => {
@@ -1401,6 +1404,7 @@ function listenContent() {
     // Bränn inte flaggan på ett tomt svar: Firebase kan leverera en tom ögonblicksbild
     // före den riktiga, och då hade återställningen förbrukats utan att ha något att gå på.
     if (content.length) forstaSvaret = false;
+    if (!flyttad) aretVidStart();   // no-op om den redan visats ur cachen
   };
   contentQuery.on("value", contentHandler, (err) => {
     console.error(err);
@@ -2972,7 +2976,9 @@ function renderStats() {
     <div class="cs-backdrop" id="st-cs-backdrop"></div>
     <header class="stats-header">${STATS_BARS_ICON}<h1>Statistik</h1></header>
     <div class="stats-scope cs-overlay" id="st-scope"></div>
+    <div id="st-aret"></div>
     <div id="st-body"></div>`;
+  aretBanner($("st-aret"));
 
   const backdrop = $("st-cs-backdrop");
   const items = [{ value: "all", label: "Alla ämnen" }].concat(
@@ -3197,6 +3203,538 @@ function renderStats() {
   });
   renderKpis();
 }
+
+// ==== ÅRET MED FLIPPA (start) ================================================
+// Årssammanfattningen: en handfull skärmar man trycker sig igenom, öppen 1 dec–31 jan.
+// Visas i helskärm EN gång per profil och år vid start, och går sedan att öppna igen
+// från en rad överst i Statistik.
+//
+// Allt räknas ur det som redan finns på enheten (passloggen, SRS-lådorna och
+// förstagångsdatumen) – inget nytt loggas för berättelsens skull. Siffrorna följer
+// Statistik: "kort" är samma mått som KORT där. Enda avvikelsen är tiden, som kapas
+// per pass (se ARET_PASS_TAK_MS).
+//
+// Grinden: bara profilerna i ARET_PROFILER ser något alls. Töm inte listan för att
+// släppa på alla – byt aretPa() till "return true" och skriv Hjälp + changelog då.
+const ARET_PROFILER = ["tom"];
+function aretPa() { return ARET_PROFILER.includes(currentUser); }
+const ARET_MIN_DAGAR = 10;               // färre övade dagar än så → ingen berättelse, bara en rad i Statistik
+const ARET_SITTER_LADA = 5;              // låda 5 = ordet har klarat ett uppehåll på minst 8 dagar
+const ARET_PASS_TAK_MS = 30 * 60 * 1000; // ett pass som lämnats öppet ska inte bli timmar
+const ARET_SETT_KEY = "flippa-aret-sett-v1"; // profil → år som redan visats vid start
+const ARET_MANADER = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti", "september", "oktober", "november", "december"];
+const ARET_MAN_KORT = ["jan", "feb", "mar", "apr", "maj", "jun", "jul", "aug", "sep", "okt", "nov", "dec"];
+const ARET_VECKODAGAR = ["Söndagar", "Måndagar", "Tisdagar", "Onsdagar", "Torsdagar", "Fredagar", "Lördagar"];
+const ARET_ORDTAL = ["Noll", "Ett", "Två", "Tre", "Fyra", "Fem", "Sex", "Sju", "Åtta", "Nio", "Tio", "Elva", "Tolv"];
+
+// Vilket år berättelsen gäller just nu: december → innevarande, januari → förra.
+// Resten av året finns ingen berättelse (null).
+function aretsAr(idag) {
+  const d = idag || new Date();
+  if (d.getMonth() === 11) return d.getFullYear();
+  if (d.getMonth() === 0) return d.getFullYear() - 1;
+  return null;
+}
+
+// Hela årets siffror. REN funktion (testas i test/50-aret.test.mjs): recs är
+// passloggen redan filtrerad till profilen, amnen profilens ämnen.
+function aretsData(recs, amnen, srsMap, fsMap, ar) {
+  const pre = ar + "-";
+  const alla = (recs || []).filter((r) => r && typeof r.d === "string" && r.d.length === 10);
+  const lokal = (s) => { const [y, m, d] = s.split("-").map(Number); return new Date(y, m - 1, d, 12); };
+  const ymd = (dt) => dt.getFullYear() + "-" + String(dt.getMonth() + 1).padStart(2, "0") + "-" + String(dt.getDate()).padStart(2, "0");
+  const storst = (arr) => { let i = -1; arr.forEach((v, j) => { if (v > 0 && (i < 0 || v > arr[i])) i = j; }); return i < 0 ? null : i; };
+
+  // Språkgrupper. Passposten bär ämnets NAMN, inte dess id: slå upp ämnet på namnet
+  // och gruppera på språkkoden, så att två ämnen i samma språk blir ETT språk. Ämnen
+  // utan språk blir en egen grupp. Ett namn som varken finns kvar eller går att gissa
+  // (omdöpt eller raderat ämne) hoppas över här men räknas i totalerna.
+  const perNamn = new Map();
+  (amnen || []).forEach((s) => perNamn.set(String(s.name || "").trim().toLowerCase(), s));
+  const grupper = new Map();
+  const gruppFor = (namn, amne) => {
+    const rent = String(namn || "").trim();
+    if (!rent) return null;
+    const s = amne || perNamn.get(rent.toLowerCase());
+    const kod = String(subjectLang(s || { name: rent }) || "").split("-")[0].toLowerCase();
+    if (!kod && !s) return null;
+    const id = kod || "amne:" + rent.toLowerCase();
+    if (!grupper.has(id)) grupper.set(id, { id, namn: kod ? langLabel(kod) : rent, sprak: !!kod, kort: 0, nya: 0, forst: null });
+    return grupper.get(id);
+  };
+
+  const perDag = {}, timmar = new Array(24).fill(0), vdagar = new Array(7).fill(0), man = new Array(12).fill(0);
+  let pass = 0, kort = 0, svar = 0, ms = 0, forstaNagonsin = null;
+  alla.forEach((r) => {
+    const g = gruppFor(r.subject);
+    if (g && (!g.forst || r.d < g.forst)) g.forst = r.d;       // första passet NÅGONSIN, inte bara i år
+    if (!forstaNagonsin || r.d < forstaNagonsin) forstaNagonsin = r.d;
+    if (!r.d.startsWith(pre)) return;
+    const k = r.cards || 0;
+    pass++; kort += k; svar += r.reviews || 0;
+    ms += Math.min(Math.max(r.ms || 0, 0), ARET_PASS_TAK_MS);
+    perDag[r.d] = (perDag[r.d] || 0) + k;
+    if (r.ts) timmar[new Date(r.ts).getHours()]++;
+    const dt = lokal(r.d);
+    vdagar[dt.getDay()] += k;
+    man[dt.getMonth()] += k;
+    if (g) g.kort += k;
+  });
+  const datum = Object.keys(perDag).sort();
+
+  const toppDagar = datum.map((d) => ({ d, kort: perDag[d] }))
+    .sort((a, b) => b.kort - a.kort || (a.d < b.d ? -1 : 1)).slice(0, 3);
+
+  // Längsta sviten: flest dagar i rad. Lika långa → den första.
+  let svit = { n: 0, fran: null, till: null }, lop = 0, start = null;
+  datum.forEach((d, i) => {
+    const igar = i ? lokal(datum[i - 1]) : null;
+    if (igar) igar.setDate(igar.getDate() + 1);
+    if (igar && ymd(igar) === d) lop++; else { lop = 1; start = d; }
+    if (lop > svit.n) svit = { n: lop, fran: start, till: d };
+  });
+
+  // Nya ord: kort vars förstagångsdatum ligger i året. Varje ord räknas en gång, även
+  // om det står i två ämnen. Hur långt det hunnit = den BÄSTA av de två riktningarna.
+  const sedda = new Set();
+  const steg = { sitter: 0, pavag: 0, farska: 0 };
+  let nya = 0;
+  (amnen || []).forEach((s) => {
+    const g = gruppFor(s.name, s);
+    (s.lessons || []).forEach((l) => (l.cards || []).forEach((c) => {
+      const k = cardKeyOf(c);
+      if (sedda.has(k)) return;
+      sedda.add(k);
+      if (!String(fsMap[k] || "").startsWith(pre)) return;
+      nya++;
+      if (g) g.nya++;
+      const lada = Math.max((srsMap[srsKey(c, "f2b")] || {}).box || 0, (srsMap[srsKey(c, "b2f")] || {}).box || 0);
+      if (lada >= ARET_SITTER_LADA) steg.sitter++; else if (lada >= 2) steg.pavag++; else steg.farska++;
+    }));
+  });
+
+  const medKort = [...grupper.values()].filter((g) => g.kort > 0)
+    .sort((a, b) => b.kort - a.kort || (a.namn < b.namn ? -1 : 1));
+  const gruppSumma = medKort.reduce((a, g) => a + g.kort, 0);
+  const sprak = medKort.map((g) => ({ id: g.id, namn: g.namn, sprak: g.sprak, kort: g.kort, andel: g.kort / gruppSumma, nya: g.nya }));
+
+  // Årets nykomling: språket man började med senast – men bara om det faktiskt kom
+  // till under året, minst en månad efter att man började med Flippa över huvud taget.
+  let nykomling = null;
+  if (medKort.length >= 2) {
+    const sist = medKort.reduce((a, g) => (g.forst > a.forst ? g : a));
+    const efter = Math.round((lokal(sist.forst) - lokal(forstaNagonsin)) / 86400000);
+    if (sist.forst.startsWith(pre) && efter >= 30) nykomling = { namn: sist.namn, d: sist.forst };
+  }
+
+  // Månad för månad, från första till sista månaden med kort (luckor däremellan står kvar som 0)
+  const forstaM = man.findIndex((k) => k > 0);
+  let sistaM = -1;
+  man.forEach((k, m) => { if (k > 0) sistaM = m; });
+  const manader = forstaM < 0 ? [] : man.map((k, m) => ({ m, kort: k })).slice(forstaM, sistaM + 1);
+
+  return {
+    ar, dagar: datum.length, pass, kort, svar, minuter: Math.round(ms / 60000),
+    fran: datum[0] || null, till: datum[datum.length - 1] || null,
+    toppDagar, svit, timme: storst(timmar), veckodag: storst(vdagar),
+    sprak, nykomling, nya, steg, manader,
+  };
+}
+
+// Vad profilen ska få se: hela berättelsen, bara en rad i Statistik, eller ingenting.
+function aretsLage(d) {
+  if (!d || !d.dagar) return null;
+  return d.dagar >= ARET_MIN_DAGAR ? "berattelse" : "rad";
+}
+
+// Vilka skärmar som ingår. De flesta har ETT språk: då byts språkskärmen mot en
+// månadsskärm, och utan nya ord faller den skärmen bort.
+function aretSidIds(d) {
+  const ids = ["start"];
+  if (d.nya > 0) ids.push("nya");
+  ids.push("dagen");
+  if (d.sprak.length >= 2) ids.push("spraken");
+  else if (d.manader.length >= 2) ids.push("manaden");
+  ids.push("summering");
+  return ids;
+}
+
+function aretGenitiv(namn) {
+  return /[sxz]$/i.test(namn) ? namn : namn + "s";
+}
+
+// "2026-08-14" → "14 augusti" (kort: "14 aug"). Skrivs för hand: toLocaleDateString
+// ger olika resultat beroende på enhetens språkinställning.
+function aretDatum(s, kort) {
+  const [, m, d] = String(s).split("-").map(Number);
+  return d + " " + (kort ? ARET_MAN_KORT : ARET_MANADER)[m - 1];
+}
+
+// 1840 → "1 840" med hårt mellanslag, så talet aldrig bryts över två rader
+function aretTal(n) {
+  return String(Math.round(n || 0)).replace(/\B(?=(\d{3})+(?!\d))/g, " ");
+}
+
+function aretNu(ar) {
+  return aretsData(
+    getStats().filter((r) => r && r.user === currentUser),
+    content.filter((s) => s.owner === currentUser),
+    srs, loadFirstStudied(), ar);
+}
+
+// ---- Skärmarna -------------------------------------------------------------
+const ARET_B = 390;       // skärmarna är ritade 390 px breda och skalas till enheten
+const ARET_MIN_H = 800;   // … och behöver minst så här mycket höjd (lägre skärm → mindre skala)
+const ARET_KRYSS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6L6 18"/></svg>';
+const ARET_PIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg>';
+const ARET_DELA_IKON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>';
+const ARET_ELD = '<svg viewBox="0 0 24 24" fill="none" stroke="#ff8a3d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c1 3 4 5 4 9a4 4 0 0 1-8 0c0-1.5.5-2.5 1.5-3.5C10 10 12 8 12 3z"/><path d="M6.5 14a5.5 5.5 0 0 0 11 0"/></svg>';
+const ARET_KLOCKA = '<svg viewBox="0 0 24 24" fill="none" stroke="#f4c542" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
+
+let aretLaget = null;          // öppen berättelse: { ar, d, ids, i, namn, klar, bild }
+let aretVisadVidStart = false; // startvisningen prövas högst en gång per appstart
+
+function aretOrdtal(n) { return ARET_ORDTAL[n] || String(n); }
+function aretStapel(etikett, andel, varde, smal) {
+  const b = Math.max(2, Math.round(andel * 100));
+  return `<div class="aret-stapel${smal ? " smal" : ""}"><span class="aret-st-namn">${esc(etikett)}</span><span class="aret-st-spar"><i class="aret-fyll" style="width:${b}%"></i></span><span class="aret-st-tal">${esc(varde)}</span></div>`;
+}
+
+function aretSidHtml(id, d, namn) {
+  const t = aretTal;
+  const allaSprak = d.sprak.every((g) => g.sprak);
+  if (id === "start") {
+    // Flippa började föra statistik 17 juni 2026: den som var med då ska inte tro att
+    // våren saknas av misstag. Andra får bara veta varifrån deras eget år räknas.
+    let fran = "";
+    if (d.fran && d.ar === 2026 && d.fran <= "2026-06-30") fran = `Räknat från ${aretDatum(d.fran)}, då Flippa började föra statistik.`;
+    else if (d.fran && d.fran > d.ar + "-01-07") fran = `Räknat från ${aretDatum(d.fran)}, din första dag med Flippa i år.`;
+    return `
+      <div class="aret-hog" aria-hidden="true">
+        <div class="aret-hk aret-hk1"></div><div class="aret-hk aret-hk2"></div>
+        <div class="aret-hk aret-hk3"><span>året som gick</span><b>${d.ar}</b></div>
+      </div>
+      <h1 class="aret-h1">Ditt år<br>med Flippa</h1>
+      <p class="aret-ingress">${namn ? esc(namn) + ", du" : "Du"} har flippat en hel del i år. Här är det som stack ut.</p>
+      ${fran ? `<p class="aret-fin">${fran}</p>` : ""}`;
+  }
+  if (id === "nya") {
+    let par = "";
+    if (d.steg.sitter > 0) par = `<div class="aret-par"><b>${t(d.steg.sitter)}</b><span>av dem sitter redan.</span></div>`;
+    else if (d.steg.pavag > 0) par = `<div class="aret-par"><b>${t(d.steg.pavag)}</b><span>av dem är på god väg.</span></div>`;
+    let rader = "";
+    const medNya = d.sprak.filter((g) => g.nya > 0).sort((a, b) => b.nya - a.nya);
+    if (d.sprak.length >= 2 && medNya.length >= 2) {
+      // Flera språk: vilka de nya orden hör till. Högst fem rader, resten slås ihop.
+      const visa = medNya.length > 5 ? medNya.slice(0, 4) : medNya;
+      const rest = medNya.slice(visa.length);
+      rader = visa.map((g) => `<div><span>${esc(g.namn)}</span><span>${t(g.nya)}</span></div>`).join("");
+      if (rest.length) rader += `<div><span>${aretOrdtal(rest.length)} ${allaSprak ? "språk" : "ämnen"} till</span><span>${t(rest.reduce((a, g) => a + g.nya, 0))}</span></div>`;
+    } else {
+      // Ett språk: visa i stället hur långt orden hunnit
+      if (d.steg.sitter > 0 && d.steg.pavag > 0) rader += `<div><span>På god väg</span><span>${t(d.steg.pavag)}</span></div>`;
+      if (d.steg.farska > 0) rader += `<div><span>Nyss påbörjade</span><span>${t(d.steg.farska)}</span></div>`;
+    }
+    return `
+      <p class="aret-over">Nya ord i år</p>
+      <h1 class="aret-stor" data-pass>${t(d.nya)}</h1>
+      <p class="aret-under">ord du aldrig hade flippat förut</p>
+      ${par}
+      ${rader ? `<div class="aret-lista">${rader}</div>` : ""}`;
+  }
+  if (id === "dagen") {
+    const topp = d.toppDagar[0];
+    const staplar = d.toppDagar.length >= 2
+      ? `<div class="aret-block"><p class="aret-blockrub">Dagarna med flest kort</p>${d.toppDagar.map((x) => aretStapel(aretDatum(x.d, true), x.kort / topp.kort, t(x.kort))).join("")}</div>`
+      : "";
+    const svit = d.svit.n >= 2
+      ? `<div class="aret-ruta">${ARET_ELD}<div><b>${t(d.svit.n)} dagar i rad</b><span>Längsta sviten, ${aretDatum(d.svit.fran)} till ${aretDatum(d.svit.till)}</span></div></div>`
+      : "";
+    const vana = d.timme != null
+      ? `<div class="aret-ruta">${ARET_KLOCKA}<div><b>Oftast vid ${d.timme}-tiden</b>${d.veckodag != null ? `<span>${ARET_VECKODAGAR[d.veckodag]} är din flitigaste dag</span>` : ""}</div></div>`
+      : "";
+    return `
+      <p class="aret-over">Dagen du flippade mest</p>
+      <h1 class="aret-datum" data-pass>${aretDatum(topp.d)}</h1>
+      <div class="aret-par"><b>${t(topp.kort)}</b><span>kort på en enda dag</span></div>
+      ${staplar}
+      <div class="aret-rutor">${svit}${vana}</div>`;
+  }
+  if (id === "spraken") {
+    const visa = d.sprak.length > 5 ? d.sprak.slice(0, 4) : d.sprak;
+    const rest = d.sprak.slice(visa.length);
+    const pct = (a) => (a < 0.005 ? "<1" : Math.round(a * 100)) + " %";
+    const rader = visa.map((g) => `<div class="aret-andel"><div><span>${esc(g.namn)}</span><span>${pct(g.andel)}</span></div><span class="aret-st-spar"><i class="aret-fyll" style="width:${Math.max(2, Math.round(g.andel * 100))}%"></i></span></div>`).join("");
+    const till = rest.length ? `<p class="aret-till"><b>${aretOrdtal(rest.length)} till</b> · ${esc(rest.map((g) => g.namn.toLowerCase()).join(", "))}</p>` : "";
+    const ny = d.nykomling ? `<p class="aret-rad-text">Årets nykomling: ${esc(d.nykomling.namn.toLowerCase())}, sedan ${ARET_MANADER[Number(d.nykomling.d.slice(5, 7)) - 1]}.</p>` : "";
+    return `
+      <p class="aret-over">Du nöjde dig inte med ett</p>
+      <div class="aret-antal"><b>${d.sprak.length}</b><h1>${allaSprak ? "språk" : "ämnen"}<br>i år</h1></div>
+      <div class="aret-andelar">${rader}${till}</div>
+      ${ny}`;
+  }
+  if (id === "manaden") {
+    const basta = d.manader.reduce((a, x) => (x.kort > a.kort ? x : a));
+    const namnet = ARET_MANADER[basta.m];
+    const smal = d.manader.length > 8;
+    const g = d.sprak[0];
+    const slut = !g ? "" : g.sprak ? `Ett språk, hela vägen: ${esc(g.namn.toLowerCase())}.` : `Allt i ${esc(g.namn)}.`;
+    return `
+      <p class="aret-over">Din flitigaste månad</p>
+      <h1 class="aret-datum" data-pass>${namnet.charAt(0).toUpperCase() + namnet.slice(1)}</h1>
+      <div class="aret-par"><b>${t(basta.kort)}</b><span>kort den månaden</span></div>
+      <div class="aret-block"><p class="aret-blockrub">Månad för månad</p>${d.manader.map((x) => aretStapel(ARET_MAN_KORT[x.m], x.kort / basta.kort, t(x.kort), smal)).join("")}</div>
+      ${slut ? `<p class="aret-rad-text">${slut}</p>` : ""}`;
+  }
+  // summering
+  const tid = d.minuter >= 120 ? [t(d.minuter / 60), "timmar"] : [t(d.minuter), d.minuter === 1 ? "minut" : "minuter"];
+  const fjarde = d.sprak.length >= 2 ? [d.sprak.length, allaSprak ? "språk" : "ämnen"] : [t(d.pass), "pass"];
+  return `
+    <p class="aret-over aret-over-sum">Så blev ditt ${d.ar}</p>
+    <h1 class="aret-h1 aret-h1-sum" data-pass>Vilket år${namn ? ", " + esc(namn) : ""}.</h1>
+    <div class="aret-nyckel">
+      <div class="aret-bricka"><b style="color:#ff8a3d">${t(d.dagar)}</b><span>dagar med Flippa</span></div>
+      <div class="aret-bricka"><b style="color:#5b8cff">${t(d.kort)}</b><span>flippade kort</span></div>
+      <div class="aret-bricka"><b style="color:#5bbf72">${tid[0]}</b><span>${tid[1]}</span></div>
+      <div class="aret-bricka"><b>${fjarde[0]}</b><span>${fjarde[1]}</span></div>
+    </div>
+    ${d.nya > 0 ? `<div class="aret-bricka aret-bricka-bred"><span>Nya ord</span><b>${t(d.nya)}${d.steg.sitter > 0 ? ` <em>· ${t(d.steg.sitter)} sitter redan</em>` : ""}</b></div>` : ""}
+    ${d.svit.n >= 2 ? `<div class="aret-bricka aret-bricka-gul"><b>${t(d.svit.n)} dagar i rad</b><span>Din längsta svit. Slå den nästa år.</span></div>` : ""}
+    <div class="aret-slut">
+      <button type="button" class="aret-dela" data-aret="dela">${ARET_DELA_IKON}Dela året</button>
+      <button type="button" class="aret-om" data-aret="om">Börja om</button>
+    </div>`;
+}
+
+function aretRita() {
+  const st = aretLaget, rot = $("aret");
+  if (!st || !rot) return;
+  const id = st.ids[st.i], sist = st.i === st.ids.length - 1;
+  rot.dataset.sida = id;
+  const seg = st.ids.map((_, j) => `<i${j <= st.i ? ' class="pa"' : ""}></i>`).join("");
+  const fot = sist ? "" : `<div class="aret-fot">${st.i === 0
+    ? '<span class="aret-tips">Tryck för att börja</span>'
+    : '<button type="button" class="aret-bak" data-aret="bak">Tillbaka</button>'}<button type="button" class="aret-nasta" data-aret="nasta" aria-label="Nästa">${ARET_PIL}</button></div>`;
+  rot.querySelector(".aret-ram").innerHTML = `
+    <div class="aret-seg" aria-hidden="true">${seg}</div>
+    <div class="aret-topp"><span>Flippa · Året ${st.ar}</span><button type="button" class="aret-x" data-aret="stang" aria-label="Stäng">${ARET_KRYSS}</button></div>
+    <div class="aret-kropp">${aretSidHtml(id, st.d, st.namn)}</div>${fot}`;
+  aretPassaIn();
+  if (sist) {
+    if (!st.klar) { st.klar = true; track("aret/klar"); }
+    // Rita delningsbilden i förväg: navigator.share måste anropas direkt i trycket,
+    // och hinner inte vänta på en canvas som ritas först då.
+    if (!st.bild) st.bild = aretRitaBild(st.d, st.namn).catch((err) => { console.error(err); return null; });
+  }
+}
+
+// Stora tal och datum får aldrig brytas eller sticka ut: krymp tills de ryms på raden.
+function aretPassaIn() {
+  const rot = $("aret");
+  if (!rot) return;
+  rot.querySelectorAll("[data-pass]").forEach((el) => {
+    el.style.fontSize = "";
+    let px = parseFloat(getComputedStyle(el).fontSize);
+    for (let n = 0; n < 30 && el.scrollWidth > el.clientWidth + 1 && px > 22; n++) { px *= 0.95; el.style.fontSize = px.toFixed(1) + "px"; }
+  });
+}
+
+// Skala den 390 px breda ritningen så den fyller skärmen utan att något hamnar utanför.
+function aretSkala() {
+  const rot = $("aret");
+  if (!rot) return;
+  const yta = rot.querySelector(".aret-yta"), ram = rot.querySelector(".aret-ram");
+  const b = yta.clientWidth, h = yta.clientHeight;
+  if (!b || !h) return;
+  const k = Math.min(b / ARET_B, h / ARET_MIN_H, 1.3);
+  ram.style.height = Math.round(h / k) + "px";
+  ram.style.transform = `scale(${k.toFixed(4)})`;
+}
+
+function aretGa(steg) {
+  const st = aretLaget;
+  if (!st) return;
+  const ny = Math.max(0, Math.min(st.ids.length - 1, st.i + steg));
+  if (ny === st.i) return;
+  st.i = ny;
+  aretRita();
+}
+function aretKlick(ev) {
+  const b = ev.target.closest("[data-aret]");
+  const vad = b ? b.dataset.aret : "nasta";   // tryck var som helst på ytan = nästa
+  if (vad === "stang") aretStang();
+  else if (vad === "bak") aretGa(-1);
+  else if (vad === "om") aretGa(-99);
+  else if (vad === "dela") aretDela();
+  else aretGa(1);
+}
+function aretTangent(ev) {
+  if (ev.key === "Escape") aretStang();
+  else if (ev.key === "ArrowRight" || ev.key === " ") { ev.preventDefault(); aretGa(1); }
+  else if (ev.key === "ArrowLeft") aretGa(-1);
+}
+
+function aretOppna(kalla) {
+  const ar = aretsAr();
+  if (!ar || $("aret")) return false;
+  const d = aretNu(ar);
+  if (aretsLage(d) !== "berattelse") return false;
+  const namn = currentUser && currentUser !== "guest" ? userName(currentUser).split(" ")[0] : "";
+  aretLaget = { ar, d, ids: aretSidIds(d), i: 0, namn, klar: false, bild: null };
+  const rot = document.createElement("div");
+  rot.id = "aret";
+  rot.className = "aret";
+  rot.setAttribute("role", "dialog");
+  rot.setAttribute("aria-modal", "true");
+  rot.setAttribute("aria-label", "Året med Flippa");
+  rot.innerHTML = '<div class="aret-yta"><div class="aret-ram"></div></div>';
+  document.body.appendChild(rot);
+  rot.addEventListener("click", aretKlick);
+  document.addEventListener("keydown", aretTangent);
+  window.addEventListener("resize", aretSkala);
+  aretSkala();
+  aretRita();
+  // Måtten ovan togs kanske med reservtypsnittet – mät om när det riktiga är inläst.
+  if (document.fonts && document.fonts.load) {
+    document.fonts.load('800 40px "Bricolage Grotesque"').then(aretPassaIn, () => {});
+  }
+  track("aret/oppnad/" + kalla);
+  return true;
+}
+function aretStang() {
+  const rot = $("aret");
+  if (rot) rot.remove();
+  document.removeEventListener("keydown", aretTangent);
+  window.removeEventListener("resize", aretSkala);
+  aretLaget = null;
+}
+
+// Helskärm vid start, en gång per profil och år. Anropas både när cachat innehåll
+// ritats och när databasen svarat; den som hinner först vinner.
+function aretVidStart() {
+  if (aretVisadVidStart || !aretPa() || !content.length) return;
+  const ar = aretsAr();
+  if (!ar) return;
+  aretVisadVidStart = true;
+  const sett = loadLS(ARET_SETT_KEY);
+  if (sett[currentUser] === ar) return;
+  if (!aretOppna("start")) return;       // under tröskeln: ingen berättelse, inget att bocka av
+  sett[currentUser] = ar;
+  lsSet(ARET_SETT_KEY, JSON.stringify(sett));
+}
+
+// Raden överst i Statistik: vägen tillbaka till berättelsen – eller, under tröskeln,
+// en stillsam rad om att det finns något att se fram emot.
+function aretBanner(host) {
+  if (!host) return;
+  host.innerHTML = "";
+  const ar = aretPa() ? aretsAr() : null;
+  if (!ar) return;
+  const d = aretNu(ar), lage = aretsLage(d);
+  if (lage === "berattelse") {
+    host.innerHTML = `<button type="button" class="aret-banner" id="st-aret-btn"><span class="aret-banner-hog" aria-hidden="true"><i></i><i></i></span><span class="aret-banner-txt"><b>Året ${ar}</b><span>Se ditt år med Flippa</span></span>${ARET_PIL}</button>`;
+    $("st-aret-btn").onclick = () => aretOppna("statistik");
+  } else if (lage === "rad") {
+    host.innerHTML = `<p class="aret-banner-rad"><b>Året ${ar}.</b> Det blev ${d.dagar === 1 ? "en dag" : d.dagar + " dagar"} med Flippa i år. Fortsätt flippa, så har du ett helt år att se tillbaka på nästa december.</p>`;
+  }
+}
+
+// ---- Delningsbilden ----------------------------------------------------------
+// 1080 × 1350 (4:5), ritad på canvas så att den kan delas som en vanlig bildfil.
+// Bara bilden delas – ingen länk och ingen text följer med.
+async function aretRitaBild(d, namn) {
+  const F = '"Bricolage Grotesque", system-ui, -apple-system, sans-serif';
+  if (document.fonts && document.fonts.load) {
+    try { await Promise.all([document.fonts.load('800 48px "Bricolage Grotesque"'), document.fonts.load('500 48px "Bricolage Grotesque"')]); } catch (_) {}
+  }
+  const B = 1080, H = 1350, M = 80;
+  const c = document.createElement("canvas");
+  c.width = B; c.height = H;
+  const x = c.getContext("2d");
+  const font = (vikt, px, spar) => { x.font = `${vikt} ${px}px ${F}`; try { x.letterSpacing = (spar || 0) + "px"; } catch (_) {} };
+  const text = (s, vikt, px, farg, tx, ty, just, spar) => { font(vikt, px, spar); x.fillStyle = farg; x.textAlign = just || "left"; x.fillText(s, tx, ty); };
+  const rundad = (bx, by, bw, bh, r) => {
+    x.beginPath();
+    x.moveTo(bx + r, by);
+    x.arcTo(bx + bw, by, bx + bw, by + bh, r);
+    x.arcTo(bx + bw, by + bh, bx, by + bh, r);
+    x.arcTo(bx, by + bh, bx, by, r);
+    x.arcTo(bx, by, bx + bw, by, r);
+    x.closePath();
+    x.fill();
+  };
+  x.fillStyle = "#0d1426";
+  x.fillRect(0, 0, B, H);
+  x.textBaseline = "alphabetic";
+
+  text("Flippa", 800, 48, "#f2f4f8", M, 124);
+  text(namn ? `${aretGenitiv(namn)} ${d.ar}` : String(d.ar), 500, 32, "#9aa3b2", B - M, 120, "right");
+  text("Mitt år med Flippa", 800, 80, "#f2f4f8", M, 290, "left", -2);
+
+  // Kortbunten: ett blått kort snett bakom ett gult, med årets största tal på
+  const kx = M, ky = 380, kb = B - 2 * M, kh = 500;
+  const stort = d.nya > 0 ? [aretTal(d.nya), d.nya === 1 ? "nytt ord" : "nya ord"] : [aretTal(d.kort), "kort"];
+  x.save();
+  x.translate(kx + kb / 2, ky + kh / 2);
+  x.rotate(3 * Math.PI / 180);
+  x.fillStyle = "#5b8cff";
+  rundad(-kb / 2, -kh / 2, kb, kh, 48);
+  x.rotate(-4.5 * Math.PI / 180);
+  x.fillStyle = "#f4c542";
+  rundad(-kb / 2, -kh / 2, kb, kh, 48);
+  let px = 256;
+  const bredd = () => { font(800, px, -6); const a = x.measureText(stort[0]).width; font(800, 52, 0); return [a, x.measureText(stort[1]).width]; };
+  let [bt, be] = bredd();
+  while (bt + 28 + be > kb - 120 && px > 96) { px -= 8; [bt, be] = bredd(); }
+  const vx = -(bt + 28 + be) / 2, vy = px * 0.36;
+  text(stort[0], 800, px, "#0d1426", vx, vy, "left", -6);
+  text(stort[1], 800, 52, "#0d1426", vx + bt + 28, vy);
+  x.restore();
+
+  // Tre nyckeltal
+  const tre = [[aretTal(d.dagar), "dagar med Flippa", "#ff8a3d"]];
+  tre.push(d.sprak.length >= 2
+    ? [String(d.sprak.length), d.sprak.every((g) => g.sprak) ? "språk" : "ämnen", "#5b8cff"]
+    : [aretTal(d.pass), "pass", "#5b8cff"]);
+  tre.push(d.svit.n >= 2
+    ? [aretTal(d.svit.n), "dagar i rad", "#5bbf72"]
+    : [aretTal(d.kort), "flippade kort", "#5bbf72"]);
+  const kol = (B - 2 * M - 2 * 24) / 3;
+  tre.forEach((r, i) => {
+    const tx = M + i * (kol + 24);
+    text(r[0], 800, 96, r[2], tx, 1058, "left", -2);
+    text(r[1], 500, 32, "#9aa3b2", tx, 1110);
+  });
+
+  if (d.fran && d.till) text(`${aretDatum(d.fran)} till ${aretDatum(d.till)}`, 500, 28, "#9aa3b2", M, H - M);
+  text("flippa.tomairaksinen.se", 500, 28, "#9aa3b2", B - M, H - M, "right");
+
+  return new Promise((klar) => c.toBlob(klar, "image/png"));
+}
+
+async function aretDela() {
+  const st = aretLaget;
+  if (!st) return;
+  const blob = await (st.bild || (st.bild = aretRitaBild(st.d, st.namn).catch(() => null)));
+  if (!blob) { toast("Bilden gick inte att skapa", 2600, "error"); return; }
+  const fil = new File([blob], `flippa-${st.ar}.png`, { type: "image/png" });
+  if (navigator.canShare && navigator.canShare({ files: [fil] })) {
+    // Avbryter man delningsbladet kastar share() – det är inget fel och ingen delning.
+    try { await navigator.share({ files: [fil] }); track("aret/delad"); } catch (_) {}
+    return;
+  }
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = fil.name;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
+  toast("Bilden är sparad");
+  track("aret/delad");
+}
+// ==== ÅRET MED FLIPPA (slut) =================================================
 
 function beginSession({ queue, dirMode, label, note, kind, lessonId, forced, continueLimit }) {
   commitSessionStats(); // logga ev. tidigare (avbrutet) pass innan nytt startar
@@ -8024,7 +8562,7 @@ function hfStartListening(resetTimer) {
 // =========================================================================
 //  PWA + start
 // =========================================================================
-const APP_VERSION = "v445";
+const APP_VERSION = "v446";
 const versionTag = $("version-tag"); // kan saknas om en gammal cachad index.html serveras
 let availableVersion = null; // version som ligger på servern, om den skiljer sig
 // Är appen sparad för offline? Går annars inte att veta förrän man står utan nät och

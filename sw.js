@@ -1,4 +1,4 @@
-const CACHE = "flashcards-v445";
+const CACHE = "flashcards-v446";
 // Uttalsfilerna ändras inte mellan versioner och ska inte hämtas om vid varje deploy →
 // egen cache som överlever versionsbytet. Den fylls på när ett ord spelas första gången,
 // så lektioner man kört fungerar sedan offline.
@@ -20,6 +20,7 @@ const ASSETS = [
   "./icon-192.png",
   "./icon-512.png",
   "./mall.csv",                 // hjälpens CSV-mall – liten, och länken ska funka offline
+  "./fonts/bricolage-grotesque-latin.woff2",  // Året med Flippa – ska se rätt ut även utan nät
   "https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js",
   "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth-compat.js",
   "https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js",
