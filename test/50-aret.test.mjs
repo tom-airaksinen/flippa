@@ -184,3 +184,39 @@ test("svep i sidled bläddrar, men inte ett tryck eller ett drag på höjden", (
   lika(aret.aretSvep(-60, 90), 0, "mest på höjden");
   lika(aret.aretSvep(0, 0), 0, "stilla");
 });
+
+test("Dela året visar bilden först – delningen sker från förhandsvisningen", () => {
+  const anrop = [];
+  const spion = (namn) => (...a) => anrop.push(a.length ? `${namn}(${a.join(",")})` : namn);
+  const { aretKlick } = sandlada([funktion("app.js", "aretKlick")], {
+    aretSveptes: 0,
+    aretStang: spion("stang"), aretGa: spion("ga"), aretDela: spion("dela"),
+    aretVisaBild: spion("visaBild"), aretStangBild: spion("stangBild"),
+  });
+  const tryck = (vad) => { anrop.length = 0; aretKlick({ target: { closest: () => (vad ? { dataset: { aret: vad } } : null) } }); return anrop.join(" "); };
+  lika(tryck("dela"), "visaBild", "Dela året öppnar förhandsvisningen, delar inte direkt");
+  lika(tryck("skicka"), "dela", "knappen i förhandsvisningen delar");
+  lika(tryck("bildstang"), "stangBild", "Tillbaka och tryck utanför stänger förhandsvisningen");
+  lika(tryck("bild"), "", "tryck på själva bilden bläddrar inte");
+  lika(tryck(null), "ga(1)", "tryck på ytan i berättelsen = nästa");
+  lika(tryck("om"), "ga(-99)", "Börja om");
+});
+
+test("släppt för alla profiler", () => {
+  const { aretPa } = sandlada([konstant("app.js", "ARET_PROFILER"), funktion("app.js", "aretPa")], { currentUser: "lucas" });
+  sant(aretPa(), "en annan profil än Tom ska också se året");
+});
+
+test("trasig data stoppar varken starten eller Statistik", () => {
+  // Skräp som kan ligga i en gammal enhet: poster utan datum, ämnen utan lektioner, kort utan text
+  const skrap = [null, {}, { d: "2026-12-01" }, { d: "2026-13-45", ts: "x", cards: "många", ms: null, subject: 7 }, { d: "2026-12-02", ts: Date.now(), cards: 3, ms: 1000, subject: "Tomt" }];
+  const amnen = [{ name: "Tomt" }, { name: "Halvt", lang: "it-IT", lessons: [null, {}, { cards: [null, {}, { front: "x" }] }] }];
+  const ut = aret.aretsData(skrap, amnen, {}, {}, 2026);
+  sant(ut && typeof ut.dagar === "number", "aretsData ska ge ett svar, inte kasta");
+  lika(ut.kort, 3, "bara den hela posten har kort – skräpet får inte bli text i summan");
+  aret.aretsLage(ut); aret.aretSidIds(ut);
+  const src = las("app.js");
+  for (const namn of ["aretVidStart", "aretBanner"]) {
+    sant(funktion("app.js", namn).includes("catch (e)"), `${namn} ska fånga fel – den körs för alla profiler`);
+  }
+});

@@ -10,6 +10,9 @@
    type: "new" | "improved" | "fixed"   ·   hi: true = höjdpunkt (visas i "Vad är nytt")
    ico/desc används bara för höjdpunkter (kort-vyn). */
 const CHANGELOG = [
+  { date: "7 december 2026", ver: "v448", items: [
+    { t: "Nytt: Året med Flippa – ditt år i fem skärmar, med nya ord, dagen du flippade mest och längsta sviten. Visas när du öppnar appen i december och finns sedan överst i Statistik", type: "new", hi: true, ico: "🎉", desc: "Se tillbaka på ditt år med Flippa, och dela en bild av det." },
+  ] },
   { date: "25 november 2026", ver: "v444", items: [
     { t: "Det ukrainska paketet fyller inte längre i minnesregeln åt dig – den är din egen.", type: "fixed" },
   ] },

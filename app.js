@@ -3214,10 +3214,10 @@ function renderStats() {
 // Statistik: "kort" är samma mått som KORT där. Enda avvikelsen är tiden, som kapas
 // per pass (se ARET_PASS_TAK_MS).
 //
-// Grinden: bara profilerna i ARET_PROFILER ser något alls. Töm inte listan för att
-// släppa på alla – byt aretPa() till "return true" och skriv Hjälp + changelog då.
-const ARET_PROFILER = ["tom"];
-function aretPa() { return ARET_PROFILER.includes(currentUser); }
+// Grinden: null = alla profiler (släppt 2026-12-07). En lista med profil-id
+// begränsar till just dem, om något behöver provas på ett konto först.
+const ARET_PROFILER = null;
+function aretPa() { return !ARET_PROFILER || ARET_PROFILER.includes(currentUser); }
 const ARET_MIN_DAGAR = 10;               // färre övade dagar än så → ingen berättelse, bara en rad i Statistik
 const ARET_SITTER_LADA = 5;              // låda 5 = ordet har klarat ett uppehåll på minst 8 dagar
 const ARET_PASS_TAK_MS = 30 * 60 * 1000; // ett pass som lämnats öppet ska inte bli timmar
@@ -3257,7 +3257,8 @@ function aretsData(recs, amnen, srsMap, fsMap, ar) {
   // utan språk blir en egen grupp. Ett namn som varken finns kvar eller går att gissa
   // (omdöpt eller raderat ämne) hoppas över här men räknas i totalerna.
   const perNamn = new Map();
-  (amnen || []).forEach((s) => perNamn.set(String(s.name || "").trim().toLowerCase(), s));
+  amnen = (amnen || []).filter(Boolean);
+  amnen.forEach((s) => perNamn.set(String(s.name || "").trim().toLowerCase(), s));
   const grupper = new Map();
   const gruppFor = (namn, amne) => {
     const rent = String(namn || "").trim();
@@ -3277,11 +3278,12 @@ function aretsData(recs, amnen, srsMap, fsMap, ar) {
     if (g && (!g.forst || r.d < g.forst)) g.forst = r.d;       // första passet NÅGONSIN, inte bara i år
     if (!forstaNagonsin || r.d < forstaNagonsin) forstaNagonsin = r.d;
     if (!r.d.startsWith(pre)) return;
-    const k = r.cards || 0;
-    pass++; kort += k; svar += r.reviews || 0;
-    ms += Math.min(Math.max(r.ms || 0, 0), ARET_PASS_TAK_MS);
+    const k = Number(r.cards) || 0;   // Number(): en trasig post får inte göra summan till text
+    pass++; kort += k; svar += Number(r.reviews) || 0;
+    ms += Math.min(Math.max(Number(r.ms) || 0, 0), ARET_PASS_TAK_MS);
     perDag[r.d] = (perDag[r.d] || 0) + k;
-    if (r.ts) timmar[new Date(r.ts).getHours()]++;
+    const tim = r.ts ? new Date(r.ts).getHours() : NaN;
+    if (tim >= 0) timmar[tim]++;
     const dt = lokal(r.d);
     vdagar[dt.getDay()] += k;
     man[dt.getMonth()] += k;
@@ -3306,9 +3308,10 @@ function aretsData(recs, amnen, srsMap, fsMap, ar) {
   const sedda = new Set();
   const steg = { sitter: 0, pavag: 0, farska: 0 };
   let nya = 0;
-  (amnen || []).forEach((s) => {
+  amnen.forEach((s) => {
     const g = gruppFor(s.name, s);
-    (s.lessons || []).forEach((l) => (l.cards || []).forEach((c) => {
+    (s.lessons || []).forEach((l) => ((l && l.cards) || []).forEach((c) => {
+      if (!c) return;
       const k = cardKeyOf(c);
       if (sedda.has(k)) return;
       sedda.add(k);
@@ -3586,7 +3589,7 @@ function aretTouchSlut(ev) {
   const steg = aretSvep(t.clientX - f.x, t.clientY - f.y);
   if (!steg) return;
   aretSveptes = Date.now();   // klicket som kan följa på svepet ska inte bläddra en gång till
-  aretGa(steg);
+  if (!aretBildOppen()) aretGa(steg);
 }
 function aretKlick(ev) {
   if (Date.now() - aretSveptes < 400) return;
@@ -3595,10 +3598,14 @@ function aretKlick(ev) {
   if (vad === "stang") aretStang();
   else if (vad === "bak") aretGa(-1);
   else if (vad === "om") aretGa(-99);
-  else if (vad === "dela") aretDela();
-  else aretGa(1);
+  else if (vad === "dela") aretVisaBild();       // först förhandsvisningen …
+  else if (vad === "skicka") aretDela();         // … därifrån delas bilden
+  else if (vad === "bildstang") aretStangBild();
+  else if (vad === "nasta") aretGa(1);
+  // allt annat (själva bilden i förhandsvisningen) gör ingenting
 }
 function aretTangent(ev) {
+  if (aretBildOppen()) { if (ev.key === "Escape") aretStangBild(); return; }
   if (ev.key === "Escape") aretStang();
   else if (ev.key === "ArrowRight" || ev.key === " ") { ev.preventDefault(); aretGa(1); }
   else if (ev.key === "ArrowLeft") aretGa(-1);
@@ -3635,6 +3642,7 @@ function aretOppna(kalla) {
   return true;
 }
 function aretStang() {
+  aretStangBild();
   const rot = $("aret");
   if (rot) rot.remove();
   document.removeEventListener("keydown", aretTangent);
@@ -3649,11 +3657,17 @@ function aretVidStart() {
   const ar = aretsAr();
   if (!ar) return;
   aretVisadVidStart = true;
-  const sett = loadLS(ARET_SETT_KEY);
-  if (sett[currentUser] === ar) return;
-  if (!aretOppna("start")) return;       // under tröskeln: ingen berättelse, inget att bocka av
-  sett[currentUser] = ar;
-  lsSet(ARET_SETT_KEY, JSON.stringify(sett));
+  // Ligger i startvägen för alla profiler: ett fel här får aldrig stoppa appen.
+  try {
+    const sett = loadLS(ARET_SETT_KEY) || {};
+    if (sett[currentUser] === ar) return;
+    if (!aretOppna("start")) return;     // under tröskeln: ingen berättelse, inget att bocka av
+    sett[currentUser] = ar;
+    lsSet(ARET_SETT_KEY, JSON.stringify(sett));
+  } catch (e) {
+    console.warn("Året med Flippa gick inte att visa", e);
+    aretStang();
+  }
 }
 
 // Raden överst i Statistik: vägen tillbaka till berättelsen – eller, under tröskeln,
@@ -3663,7 +3677,9 @@ function aretBanner(host) {
   host.innerHTML = "";
   const ar = aretPa() ? aretsAr() : null;
   if (!ar) return;
-  const d = aretNu(ar), lage = aretsLage(d), sort = aretBannerSort();
+  let d;
+  try { d = aretNu(ar); } catch (e) { console.warn("Året med Flippa gick inte att räkna", e); return; }   // Statistik ska ritas ändå
+  const lage = aretsLage(d), sort = aretBannerSort();
   if (lage === "berattelse") {
     host.innerHTML = sort === "gul"
       ? `<button type="button" class="aret-banner" id="st-aret-btn"><span class="aret-banner-hog" aria-hidden="true"><i></i><i></i></span><span class="aret-banner-txt"><b>Året ${ar}</b><span>Se ditt år med Flippa</span></span>${ARET_PIL}</button>`
@@ -3747,18 +3763,52 @@ async function aretRitaBild(d, namn) {
   return new Promise((klar) => c.toBlob(klar, "image/png"));
 }
 
-async function aretDela() {
+// "Dela året" visar först bilden, så att man ser vad som skickas – delningsbladet i
+// iOS visar bara en grå filikon för filer från webben. Bilden är en vanlig <img>,
+// så den går också att hålla in och spara.
+function aretBildOppen() {
+  const rot = $("aret");
+  return !!(rot && rot.querySelector(".aret-bild"));
+}
+async function aretVisaBild() {
   const st = aretLaget;
-  if (!st) return;
+  if (!st || aretBildOppen()) return;
   const blob = await (st.bild || (st.bild = aretRitaBild(st.d, st.namn).catch(() => null)));
   if (!blob) { toast("Bilden gick inte att skapa", 2600, "error"); return; }
-  const fil = new File([blob], `flippa-${st.ar}.png`, { type: "image/png" });
+  const rot = $("aret");
+  if (aretLaget !== st || !rot || aretBildOppen()) return;   // stängd, eller dubbeltryck medan bilden ritades
+  st.fil = new File([blob], `flippa-${st.ar}.png`, { type: "image/png" });
+  st.bildUrl = URL.createObjectURL(blob);
+  const kanDela = !!(navigator.canShare && navigator.canShare({ files: [st.fil] }));
+  const lager = document.createElement("div");
+  lager.className = "aret-bild";
+  lager.dataset.aret = "bildstang";   // tryck utanför bilden stänger
+  lager.innerHTML = `
+    <div class="aret-bild-yta"><img src="${st.bildUrl}" alt="Bilden som delas: ditt år med Flippa" data-aret="bild"></div>
+    <button type="button" class="aret-bild-dela" data-aret="skicka">${ARET_DELA_IKON}${kanDela ? "Dela bilden" : "Spara bilden"}</button>
+    <button type="button" class="aret-bild-bak" data-aret="bildstang">Tillbaka</button>`;
+  rot.appendChild(lager);
+  track("aret/bild");
+}
+function aretStangBild() {
+  const rot = $("aret"), lager = rot && rot.querySelector(".aret-bild");
+  if (lager) lager.remove();
+  const st = aretLaget;
+  if (st && st.bildUrl) { URL.revokeObjectURL(st.bildUrl); st.bildUrl = null; }
+}
+async function aretDela() {
+  const st = aretLaget;
+  if (!st || !st.fil) return;
+  const fil = st.fil;
   if (navigator.canShare && navigator.canShare({ files: [fil] })) {
-    // Avbryter man delningsbladet kastar share() – det är inget fel och ingen delning.
-    try { await navigator.share({ files: [fil] }); track("aret/delad"); } catch (_) {}
+    // Avbryter man delningsbladet kastar share() – det är inget fel och ingen delning,
+    // och förhandsvisningen står kvar.
+    try { await navigator.share({ files: [fil] }); } catch (_) { return; }
+    track("aret/delad");
+    aretStangBild();
     return;
   }
-  const url = URL.createObjectURL(blob);
+  const url = URL.createObjectURL(fil);
   const a = document.createElement("a");
   a.href = url;
   a.download = fil.name;
@@ -3768,6 +3818,7 @@ async function aretDela() {
   setTimeout(() => URL.revokeObjectURL(url), 1500);
   toast("Bilden är sparad");
   track("aret/delad");
+  aretStangBild();
 }
 // ==== ÅRET MED FLIPPA (slut) =================================================
 
@@ -8597,7 +8648,7 @@ function hfStartListening(resetTimer) {
 // =========================================================================
 //  PWA + start
 // =========================================================================
-const APP_VERSION = "v447";
+const APP_VERSION = "v448";
 const versionTag = $("version-tag"); // kan saknas om en gammal cachad index.html serveras
 let availableVersion = null; // version som ligger på servern, om den skiljer sig
 // Är appen sparad för offline? Går annars inte att veta förrän man står utan nät och
