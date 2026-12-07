@@ -120,8 +120,10 @@
 - [x] Ska Gnugga integreras i Flippa? → **Svar:** På sikt ja, som grammatikmodul per ämne (variant B) – men Gnugga vidareutvecklas separat tills vidare; inte ens broarna (A) byggs ännu. Se [`flippa-x-gnugga.md`](flippa-x-gnugga.md) (2026-09-13)
 
 ## Året med Flippa (årssammanfattning) – prototyp [Design-canvas](https://claude.ai/artifact/JH3Ae8Y32JVyTT1ak7jk2Y)
-- [ ] Vilken form: berättelse i fem skärmar, årssida i Statistik, kortlek man vänder, eller bara en bild att skicka?
-- [ ] Ska vi börja räkna svar per ord nu? "Mest övade ord" och "svåraste ord" går inte att räkna fram i efterhand – i dag sparas bara låda, förfallodag och senast sedd per ord. Dagar, sviter, bästa dagar, tid och språk finns redan i passloggen (`flippa-stats-v1`).
+- [x] Vilken form: berättelse i fem skärmar, årssida i Statistik, kortlek man vänder, eller bara en bild att skicka? → **Svar:** Berättelsen i fem skärmar, och första versionen visar bara det appen redan sparar: dagar, sviter, flitigaste dagar, tid på dygnet, språk, nya ord och ord som sitter. Mätt från 17 juni 2026, då passloggen började (2026-12-07)
+- [ ] Ska vi börja räkna svar per ord nu, inför nästa års version? "Mest övade ord" och "svåraste ord" går inte att räkna fram i efterhand – i dag sparas bara låda, förfallodag och senast sedd per ord. Dagar, sviter, bästa dagar, tid och språk finns redan i passloggen (`flippa-stats-v1`).
 - [ ] Hur startar den: helskärm vid första start i december eller ett kort överst på startskärmen? Bannern i Statistik för att se den igen passar båda.
 - [ ] Var går gränsen för "för lite att visa" (gäst och nya profiler)? Förslag: under 10 övade dagar visas ingen årsvy, bara en rad i Statistik.
 - [ ] Jämförelser mellan användare ("Topp 33 %") kräver att statistiken synkas – i dag ligger den bara i telefonen. Värt det, eller stryka?
+- [ ] Vad delas: bara en bild (förslaget), eller bild plus länk till Flippa? Vissa appar tappar det ena när båda skickas.
+- [ ] Berättelsens typsnitt (Bricolage Grotesque) finns inte i appen. Lägga in det som fil så att det funkar offline, eller köra systemtypsnittet?
