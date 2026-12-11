@@ -15,7 +15,7 @@ först på ett flygplan.
 |---|---|
 | `10-offline.test.mjs` | Service workern: navigering utan nät, `Vary: Accept-Encoding`, vad som cachas och vad som måste gå till nätet, att `APP_VERSION` och sw-`CACHE` följs åt |
 | `20-inklistring.test.mjs` | `parseLines`: tappade radbrytningar, rader utan prio, persiska Unicode-escapes, tvåradsformatet |
-| `30-app.test.mjs` | Senaste ämnet per profil, uppslagets parning mot rätt ord, kort/pass-migreringen, och att prompterna bär sina regler |
+| `30-app.test.mjs` | Senaste ämnet per profil, uppslagets parning mot rätt ord, kort/pass-migreringen, att prompterna bär sina regler, och att events som loggas innan GoatCounters skript laddats köas i stället för att försvinna |
 | `50-aret.test.mjs` | Året med Flippa: årets siffror mot ett handräknat facit (årsgräns, 30-minuterstaket per pass, bästa riktningen per ord, svit över månadsskifte), varianten för ett enda språk, tröskeln på 10 övade dagar, att delningen bara skickar bilden, att typsnittet ligger i service workerns lista, att raden i Statistik är gul bara året ut och ligger ovanför ämnesväljaren, vad som räknas som ett svep i sidled, att "Dela året" går via förhandsvisningen, och att alla profiler ser året |
 
 ## Hur det fungerar

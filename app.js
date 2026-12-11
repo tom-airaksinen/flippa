@@ -106,6 +106,32 @@ function trackLang() {
   return kod || "ej-sprak";
 }
 
+// Kön för events som loggas innan count.js finns. Skriptet läses async från nätet
+// medan app.js kommer ur cachen, så det som loggas vid start (aret/oppnad/start)
+// skickades tidigare ut i tomma intet. Kön töms när skriptet laddats. Kommer det
+// aldrig (offline, annonsblockerare) slutar vi vänta efter TRACK_KO_FORSOK försök;
+// det köade ligger kvar och följer med om skriptet ändå dyker upp senare.
+const TRACK_KO_MAX = 20;
+const TRACK_KO_VANTA_MS = 500;
+const TRACK_KO_FORSOK = 60;          // 60 × 500 ms = 30 s
+const TRACK_KO = { lista: [], timer: null, forsok: 0 };
+function trackRedo() {
+  return !!(window.goatcounter && window.goatcounter.count);
+}
+function trackSkicka(path) {
+  try { window.goatcounter.count({ path: path, event: true }); } catch (_) {}
+}
+function trackTomKo() {
+  TRACK_KO.timer = null;
+  if (!trackRedo()) {
+    if (++TRACK_KO.forsok < TRACK_KO_FORSOK) TRACK_KO.timer = setTimeout(trackTomKo, TRACK_KO_VANTA_MS);
+    return;
+  }
+  const lista = TRACK_KO.lista;
+  TRACK_KO.lista = [];
+  lista.forEach((p) => trackSkicka(p));
+}
+
 function track(path, opts) {
   opts = opts || {};
   // Toms eget konto genererar aldrig statistik – han vill bara mäta ANDRAS användning.
@@ -117,8 +143,12 @@ function track(path, opts) {
       // Slå upp/Bildsök navigerar bort (location.href) → keepalive så eventet hinner iväg.
       fetch(GC_ENDPOINT + "?p=" + encodeURIComponent(path) + "&e=true&rnd=" + Math.random().toString(36).slice(2),
             { mode: "no-cors", keepalive: true }).catch(function () {});
-    } else if (window.goatcounter && window.goatcounter.count) {
-      window.goatcounter.count({ path: path, event: true });
+    } else if (trackRedo()) {
+      if (TRACK_KO.lista.length) trackTomKo();   // skriptet kom efter att väntan gett upp
+      trackSkicka(path);
+    } else if (TRACK_KO.lista.length < TRACK_KO_MAX) {
+      TRACK_KO.lista.push(path);
+      if (!TRACK_KO.timer && TRACK_KO.forsok < TRACK_KO_FORSOK) TRACK_KO.timer = setTimeout(trackTomKo, TRACK_KO_VANTA_MS);
     }
   } catch (_) {}
 }
@@ -8648,7 +8678,7 @@ function hfStartListening(resetTimer) {
 // =========================================================================
 //  PWA + start
 // =========================================================================
-const APP_VERSION = "v448";
+const APP_VERSION = "v449";
 const versionTag = $("version-tag"); // kan saknas om en gammal cachad index.html serveras
 let availableVersion = null; // version som ligger på servern, om den skiljer sig
 // Är appen sparad för offline? Går annars inte att veta förrän man står utan nät och

@@ -1,6 +1,6 @@
 // Övriga buggar som hänt: senaste ämnet per profil, uppslagets parning,
 // kort/pass-migreringen och gestlogiken på kortet.
-import { funktion, las } from "./hamta.mjs";
+import { funktion, konstant, las } from "./hamta.mjs";
 import { grupp, test, testAsync, lika, sant } from "./rapport.mjs";
 import { sandlada } from "./hamta.mjs";
 
@@ -185,6 +185,72 @@ test("varje urvalsställe går via kortAktivt eller ordPausat", () => {
   const rader = kod.split("\n")
     .filter((r) => /isDueNow\(c, dirMode, now\)/.test(r) && !/kortAktivt|ordPausat/.test(r));
   lika(rader.map((r) => r.trim().slice(0, 50)), [], "urval utan pauskontroll");
+});
+
+grupp("Event-tracking");
+
+// count.js läses async från nätet, app.js ur cachen. Det som loggas vid start
+// (aret/oppnad/start) skickades därför innan skriptet fanns, och föll tyst bort.
+function trackLada(user, goat) {
+  const timers = [], skickat = [];
+  const window = { goatcounter: goat };
+  const ladda = () => { window.goatcounter = Object.assign(window.goatcounter || {}, { count: (o) => skickat.push(o.event ? o.path : "INTE-EVENT") }); };
+  const lada = sandlada([
+    konstant("app.js", "TRACK_KO_MAX"), konstant("app.js", "TRACK_KO_VANTA_MS"), konstant("app.js", "TRACK_KO_FORSOK"),
+    konstant("app.js", "TRACK_KO"),
+    funktion("app.js", "trackRedo"), funktion("app.js", "trackSkicka"), funktion("app.js", "trackTomKo"), funktion("app.js", "track"),
+  ], { window, currentUser: user, GC_ENDPOINT: "x", fetch: () => { throw new Error("fetch ska inte användas här"); },
+       setTimeout: (f) => { timers.push(f); return timers.length; } });
+  const tick = () => { const f = timers.shift(); if (f) f(); return !!f; };
+  return { ...lada, timers, skickat, ladda, tick };
+}
+
+test("events före count.js köas och skickas när skriptet laddats", () => {
+  const l = trackLada("lucas", undefined);
+  l.track("aret/oppnad/start");
+  l.track("aret/klar");
+  lika(l.skickat.join(" "), "", "inget kan skickas än");
+  lika(l.timers.length, 1, "en väntan räcker, hur många events som än köas");
+  l.tick();
+  lika(l.skickat.join(" "), "", "skriptet finns fortfarande inte");
+  l.ladda();
+  l.tick();
+  lika(l.skickat.join(" "), "aret/oppnad/start aret/klar", "kön skickas i ordning när count.js finns");
+  l.track("pass-klart");
+  lika(l.skickat.join(" "), "aret/oppnad/start aret/klar pass-klart", "därefter direkt, och inget skickas två gånger");
+  lika(l.timers.length, 0, "ingen väntan kvar");
+});
+
+test("finns count.js redan skickas eventet direkt", () => {
+  const l = trackLada("lucas", undefined);
+  l.ladda();
+  l.track("pass-lektion");
+  lika(l.skickat.join(" "), "pass-lektion");
+  lika(l.timers.length, 0);
+});
+
+test("Toms profil skickar aldrig något, inte heller via kön", () => {
+  const l = trackLada("tom", { no_onload: true });
+  l.track("aret/oppnad/start");
+  lika(l.timers.length, 0, "inget köas för Tom");
+  l.ladda();
+  l.track("aret/klar");
+  lika(l.skickat.join(" "), "");
+});
+
+test("kommer count.js aldrig slutar appen vänta – men skickar kön om skriptet dyker upp sent", () => {
+  const l = trackLada("lucas", undefined);
+  for (let i = 0; i < 50; i++) l.track("e" + i);
+  let varv = 0;
+  while (l.tick()) { if (++varv > 1000) break; }
+  sant(varv > 5 && varv < 1000, `väntan ska ta slut av sig själv (tog ${varv} varv)`);
+  l.track("sent");
+  lika(l.timers.length, 0, "ingen ny väntan efter att den gett upp");
+  l.ladda();
+  l.track("nu");
+  sant(l.skickat.length <= 21, `kön har ett tak (skickade ${l.skickat.length})`);
+  lika(l.skickat[0], "e0", "det köade kommer med, äldst först");
+  lika(l.skickat[l.skickat.length - 1], "nu", "och det nya sist");
 });
 
 grupp("Release-rutinen");
