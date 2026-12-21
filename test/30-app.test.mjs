@@ -491,3 +491,150 @@ test("skärmbyte utan show() uppdaterar både flikfält och höjd", () => {
   sant(/updateTabbar\(\)/.test(kod), "flikfältet måste uppdateras");
   sant(/latchAppHeight\(\)/.test(kod), "höjden måste mätas om");
 });
+
+// v450: Tom 2026-12-21, skärm 874. Efter AI-kontext var fönstret 682; knuffen (prov 1)
+// gav 812. Knuffen körs därför av sig själv när fönstret är för kort, och loggar vad
+// den gav. De 62 som blev kvar är inte lösta – loggen ska visa om en andra knuff tar dem.
+function beslut(st, hojd, glapp, nu = 100000, nytt = false) {
+  const g = sandlada([konstant("app.js", "FONSTER_TAK_PER_MIN"), funktion("app.js", "fonsterBeslut")], { APP_H_TROSKEL: 24 });
+  return g.fonsterBeslut({ pagar: false, uppgiven: null, tider: [], ...st }, hojd, glapp, nu, nytt);
+}
+
+test("ett för kort fönster knuffas av sig självt", () => {
+  lika(beslut({}, 682, 192).knuffa, true);
+});
+
+test("ett friskt fönster rörs inte, och glömmer att vi gett upp", () => {
+  lika(beslut({ uppgiven: 812 }, 874, 0), { knuffa: false, uppgiven: null });
+  lika(beslut({}, 860, 14).knuffa, false, "14 px är avrundning, inte felet");
+});
+
+test("ingen ny knuff medan en pågår", () => {
+  lika(beslut({ pagar: true }, 682, 192).knuffa, false);
+  lika(beslut({ pagar: true, uppgiven: 812 }, 682, 192, 100000, true).uppgiven, 812, "en pågående knuff nollställer ingenting");
+});
+
+test("hjälpte inte knuffen provas den inte om på samma höjd", () => {
+  lika(beslut({ uppgiven: 812 }, 812, 62).knuffa, false, "annars knuffas det vid varje tryck");
+  lika(beslut({ uppgiven: 812 }, 682, 192).knuffa, true, "fönstret har krympt igen: ny utflykt");
+  lika(beslut({ uppgiven: 812 }, 812, 62, 100000, true).knuffa, true, "tillbaka i appen: ett nytt försök");
+});
+
+test("knuffarna har ett tak per minut", () => {
+  const nu = 500000, nyss = [1, 2, 3, 4, 5].map((s) => nu - s * 1000);
+  lika(beslut({ tider: nyss }, 682, 192, nu, true).knuffa, false, "fem på en minut räcker, vad som än utlöser");
+  lika(beslut({ tider: nyss.map((t) => t - 60000) }, 682, 192, nu).knuffa, true, "gamla knuffar räknas inte");
+});
+
+function glapp({ standalone, innerHeight, innerWidth = 402 }) {
+  return sandlada([funktion("app.js", "fonsterGlapp")], {
+    window: { innerHeight, innerWidth }, screen: { height: 874, width: 402 }, navigator: { standalone },
+  }).fonsterGlapp();
+}
+test("glappet mäts bara i hemskärmsappen i stående läge", () => {
+  lika(glapp({ standalone: true, innerHeight: 682 }), 192);
+  lika(glapp({ standalone: undefined, innerHeight: 682 }), 0, "i en flik äter verktygsfälten höjd – inget fel");
+  lika(glapp({ standalone: true, innerHeight: 402, innerWidth: 874 }), 0, "liggande läge");
+});
+
+test("ingen knuff medan man skriver eller appen ligger dold", () => {
+  const hinder = (visibilityState, activeElement) =>
+    sandlada([funktion("app.js", "fonsterHinder")], { document: { visibilityState, activeElement } }).fonsterHinder();
+  lika(hinder("visible", { tagName: "BODY" }), false);
+  lika(hinder("visible", null), false);
+  lika(hinder("visible", { tagName: "INPUT" }), true, "knuffen flyttar sidan – inte mitt i en inmatning");
+  lika(hinder("visible", { tagName: "TEXTAREA" }), true);
+  lika(hinder("hidden", { tagName: "BODY" }), true);
+});
+
+// Kör hela kedjan: knuffen ger höjderna i tur och ordning.
+function knuffkedja(hojder, activeElement = null) {
+  const window = { innerHeight: hojder[0], innerWidth: 402 };
+  const timers = [], spar = [];
+  let i = 0;
+  const g = sandlada([
+    konstant("app.js", "FONSTER_TAK_PER_MIN"), konstant("app.js", "FONSTER_VANTA_MS"), konstant("app.js", "FONSTER"),
+    funktion("app.js", "fonsterGlapp"), funktion("app.js", "fonsterBeslut"), funktion("app.js", "fonsterHinder"), funktion("app.js", "fonsterKoll"),
+  ], { APP_H_TROSKEL: 24, window, screen: { height: 874, width: 402 }, navigator: { standalone: true },
+       document: { visibilityState: "visible", activeElement },
+       knuffaViewport: () => { i++; window.innerHeight = hojder[Math.min(i, hojder.length - 1)]; },
+       track: (p) => spar.push(p), setTimeout: (f) => timers.push(f) });
+  const kor = (orsak, nytt) => { g.fonsterKoll(orsak, nytt); let varv = 0; while (timers.length && ++varv < 50) timers.shift()(); };
+  return { g, kor, spar, knuffar: () => i, window };
+}
+
+test("knuffen som hjälper halvvägs provas en gång till, sedan ger den sig", () => {
+  const k = knuffkedja([682, 812, 812]);
+  k.kor("synlig", true);
+  lika(k.knuffar(), 2, "682→812 hjälpte, alltså ett försök till; 812→812 hjälpte inte");
+  lika(k.g.FONSTER.logg.map((r) => `${r.orsak} ${r.fore}→${r.efter}`), ["synlig 682→812", "omprov 812→812"]);
+  lika(k.spar, ["fonster/knuff/delvis", "fonster/knuff/ingen"]);
+  k.kor("tryck");
+  k.kor("tryck");
+  lika(k.knuffar(), 2, "tryck i appen knuffar inte om på samma höjd");
+});
+
+test("knuffen som tar hela vägen körs en gång", () => {
+  const k = knuffkedja([682, 874]);
+  k.kor("tryck");
+  lika(k.knuffar(), 1);
+  lika(k.spar, ["fonster/knuff/hel"]);
+  lika(k.g.FONSTER.uppgiven, null);
+});
+
+test("ett friskt fönster knuffas aldrig, och inte heller mitt i en inmatning", () => {
+  const frisk = knuffkedja([874]);
+  frisk.kor("synlig", true); frisk.kor("tryck");
+  lika(frisk.knuffar(), 0);
+  const skriver = knuffkedja([682, 874], { tagName: "INPUT" });
+  skriver.kor("tryck");
+  lika(skriver.knuffar(), 0);
+});
+
+const COVER = "width=device-width, viewport-fit=cover";
+function knuffLada({ raf }) {
+  const l = { content: COVER, scroll: [], mellan: [], bilder: [], timers: [] };
+  l.g = sandlada([funktion("app.js", "knuffaViewport")], {
+    document: { querySelector: () => ({ getAttribute: () => l.content, setAttribute: (_, v) => { l.content = v; l.mellan.push(v); } }) },
+    window: { scrollY: 300, scrollTo: (x, y) => l.scroll.push(y) },
+    requestAnimationFrame: (f) => { if (raf === "direkt") f(); else if (raf === "senare") l.bilder.push(f); },
+    setTimeout: (f) => l.timers.push(f), latchAppHeight: () => {},
+  });
+  l.tom = (ko) => { let varv = 0; while (ko.length && ++varv < 50) ko.shift()(); };
+  return l;
+}
+
+test("knuffen lämnar scrollpositionen och viewport-metan som de var", () => {
+  const l = knuffLada({ raf: "direkt" });
+  l.g.knuffaViewport();
+  l.tom(l.timers);
+  lika(l.scroll, [301, 300], "en sida som scrollats får inte hoppa till toppen – och återställs en gång, inte två");
+  lika(l.content, COVER);
+  sant(l.mellan[0].includes("viewport-fit=auto"), "knuffen är bytet till auto och tillbaka");
+});
+
+test("ritas sidan inte återställs metan ändå", () => {
+  // requestAnimationFrame står still när sidan inte ritas. Utan reservtimern blev
+  // viewport-fit kvar på auto – då tappar hela appen sina säkra marginaler.
+  const l = knuffLada({ raf: "aldrig" });
+  l.g.knuffaViewport();
+  sant(l.content.includes("viewport-fit=auto"), "mitt i knuffen");
+  l.tom(l.timers);
+  lika(l.content, COVER);
+});
+
+test("två knuffar som överlappar lämnar inte metan på auto", () => {
+  // Den andra läste tidigare av metan MEDAN den stod på auto, och "återställde" dit.
+  const l = knuffLada({ raf: "senare" });
+  l.g.knuffaViewport();
+  l.g.knuffaViewport();
+  l.tom(l.bilder); l.tom(l.timers);
+  lika(l.content, COVER);
+});
+
+test("kollen är kopplad till återkomst, storleksändring och tryck", () => {
+  const s = las("app.js");
+  for (const bit of ['fonsterKoll("synlig", true)', 'fonsterKoll("fokus", true)', 'fonsterKoll("pageshow", true)', 'fonsterKoll("resize")', 'fonsterKoll("tryck")']) {
+    sant(s.includes(bit), `saknar ${bit}`);
+  }
+});
