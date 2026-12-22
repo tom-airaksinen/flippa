@@ -505,8 +505,9 @@ test("skärmbyte utan show() uppdaterar både flikfält och höjd", () => {
 // (och knuffade ett friskt fönster till 874, där flikfältet hamnar för långt ner), och
 // en knuff som inte tog vid resize spärrade även det första trycket.
 function beslut(st, hojd, glapp, ursprung = "resize", nu = 100000) {
-  const g = sandlada([konstant("app.js", "FONSTER_TAK_PER_MIN"), konstant("app.js", "FONSTER_TRYCK_FORSOK"), konstant("app.js", "FONSTER_ATERKOMST"), funktion("app.js", "fonsterBeslut")], { APP_H_TROSKEL: 24 });
-  return g.fonsterBeslut({ pagar: false, borta: false, uppgiven: null, tider: [], ...st }, hojd, glapp, nu, ursprung);
+  const g = sandlada([konstant("app.js", "FONSTER_TAK_PER_MIN"), konstant("app.js", "FONSTER_TRYCK_FORSOK"), konstant("app.js", "FONSTER_SENARE_MS"),
+    konstant("app.js", "FONSTER_PAGAR_MAX_MS"), konstant("app.js", "FONSTER_START_MS"), konstant("app.js", "FONSTER_ATERKOMST"), funktion("app.js", "fonsterBeslut")], { APP_H_TROSKEL: 24 });
+  return g.fonsterBeslut({ pagar: 0, borta: false, start: 0, uppgiven: null, tider: [], ...st }, hojd, glapp, nu, ursprung);
 }
 
 test("ett för kort fönster knuffas av sig självt", () => {
@@ -514,31 +515,55 @@ test("ett för kort fönster knuffas av sig självt", () => {
 });
 
 test("ett friskt fönster rörs inte, och glömmer att vi gett upp", () => {
-  const b = beslut({ uppgiven: { hojd: 682, tryck: 2, senare: true } }, 812, 0);
+  const b = beslut({ uppgiven: { hojd: 682, tryck: 2, senare: 3 } }, 812, 0);
   lika([b.knuffa, b.uppgiven], [false, null]);
   lika(beslut({}, 800, 12).knuffa, false, "12 px är avrundning, inte felet");
 });
 
 test("ingen ny knuff medan en pågår", () => {
-  lika(beslut({ pagar: true }, 682, 130, "tryck").knuffa, false);
-  lika(beslut({ pagar: true, uppgiven: { hojd: 700, tryck: 2, senare: true } }, 682, 130, "synlig").uppgiven, { hojd: 700, tryck: 2, senare: true }, "en pågående knuff nollställer ingenting");
+  const nu = 100000;
+  lika(beslut({ pagar: nu - 100 }, 682, 130, "tryck").knuffa, false);
+  lika(beslut({ pagar: nu - 100, uppgiven: { hojd: 700, tryck: 2, senare: 3 } }, 682, 130, "synlig").uppgiven, { hojd: 700, tryck: 2, senare: 3 }, "en pågående knuff nollställer ingenting");
+});
+
+test("en knuff som blev hängande spärrar inte återkomsten", () => {
+  // 2026-12-22 07:29: en knuff startade på resize just när appen lämnades. Timrarna stod
+  // still i tio sekunder, så vid återkomsten "pågick" den fortfarande och både synlig,
+  // pageshow och resize avvisades. Lagningen kom först två sekunder senare.
+  const nu = 100000;
+  lika(beslut({ pagar: nu - 10000 }, 682, 130, "synlig").knuffa, true);
+  lika(beslut({ pagar: nu - 1600 }, 682, 130, "resize").knuffa, true);
+  lika(beslut({ pagar: nu - 1400 }, 682, 130, "resize").knuffa, false, "en knuff tar under en halv sekund – så länge väntar vi gärna");
+});
+
+test("vid start knuffas ingenting", () => {
+  // iOS öppnar hemskärmsappen med ett fönster på 676 som strax blir 812 av sig självt.
+  // Knuffen mitt i det gav 874 (loggen 2026-12-22: pageshow 676→874).
+  const nu = 100000;
+  for (const o of ["pageshow", "resize", "synlig", "tryck", "senare"]) lika(beslut({ start: nu - 1000 }, 676, 136, o, nu).knuffa, false, o);
+  lika(beslut({ start: nu - 1000 }, 676, 136, "pageshow", nu).skal, "start");
+  lika(beslut({ start: nu - 3000 }, 676, 136, "resize", nu).knuffa, true, "blir fönstret kvar för kort är det inte uppstarten längre");
+  // Händelserna under karensen är förbrukade, så en egen koll när den är över.
+  sant(/setTimeout\(\(\) => fonsterKoll\("efterstart"\), FONSTER_START_MS \+ \d+\)/.test(las("app.js")), "kollen efter karensen saknas");
+  lika(beslut({ start: nu - 2600 }, 682, 130, "efterstart", nu).knuffa, true);
 });
 
 test("en knuff som inte tog vid resize spärrar inte trycket", () => {
-  // Det som hände 2026-12-22: knuffen vid resize gav 682→682, och v450 lät sedan inget
-  // tryck prova igen. Trycket är det enda som bevisar att man är tillbaka i appen.
-  const miss = { uppgiven: { hojd: 682, tryck: 0, senare: false } };
+  // Det som hände i v450: knuffen vid resize gav 682→682, och sedan fick inget tryck
+  // prova igen. Trycket är det enda som säkert betyder att man är tillbaka i appen.
+  const miss = { uppgiven: { hojd: 682, tryck: 0, senare: 0 } };
   lika(beslut(miss, 682, 130, "resize").knuffa, false, "samma händelse på samma höjd: ingen idé");
   lika(beslut(miss, 682, 130, "tryck").knuffa, true);
-  lika(beslut(miss, 682, 130, "senare").knuffa, true, "ett fördröjt försök, ifall det första kom mitt i stängningen");
-  const sent = { uppgiven: { hojd: 682, tryck: 0, senare: true } };
-  lika(beslut(sent, 682, 130, "senare").knuffa, false, "bara ett fördröjt försök per höjd");
+  lika(beslut(miss, 682, 130, "senare").knuffa, true, "fördröjda försök, ifall det första kom mitt i stängningen");
+  lika(beslut({ uppgiven: { hojd: 682, tryck: 0, senare: 2 } }, 682, 130, "senare").knuffa, true);
+  const sent = { uppgiven: { hojd: 682, tryck: 0, senare: 3 } };
+  lika(beslut(sent, 682, 130, "senare").knuffa, false, "tre fördröjda försök per höjd, inte fler");
   lika(beslut(sent, 682, 130, "tryck").knuffa, true, "trycket har sina egna försök kvar");
 });
 
 test("trycket får två försök per höjd, sedan är det slut tills något ändras", () => {
-  lika(beslut({ uppgiven: { hojd: 682, tryck: 1, senare: true } }, 682, 130, "tryck").knuffa, true, "ett försök till");
-  const miss = { uppgiven: { hojd: 682, tryck: 2, senare: true } };
+  lika(beslut({ uppgiven: { hojd: 682, tryck: 1, senare: 3 } }, 682, 130, "tryck").knuffa, true, "ett försök till");
+  const miss = { uppgiven: { hojd: 682, tryck: 2, senare: 3 } };
   lika(beslut(miss, 682, 130, "tryck").knuffa, false, "annars knuffas det vid varje tryck");
   lika(beslut(miss, 682, 130, "senare").knuffa, false);
   lika(beslut(miss, 700, 112, "tryck").knuffa, true, "fönstret har ändrats: nytt läge");
@@ -552,8 +577,9 @@ test("under en utflykt knuffas inget förrän man är tillbaka", () => {
 });
 
 test("knuffarna har ett tak per minut", () => {
-  const nu = 500000, nyss = [1, 2, 3, 4, 5].map((s) => nu - s * 1000);
-  lika(beslut({ tider: nyss }, 682, 130, "synlig", nu).knuffa, false, "fem på en minut räcker, vad som än utlöser");
+  const nu = 500000, nyss = [1, 2, 3, 4, 5, 6, 7, 8].map((s) => nu - s * 1000);
+  lika(beslut({ tider: nyss }, 682, 130, "synlig", nu).knuffa, false, "åtta på en minut räcker, vad som än utlöser");
+  lika(beslut({ tider: nyss.slice(1) }, 682, 130, "synlig", nu).knuffa, true, "en återkomst med alla sina försök ryms");
   lika(beslut({ tider: nyss.map((t) => t - 60000) }, 682, 130, "resize", nu).knuffa, true, "gamla knuffar räknas inte");
 });
 
@@ -596,7 +622,7 @@ test("ingen knuff medan man skriver eller appen ligger dold", () => {
 // Kör hela kedjan. hojder = vad fönstret blir efter knuff 1, 2, 3 … (sista värdet gäller sedan).
 function knuffkedja(start, hojder, { activeElement = null, fokus = true } = {}) {
   const window = { innerHeight: start, innerWidth: 402 };
-  const timers = [], spar = [], vakter = [];
+  const timers = [], spar = [], vakter = [], vantan = [];
   let i = 0, flikfalt = 0;
   const document = { visibilityState: "visible", activeElement, hasFocus: () => fokus };
   const navigator = { standalone: true };
@@ -604,6 +630,7 @@ function knuffkedja(start, hojder, { activeElement = null, fokus = true } = {}) 
     konstant("app.js", "FONSTER_TAK_PER_MIN"), konstant("app.js", "FONSTER_VANTA_MS"), konstant("app.js", "FONSTER_SENARE_MS"),
     konstant("app.js", "FONSTER_LOGG_MAX"), konstant("app.js", "FONSTER_VAKT_MS"), konstant("app.js", "FONSTER_VAKT_VARV"),
     konstant("app.js", "FONSTER_VAKT_NAD"), konstant("app.js", "FONSTER_TRYCK_FORSOK"), konstant("app.js", "FONSTER_TRYCK_MS"),
+    konstant("app.js", "FONSTER_PAGAR_MAX_MS"), konstant("app.js", "FONSTER_START_MS"),
     konstant("app.js", "FONSTER_ATERKOMST"), konstant("app.js", "FONSTER"),
     konstant("app.js", "FONSTER_TOPP_OKAND"), funktion("app.js", "friskHojd"),
     funktion("app.js", "fonsterGlapp"), funktion("app.js", "fonsterBeslut"), funktion("app.js", "fonsterHinder"),
@@ -611,27 +638,53 @@ function knuffkedja(start, hojder, { activeElement = null, fokus = true } = {}) 
     funktion("app.js", "fonsterKnuffa"), funktion("app.js", "fonsterKoll"), funktion("app.js", "fonsterTryck"),
   ], { APP_H_TROSKEL: 24, window, screen: { height: 874, width: 402 }, navigator, document, toppInset: () => 62,
        knuffaViewport: () => { window.innerHeight = hojder[Math.min(i, hojder.length - 1)]; i++; },
-       track: (p) => spar.push(p), setTimeout: (f) => timers.push(f), updateTabbar: () => { flikfalt++; },
+       track: (p) => spar.push(p), setTimeout: (f, ms) => { timers.push(f); vantan.push(ms); }, updateTabbar: () => { flikfalt++; },
        setInterval: (f) => { vakter.push(f); return vakter.length; }, clearInterval: (id) => { vakter[id - 1] = null; } });
+  g.FONSTER.start = 0;   // uppstartskarensen har sitt eget test
   const tom = () => { let varv = 0; while (timers.length && ++varv < 50) timers.shift()(); };
   const kor = (orsak) => { g.fonsterKoll(orsak); tom(); };
   const vakt = () => { vakter.filter(Boolean).forEach((f) => f()); tom(); };
   const logg = () => g.FONSTER.logg.map((r) => `${r.orsak} ${r.fore}${r.efter === undefined ? "" : "→" + r.efter}${r.skal ? " (" + r.skal + ")" : ""}${r.n > 1 ? " ×" + r.n : ""}`);
-  return { g, kor, vakt, tom, spar, logg, knuffar: () => i, flikfalt: () => flikfalt, window, document, navigator, vakter: () => vakter.filter(Boolean).length };
+  return { g, kor, vakt, tom, spar, logg, vantan, knuffar: () => i, flikfalt: () => flikfalt, window, document, navigator, vakter: () => vakter.filter(Boolean).length };
 }
 
-test("Toms morgon 2026-12-22: knuffen vid resize tar inte, första trycket lagar", () => {
+test("tar ingen av knuffarna efter en händelse lagar första trycket", () => {
+  const k = knuffkedja(682, [682, 682, 682, 682, 812]);
+  k.kor("resize");
+  lika(k.knuffar(), 4, "resize och tre fördröjda försök – ingen av dem tog");
+  k.kor("resize");
+  lika(k.knuffar(), 4, "samma händelse på samma höjd provas inte om");
+  k.kor("tryck");
+  lika([k.knuffar(), k.window.innerHeight], [5, 812], "v450 gav upp här och fönstret blev kvar på 682");
+  lika(k.logg(), ["resize 682→682", "senare 682→682 ×3", "resize 682 (gett upp)", "tryck 682→812"]);
+  lika(k.spar, ["fonster/knuff/ingen", "fonster/knuff/ingen", "fonster/knuff/ingen", "fonster/knuff/ingen", "fonster/knuff/hel"]);
+  k.kor("tryck");
+  lika(k.knuffar(), 5, "812 är friskt: inget mer att göra");
+});
+
+test("efter återkomsten kommer försöken tätt, så rutan inte hinner stå krympt", () => {
+  // 2026-12-22 07:29: första försöket som räknades kom två sekunder efter återkomsten.
   const k = knuffkedja(682, [682, 682, 812]);
-  k.kor("resize");
-  lika(k.knuffar(), 2, "resize och ett fördröjt försök – ingen av dem tog");
-  k.kor("resize");
-  lika(k.knuffar(), 2, "samma händelse på samma höjd provas inte om");
-  k.kor("tryck");
-  lika([k.knuffar(), k.window.innerHeight], [3, 812], "v450 gav upp här och fönstret blev kvar på 682");
-  lika(k.logg(), ["resize 682→682", "senare 682→682", "resize 682 (gett upp)", "tryck 682→812"]);
-  lika(k.spar, ["fonster/knuff/ingen", "fonster/knuff/ingen", "fonster/knuff/hel"]);
-  k.kor("tryck");
-  lika(k.knuffar(), 3, "812 är friskt: inget mer att göra");
+  k.kor("synlig");
+  lika([k.knuffar(), k.window.innerHeight], [3, 812]);
+  lika(k.logg(), ["synlig 682→682", "senare 682→682", "senare 682→812"]);
+  const senare = k.g.FONSTER_SENARE_MS;
+  lika(senare.length, 3);
+  sant(k.g.FONSTER_VANTA_MS <= 300 && senare[0] <= 300, "mätning och första omförsök inom en dryg halv sekund");
+  lika(k.vantan, [k.g.FONSTER_VANTA_MS, senare[0], k.g.FONSTER_VANTA_MS, senare[1], k.g.FONSTER_VANTA_MS], "varje miss väntar lite längre än den förra");
+});
+
+test("knuffen som blev hängande när appen lämnades tas över vid återkomsten", () => {
+  const k = knuffkedja(682, [682, 812]);
+  k.g.fonsterKoll("resize");                    // startar, men timrarna står still medan appen är dold
+  k.g.FONSTER.pagar -= 10000;                   // tio sekunder senare
+  k.g.fonsterKoll("synlig");
+  lika(k.knuffar(), 2, "återkomsten väntar inte på den gamla");
+  k.tom();
+  lika(k.window.innerHeight, 812);
+  lika(k.logg(), ["resize 682 (avbruten)", "synlig 682→812"], "den gamla knuffens sena svar räknas inte");
+  lika([k.g.FONSTER.uppgiven, !!k.g.FONSTER.pagar, k.knuffar()], [null, false, 2], "och den får varken ge upp eller starta omförsök");
+  lika(k.spar, ["fonster/knuff/hel"]);
 });
 
 test("ett friskt fönster på 812 knuffas aldrig – inte heller vid start", () => {
@@ -719,6 +772,7 @@ test("handknuffen från Skärmmått loggas men räknas inte i statistiken", () =
   const k = knuffkedja(682, [812]);
   k.g.fonsterKnuffa("hand", "hand"); k.tom();
   lika(k.logg(), ["hand 682→812"]);
+  sant(/^ Logg: \d\d:\d\d:\d\d,\d hand 682→812\.$/.test(k.g.fonsterLoggText()), "tiondelar i loggen: det är dem vi behöver se");
   lika(k.spar, []);
   lika(k.flikfalt(), 1, "flikfältets sänkning beror på höjden och mäts om efter varje knuff");
 });
@@ -799,4 +853,11 @@ test("kollen är kopplad till återkomst, storleksändring, tryck och utflykt", 
     sant(s.includes(bit), `saknar ${bit}`);
   }
   sant(/fonsterBorta\("ut"\)/.test(funktion("app.js", "openExternal")), "utflykten märks ut där den börjar");
+  // 2026-12-22 07:29: glidvägen (location.href) saknade märkningen, så fönstret knuffades
+  // på väg UT ur appen. Alla vägar som lämnar appen i samma flik går via markExternalNav.
+  sant(/fonsterBorta\("ut"\)/.test(funktion("app.js", "markExternalNav")), "även när sidan öppnas i samma flik");
+  // Metan ska vara återställd innan resultatet mäts, även när sidan inte ritas.
+  const reserv = Number(/setTimeout\(aterstall, (\d+)\)/.exec(funktion("app.js", "knuffaViewport"))[1]);
+  const vanta = sandlada([konstant("app.js", "FONSTER_VANTA_MS")], {}).FONSTER_VANTA_MS;
+  sant(reserv < vanta, `reservtimern (${reserv}) ska hinna före mätningen (${vanta})`);
 });
