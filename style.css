@@ -253,7 +253,7 @@ body {
   background: var(--bg); border-top: 1px solid var(--line);
   /* --sab = latchat safe-area-bottom (växer bara) → ingen höjdglidning när iOS
      avslöjar insetet efter cold launch. Fallback till live env innan latchning. */
-  padding-bottom: max(2px, calc(var(--sab, env(safe-area-inset-bottom)) - 30px));
+  padding-bottom: max(2px, calc(var(--sab, env(safe-area-inset-bottom)) - var(--tab-sank, 30px)));
 }
 /* Reservera barens höjd så inget innehåll göms bakom den (bara när baren syns) */
 body.tabbar-on #app-main { padding-bottom: var(--tabbar-h, 56px); }

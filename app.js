@@ -1541,9 +1541,23 @@ function updateTabbar() {
   // Flikfältet är fixed → reservera dess höjd på innehållet bara när det syns
   document.body.classList.toggle("tabbar-on", !hide);
   if (!hide) {
+    const sank = tabSank();   // före mätningen: sänkningen ändrar fältets höjd
+    if (sank === null) document.documentElement.style.removeProperty("--tab-sank");
+    else document.documentElement.style.setProperty("--tab-sank", sank + "px");
     const h = $("tabbar").offsetHeight; // tvingar reflow → korrekt höjd (inkl. env-padding)
     if (h) document.documentElement.style.setProperty("--tabbar-h", h + "px");
   }
+}
+
+// Hur långt flikfältet får sjunka in i hemindikatorns marginal. I hemskärmsappen slutar
+// fönstret normalt en statusradshöjd ovanför skärmens nederkant (812 av 874 på Toms
+// telefon), så marginalen behövs knappt: 30 px av den dras av. Men når fönstret ända ner
+// (874, sett 2026-12-22) finns ingen skärm under det, och då ska hela marginalen gälla –
+// annars hamnar flikarna över hemindikatorn. null = inte hemskärmsappen i stående läge;
+// då gäller stilmallens 30 px som förut.
+function tabSank() {
+  if (navigator.standalone !== true || window.innerWidth !== screen.width) return null;
+  return Math.max(0, Math.min(30, Math.round(screen.height) - Math.round(window.innerHeight)));
 }
 
 // iOS rapporterar safe-area-insetet först EFTER cold launch (när hemindikatorn dyker
@@ -1594,19 +1608,17 @@ function latchAppHeight() {
   }
 }
 
-// --- Skärmmått: mätning och manuellt prov, INGEN automatik ---
+// --- Skärmmått: mätning, manuella prov och automatisk knuff ---
 // Skyddet ovan räcker inte för den andra varianten av felet: efter en utflykt till en
 // extern sida i appens inbyggda webbläsare (AI-kontext, Bildsök) kan iOS lämna kvar
 // HELA fönstret för kort – innerHeight, dvh och allt som är fixed mot botten – så att
 // appen fyller ungefär tre fjärdedelar av skärmen tills telefonen vrids. Öppen
 // WebKit-bugg sedan 2022: https://bugs.webkit.org/show_bug.cgi?id=244264
 //
-// Då finns inget att jämföra innerHeight med, och ingen dokumenterad lagning. Att
-// blint sträcka ut skalet till screen.height vore en chansning: går ytan nedanför
-// inte att rita på hamnar knapparna utanför skärmen, vilket är värre än ett hoptryckt
-// kort. Därför bara det här tills en riktig telefon har svarat: raden Skärmmått under
-// Inställningar → Om visar måtten, och därifrån går två lagningar att prova för hand.
+// Raden Skärmmått under Inställningar → Om visar måtten och en logg över vad
+// automatiken (längre ner) har gjort, och därifrån går två lagningar att prova för hand.
 let hojdProv = false;
+const FONSTER = { pagar: false, borta: false, utflykt: 0, vakt: null, uppgiven: null, tider: [], logg: [], sat: 0 };
 function matProb(css) {
   const p = document.createElement("div");
   p.style.cssText = "position:fixed;left:0;top:0;width:0;visibility:hidden;pointer-events:none;" + css;
@@ -1614,6 +1626,19 @@ function matProb(css) {
   const h = Math.round(p.getBoundingClientRect().height);
   p.remove();
   return h;
+}
+// Statusradens höjd. iOS svarar ibland 0 strax efter start, så den mäts tills den finns
+// och sparas sedan. Taket: ett uppblåst värde skulle få ett för kort fönster att se friskt ut.
+function toppInset() {
+  if (!FONSTER.sat) FONSTER.sat = Math.max(0, Math.min(70, matProb("height:env(safe-area-inset-top)")));
+  return FONSTER.sat;
+}
+// Så länge statusraden inte gått att mäta antas den vara så hög den kan bli. Fel åt det
+// hållet betyder bara att ett lite för kort fönster lämnas i fred; fel åt andra hållet
+// knuffar ett friskt fönster, vilket var v450:s fel.
+const FONSTER_TOPP_OKAND = 70;
+function friskHojd() {
+  return Math.round(screen.height) - (toppInset() || FONSTER_TOPP_OKAND);
 }
 function skarmMatt() {
   const vv = window.visualViewport;
@@ -1626,23 +1651,26 @@ function skarmMatt() {
     fast: matProb("bottom:0"),
     body: Math.round(document.body.getBoundingClientRect().height),
     sab: matProb("height:env(safe-area-inset-bottom)"),
+    sat: toppInset(),
   };
-  // Facit finns bara i hemskärmsappen på iOS i stående läge: där täcker webbvyn hela
-  // skärmen (statusraden är genomskinlig), så fönstret SKA vara lika högt som skärmen.
+  // Facit finns bara i hemskärmsappen på iOS i stående läge, och det är skärmen MINUS
+  // statusraden: iOS drar av den från fönstret även när webbvyn ritas under den (Toms
+  // telefon: skärm 874, statusrad 62, friskt fönster 812). v450 räknade med hela
+  // skärmen och knuffade därför ett friskt fönster vid varje start.
   // I en vanlig flik äter verktygsfälten av höjden och fönstret är det som gäller.
   // iOS rapporterar alltid skärmens stående mått, därav breddjämförelsen.
   const helskarm = navigator.standalone === true && window.innerWidth === screen.width;
-  m.full = Math.max(m.fonster, helskarm ? m.skarm : 0);
+  m.full = Math.max(m.fonster, helskarm ? friskHojd() : 0);
   m.glapp = m.full - m.fonster;
   return m;
 }
 function skarmMattText(m) {
   return `skärm ${m.skarm} · fönster ${m.fonster} · synlig ${m.synlig}${m.forskjut ? "+" + m.forskjut : ""}`
-    + ` · dvh ${m.dvh} · lvh ${m.lvh} · svh ${m.svh} · fast ${m.fast} · body ${m.body} · sab ${m.sab}`;
+    + ` · dvh ${m.dvh} · lvh ${m.lvh} · svh ${m.svh} · fast ${m.fast} · body ${m.body} · sab ${m.sab} · topp ${m.sat}`;
 }
-// Prov 1: få iOS att räkna om viewporten utan att telefonen vrids. Viewport-metan
+// Knuffen: få iOS att räkna om viewporten utan att telefonen vrids. Viewport-metan
 // byts och sätts tillbaka, och sidan knuffas en pixel (i buggrapporten rättar en
-// scrollning dvh). Ingen vet om det hjälper – det är det provet ska visa.
+// scrollning dvh). På Toms telefon tog den 682 → 812 när den kördes för hand.
 function knuffaViewport() {
   const meta = document.querySelector('meta[name="viewport"]');
   if (!meta) return;
@@ -1679,85 +1707,156 @@ async function openSkarmMatt() {
   const val = await actionSheet("Skärmmått", [
     { label: "Knuffa viewporten (prov 1)", value: "knuff" },
     { label: hojdProv ? "Sluta fylla skärmen" : "Fyll skärmen (prov 2)", value: "fyll" },
-  ], skarmMattText(m) + (m.glapp > APP_H_TROSKEL ? ` – fönstret är ${m.glapp} för kort.` : " – fönstret fyller skärmen.") + fonsterLoggText());
-  if (val === "knuff") knuffaViewport();
+  ], skarmMattText(m) + (m.glapp > APP_H_TROSKEL ? ` – fönstret är ${m.glapp} för kort.` : " – fönstret har rätt höjd.") + fonsterLoggText());
+  if (val === "knuff") fonsterKnuffa("hand", "hand");
   if (val === "fyll") { hojdProv = !hojdProv; latchAppHeight(); updateTabbar(); }
   // Rita om raden när iOS hunnit svara, så en skärmdump visar måtten EFTER provet.
   if (val) setTimeout(() => { if (activeScreen === "settings") renderSettingsScreen(); }, 400);
 }
 
-// --- Automatisk knuff (v450) ---
-// Första svaret från en riktig telefon (Tom 2026-12-21, skärm 874): efter AI-kontext
-// var fönstret 682, och knuffen (prov 1) gav 812. Det är inte hela vägen – 62 saknas –
-// men mycket bättre, så knuffen körs nu av sig själv när fönstret är för kort.
-// Vi vet inte vilka händelser iOS skickar när den inbyggda webbläsaren stängs, därför
-// flera utlösare (synlig, fokus, pageshow, resize och första trycket), och en logg som
-// syns under Skärmmått så nästa skärmdump visar vad som utlöste och vad det gav.
+// --- Automatisk knuff (v450, omgjord i v451) ---
+// Toms telefon (skärm 874): friskt fönster 812, efter AI-kontext 682, och knuffen för
+// hand tar 682 → 812. v450 körde knuffen av sig själv men gjorde två fel: den trodde att
+// 812 var 62 för kort (och knuffade ett friskt fönster till 874), och när knuffen vid
+// resize inte tog spärrade den även trycken efteråt, så felet blev kvar.
+//
+// Vi vet fortfarande inte vilka händelser iOS skickar när den inbyggda webbläsaren
+// öppnas och stängs. Därför flera lager, där varje lager klarar sig utan de andra:
+//   1. händelserna (synlig, fokus, pageshow, resize) och ett fördröjt försök efter en miss
+//   2. en vakt som under en utflykt ser efter när appen har fokus igen
+//   3. trycket – det enda som säkert betyder att man är tillbaka. Två försök per höjd.
+// Allt hamnar i en logg som syns under Skärmmått, så en skärmdump visar vad som hände.
 const FONSTER_TAK_PER_MIN = 5;       // hårt tak, vad som än utlöser
 const FONSTER_VANTA_MS = 450;        // så länge får iOS på sig innan resultatet mäts
-const FONSTER = { pagar: false, uppgiven: null, tider: [], logg: [] };
+const FONSTER_SENARE_MS = 1200;      // det fördröjda försöket efter en knuff som inte tog
+const FONSTER_TRYCK_MS = 250;        // låter trycket bli klart före kollen
+const FONSTER_TRYCK_FORSOK = 2;      // misslyckade knuffar efter tryck, per höjd
+const FONSTER_VAKT_MS = 700;
+const FONSTER_VAKT_NAD = 4;          // varv vakten väntar på att se appen tappa fokus
+const FONSTER_VAKT_VARV = 900;       // ≈ tio minuter, sedan ger den sig
+const FONSTER_LOGG_MAX = 12;
+const FONSTER_ATERKOMST = ["synlig", "fokus", "pageshow", "åter"];
 function fonsterGlapp() {
-  // Samma facit som skarmMatt(): bara hemskärmsappen i stående läge har ett.
+  // Samma facit som skarmMatt(): skärmen minus statusraden, bara i hemskärmsappen i
+  // stående läge. Högre än så är inget glapp.
   const helskarm = navigator.standalone === true && window.innerWidth === screen.width;
-  return helskarm ? Math.max(0, Math.round(screen.height) - Math.round(window.innerHeight)) : 0;
+  return helskarm ? Math.max(0, friskHojd() - Math.round(window.innerHeight)) : 0;
 }
-// Ska vi knuffa nu? uppgiven = höjden där senaste knuffen inte hjälpte: där provas den
-// inte om (annars knuffas det vid varje tryck) förrän fönstret ändrats eller man
-// kommit tillbaka till appen (nyttTillfalle).
-function fonsterBeslut(st, hojd, glapp, nu, nyttTillfalle) {
-  if (glapp <= APP_H_TROSKEL) return { knuffa: false, uppgiven: null };
-  if (st.pagar) return { knuffa: false, uppgiven: st.uppgiven };
-  const uppgiven = nyttTillfalle ? null : st.uppgiven;
-  if (hojd === uppgiven) return { knuffa: false, uppgiven };
-  if (st.tider.filter((t) => nu - t < 60000).length >= FONSTER_TAK_PER_MIN) return { knuffa: false, uppgiven };
-  return { knuffa: true, uppgiven };
+// Ska vi knuffa nu? uppgiven = { hojd, tryck, senare }: höjden där en knuff inte tog, hur
+// många tryck som provat där och om det fördröjda försöket är gjort. En händelse provar
+// inte om på samma höjd; trycket och det fördröjda försöket har egna försök. Ändras
+// höjden eller kommer man tillbaka till appen börjar allt om.
+function fonsterBeslut(st, hojd, glapp, nu, ursprung) {
+  if (glapp <= APP_H_TROSKEL) return { knuffa: false, uppgiven: null, skal: "" };
+  if (st.pagar) return { knuffa: false, uppgiven: st.uppgiven, skal: "pågår" };
+  if (st.borta) return { knuffa: false, uppgiven: st.uppgiven, skal: "borta" };
+  const u = st.uppgiven && st.uppgiven.hojd === hojd && !FONSTER_ATERKOMST.includes(ursprung) ? st.uppgiven : null;
+  if (u) {
+    const kvar = ursprung === "tryck" ? u.tryck < FONSTER_TRYCK_FORSOK : ursprung === "senare" ? !u.senare : false;
+    if (!kvar) return { knuffa: false, uppgiven: u, skal: "gett upp" };
+  }
+  if (st.tider.filter((t) => nu - t < 60000).length >= FONSTER_TAK_PER_MIN) return { knuffa: false, uppgiven: u, skal: "tak" };
+  return { knuffa: true, uppgiven: u, skal: "" };
 }
 // Knuffen flyttar sidan en pixel och byter viewport-metan: inte mitt i en inmatning,
-// och inte medan appen ligger dold bakom den inbyggda webbläsaren.
+// och inte medan appen ligger dold.
 function fonsterHinder() {
   if (document.visibilityState !== "visible") return true;
   const el = document.activeElement;
   return !!(el && (/^(INPUT|TEXTAREA|SELECT)$/.test(el.tagName) || el.isContentEditable));
 }
-function fonsterKoll(orsak, nyttTillfalle) {
-  const fore = Math.round(window.innerHeight), nu = Date.now();
-  const b = fonsterBeslut(FONSTER, fore, fonsterGlapp(), nu, !!nyttTillfalle);
-  FONSTER.uppgiven = b.uppgiven;
-  if (!b.knuffa || fonsterHinder()) return;
-  FONSTER.pagar = true;
-  FONSTER.tider = FONSTER.tider.filter((t) => nu - t < 60000).concat(nu);
-  knuffaViewport();
-  setTimeout(() => {
-    FONSTER.pagar = false;
-    const efter = Math.round(window.innerHeight);
-    FONSTER.logg = FONSTER.logg.concat({ nar: nu, orsak, fore, efter }).slice(-8);
-    track("fonster/knuff/" + (fonsterGlapp() <= APP_H_TROSKEL ? "hel" : efter > fore ? "delvis" : "ingen"));
-    if (efter > fore) fonsterKoll("omprov");   // hjälpte: prova om resten också släpper
-    else FONSTER.uppgiven = efter;             // hjälpte inte: inte igen på samma höjd
-  }, FONSTER_VANTA_MS);
+function fonsterLogga(rad) {
+  const sist = FONSTER.logg[FONSTER.logg.length - 1];
+  if (sist && sist.orsak === rad.orsak && sist.fore === rad.fore && sist.efter === rad.efter && (sist.skal || "") === (rad.skal || "")) {
+    sist.n = (sist.n || 1) + 1;
+    return;
+  }
+  FONSTER.logg = FONSTER.logg.concat(rad).slice(-FONSTER_LOGG_MAX);
 }
 function fonsterLoggText() {
   if (!FONSTER.logg.length) return "";
   const kl = (t) => new Date(t).toLocaleTimeString("sv-SE");
-  return " Automatiska knuffar: " + FONSTER.logg.map((r) => `${kl(r.nar)} ${r.orsak} ${r.fore}→${r.efter}`).join(" · ") + ".";
+  const rad = (r) => `${kl(r.nar)} ${r.orsak} ${r.fore}${r.efter === undefined ? "" : "→" + r.efter}${r.skal ? " (" + r.skal + ")" : ""}${r.n > 1 ? " ×" + r.n : ""}`;
+  return " Logg: " + FONSTER.logg.map(rad).join(" · ") + ".";
+}
+// Utflykt: en extern sida öppnas ovanpå appen (eller appen tappar fokus av annat skäl).
+// Fönstret krymper ofta redan då, och en knuff under webbläsaren är bortkastad – så
+// inget knuffas förrän man är tillbaka. Vakten finns för att iOS kanske inte säger till.
+function fonsterBorta(orsak) {
+  if (navigator.standalone !== true) return;
+  fonsterLogga({ nar: Date.now(), orsak, fore: Math.round(window.innerHeight) });
+  if (FONSTER.borta) return;
+  FONSTER.borta = true;
+  FONSTER.utflykt++;
+  let varv = 0, settBorta = false;
+  FONSTER.vakt = setInterval(() => {
+    varv++;
+    const hemma = document.visibilityState === "visible" && document.hasFocus();
+    if (!hemma) settBorta = true;
+    // Har vakten aldrig sett appen tappa fokus märker hasFocus() kanske inte webbläsaren
+    // ovanpå. Då väntar den några varv och släpper sedan, så resize och tryck får ta över.
+    if (hemma && (settBorta || varv >= FONSTER_VAKT_NAD)) fonsterKoll("åter");
+    else if (varv >= FONSTER_VAKT_VARV) fonsterHemma();
+  }, FONSTER_VAKT_MS);
+}
+function fonsterHemma() {
+  FONSTER.borta = false;
+  if (FONSTER.vakt) { clearInterval(FONSTER.vakt); FONSTER.vakt = null; }
+}
+// ursprung styr vad en miss leder till: "hand" (Skärmmått) loggas bara.
+function fonsterKnuffa(orsak, ursprung) {
+  const fore = Math.round(window.innerHeight), nu = Date.now();
+  FONSTER.pagar = true;
+  if (ursprung !== "hand") FONSTER.tider = FONSTER.tider.filter((t) => nu - t < 60000).concat(nu);
+  knuffaViewport();
+  setTimeout(() => {
+    FONSTER.pagar = false;
+    const efter = Math.round(window.innerHeight), frisk = fonsterGlapp() <= APP_H_TROSKEL;
+    fonsterLogga({ nar: nu, orsak, fore, efter });
+    updateTabbar();
+    if (ursprung === "hand") return;
+    track("fonster/knuff/" + (frisk ? "hel" : efter > fore ? "delvis" : "ingen"));
+    if (frisk) { FONSTER.uppgiven = null; return; }
+    if (efter > fore) { fonsterKoll("omprov"); return; }   // hjälpte halvvägs: prova om resten släpper
+    const u = FONSTER.uppgiven && FONSTER.uppgiven.hojd === efter ? FONSTER.uppgiven : { hojd: efter, tryck: 0, senare: false };
+    FONSTER.uppgiven = { hojd: efter, tryck: u.tryck + (ursprung === "tryck" ? 1 : 0), senare: u.senare || ursprung === "senare" };
+    // En händelse kan ha kommit mitt i stängningen av webbläsaren: ett försök till strax.
+    if (ursprung !== "tryck" && ursprung !== "senare") setTimeout(() => fonsterKoll("senare"), FONSTER_SENARE_MS);
+  }, FONSTER_VANTA_MS);
+}
+function fonsterKoll(orsak) {
+  const varBorta = FONSTER.borta;
+  if (orsak === "tryck" || FONSTER_ATERKOMST.includes(orsak)) fonsterHemma();
+  const fore = Math.round(window.innerHeight), nu = Date.now();
+  const b = fonsterBeslut(FONSTER, fore, fonsterGlapp(), nu, orsak);
+  FONSTER.uppgiven = b.uppgiven;
+  const skal = !b.knuffa ? b.skal || (varBorta ? "friskt" : "") : fonsterHinder() ? "skriver/dold" : "";
+  if (skal) fonsterLogga({ nar: nu, orsak, fore, skal });
+  if (b.knuffa && !skal) fonsterKnuffa(orsak, orsak);
+}
+// pointerup kommer före click. Trycket som ÖPPNAR en extern sida får inte räknas som att
+// man är tillbaka, så kollen körs bara om ingen utflykt har börjat sedan trycket.
+function fonsterTryck() {
+  const utflykt = FONSTER.utflykt;
+  setTimeout(() => { if (utflykt === FONSTER.utflykt) fonsterKoll("tryck"); }, FONSTER_TRYCK_MS);
 }
 
 latchSafeArea();
 latchAppHeight();
 ["resize", "orientationchange"].forEach((ev) =>
   window.addEventListener(ev, () => { latchSafeArea(); latchAppHeight(); updateTabbar(); fonsterKoll("resize"); }));
-window.addEventListener("pageshow", () => { latchSafeArea(); latchAppHeight(); updateTabbar(); fonsterKoll("pageshow", true); });
-window.addEventListener("focus", () => fonsterKoll("fokus", true));
-// Skulle iOS inte skicka någon av händelserna ovan fångar första trycket felet. Kollen
-// är två egenskapsläsningar när fönstret är friskt. Fördröjningen låter trycket bli klart.
-document.addEventListener("pointerup", () => setTimeout(() => fonsterKoll("tryck"), 250), { passive: true, capture: true });
+window.addEventListener("pageshow", () => { latchSafeArea(); latchAppHeight(); updateTabbar(); fonsterKoll("pageshow"); });
+window.addEventListener("focus", () => fonsterKoll("fokus"));
+window.addEventListener("blur", () => fonsterBorta("blur"));
+// Skulle iOS inte skicka någon av händelserna fångar trycket felet. Kollen är två
+// egenskapsläsningar när fönstret är friskt.
+document.addEventListener("pointerup", fonsterTryck, { passive: true, capture: true });
 document.addEventListener("visibilitychange", () => {
-  if (document.visibilityState !== "visible") return;
+  if (document.visibilityState !== "visible") { fonsterBorta("dold"); return; }
   latchSafeArea(); latchAppHeight(); updateTabbar();
-  fonsterKoll("synlig", true);
-  // Om iOS ställer om fönstret först efter en stund. Inget nytt tillfälle: har knuffen
-  // redan gett upp på den här höjden provas den inte om (det vore bara flimmer).
-  setTimeout(() => fonsterKoll("synlig+"), 1500);
+  fonsterKoll("synlig");
+  // Om iOS ställer om fönstret först efter en stund.
+  setTimeout(() => fonsterKoll("senare"), 1500);
   // Appen kan ha legat i bakgrunden medan nya uttalsfiler publicerades.
   if (currentSubject) loadAudioMap(subjectLang(currentSubject));
 });
@@ -5109,6 +5208,7 @@ function nearestFan(px,py){
 function openExternal(url, viaTap){
   if (viaTap) {
     try {
+      fonsterBorta("ut");   // sidan öppnas ovanpå appen: knuffa inte förrän man är tillbaka
       const a = document.createElement("a");
       a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer"; a.style.display = "none";
       document.body.appendChild(a);
@@ -8753,7 +8853,7 @@ function hfStartListening(resetTimer) {
 // =========================================================================
 //  PWA + start
 // =========================================================================
-const APP_VERSION = "v450";
+const APP_VERSION = "v451";
 const versionTag = $("version-tag"); // kan saknas om en gammal cachad index.html serveras
 let availableVersion = null; // version som ligger på servern, om den skiljer sig
 // Är appen sparad för offline? Går annars inte att veta förrän man står utan nät och
