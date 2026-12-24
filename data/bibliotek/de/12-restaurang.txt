@@ -1,0 +1,99 @@
+# Tyska till master/12-restaurang.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- på restaurangen ---
+restaurang;das Restaurant
+kafe;das Café
+bar;die Bar
+lunchrestaurang;die Kantine;personalmatsal, lunchrestaurang
+bord;der Tisch;bord
+meny;die Speisekarte;meny, matsedel
+servitor;der Kellner
+servitris;die Kellnerin
+kock;der Koch
+bestalla;bestellen
+bestallning;die Bestellung
+nota;die Rechnung
+dricks;das Trinkgeld
+kontanter;das Bargeld {das Bargeld, kein Plural}
+betalkort;die Kreditkarte;kreditkort, betalkort
+vaxel;das Wechselgeld;växel (pengar tillbaka)
+portion;die Portion
+lunch;das Mittagessen
+middag;das Abendessen
+ata-frukost;frühstücken
+ata-lunch;zu Mittag essen {isst zu Mittag · aß zu Mittag · hat zu Mittag gegessen}
+ata-middag;zu Abend essen {isst zu Abend · aß zu Abend · hat zu Abend gegessen}
+
+# --- rätter och tillagning ---
+ratt;das Gericht
+forratt;die Vorspeise;förrätt
+varmratt;das Hauptgericht
+efterratt;der Nachtisch
+soppa;die Suppe
+sallad;der Salat
+stekt;gebraten
+kokt;gekocht
+ugnsbakad;gebacken;ugnsbakad, bakad
+grillad;gegrillt
+ra;roh
+farsk;frisch
+
+# --- smak ---
+smak;der Geschmack
+god;lecker
+salt;salzig
+sot;süß
+sur;sauer
+bitter;bitter
+stark;scharf
+hungrig;hungrig
+matt;satt
+vegetarisk;vegetarisch
+allergi;die Allergie
+
+# --- på bordet ---
+tallrik;der Teller
+gaffel;die Gabel
+kniv;das Messer
+sked;der Löffel
+glas;das Glas
+kopp;die Tasse
+vinglas;das Weinglas
+flaska;die Flasche
+servett;die Serviette
+
+# --- fraser ---
+f-ett-bord-for-tva-tack;Einen Tisch für zwei, bitte.
+f-kan-jag-fa-menyn;Kann ich bitte die Speisekarte haben?
+f-jag-tar;Ich nehme das Schnitzel.;Jag tar schnitzeln.
+f-notan-tack;Die Rechnung, bitte.
+f-kan-jag-betala-med-kort;Kann ich mit Karte zahlen?
+f-smaklig-maltid;Guten Appetit!
+f-det-var-jattegott;Es war sehr lecker.
+f-vad-rekommenderar-ni;Was empfehlen Sie?
+f-ar-det-ledigt-har;Ist hier noch frei?
+f-jag-ar-vegetarian;Ich bin Vegetarier.;Jag är vegetarian. (en kvinna säger Vegetarierin)
+f-jag-ar-allergisk-mot;Ich bin allergisch gegen Nüsse.;Jag är allergisk mot nötter.
+f-utan-kott-tack;Ohne Fleisch, bitte.
+f-en-ol-till-tack;Noch ein Bier, bitte.
+f-ata-har-eller-ta-med;Zum Hieressen oder zum Mitnehmen?
+f-jag-tar-med-det;Zum Mitnehmen, bitte.;Att ta med, tack.
+f-vi-vill-betala-var-for;Wir möchten getrennt zahlen.
+f-det-har-har-jag-inte;Das habe ich nicht bestellt.
+f-behall-vaxeln;Stimmt so.;Behåll växeln. (ordagrant: det stämmer så)
+f-har-ni-en-meny-pa;Haben Sie eine Speisekarte auf Englisch?
+
+# --- lokalt ---
++;Prost!;Skål!;1;f
++;Zusammen oder getrennt?;Tillsammans eller var för sig? (frågan när man ska betala);2;f
++;die Kneipe;krog, pub;2;s
++;der Imbiss;gatukök, snabbmatsställe;2;s
++;der Biergarten;ölträdgård (uteservering under träden);2;s
++;das Schnitzel;schnitzel;2;s
++;das Tagesgericht;dagens rätt;2;s
++;das Menü;meny med flera rätter till fast pris (inte matsedeln);3;s
++;die EC-Karte;bankkort (tyskt debetkort, tas på fler ställen än kreditkort);3;s
++;das Leitungswasser;kranvatten (serveras sällan på restaurang);3;s
++;Mahlzeit!;Hej! (hälsning vid lunchtid, särskilt på jobbet);3;f

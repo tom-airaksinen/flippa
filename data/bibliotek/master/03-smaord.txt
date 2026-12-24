@@ -32,7 +32,7 @@ fa;få, för lite;little|few;2;o
 nagra;några, ett par;few|several|some;2;o
 alla;alla;all|everyone|everybody;1;o
 allt;allt;everything|all;1;o
-ingenting;ingenting (också: det gör inget);nothing;1;o
+ingenting;ingenting;nothing;1;o
 nagonting;någonting;something;2;o
 nagon;någon;someone|somebody;2;o
 ingen;ingen;nobody|no one;2;o
@@ -47,12 +47,12 @@ tillsammans;tillsammans;together;2;o
 ensam;ensam, själv;alone|oneself|self|myself;3;o
 
 # --- prepositioner ---
-i;i, in i (skrivs у mellan konsonanter);in|at;1;o
-hos;hos (у мене є = jag har), variant av в;at|by|in;1;o
+i;i, in i;in|at;1;o
+hos;hos;at|by|in;1;o
 pa;på, till (en plats);on|onto|at;1;o
-med;med (också: från, ur);with|from;1;o
+med;med;with|from;1;o
 till;till, fram till;to|until|before;1;o
-fran;från (en person eller en punkt);from;2;o
+fran;från;from;2;o
 utan;utan;without;1;o
 for-2;för, åt (avsedd för);for;1;o
 om-2;om (angående);about;1;o
@@ -60,10 +60,10 @@ efter;efter;after;1;o
 fore;före, framför;before|in front of;2;o
 under;under;under|below;2;o
 over;över, ovanför;above|over;2;o
-bakom;bakom (också: betala för, om en timme);behind|beyond|for;2;o
+bakom;bakom;behind|beyond|for;2;o
 mellan;mellan;between;2;o
 bredvid;bredvid, vid;near|by|beside|next to;1;o
-genom;genom, tvärs över (också: om en stund);through|across|via;2;o
+genom;genom, tvärs över;through|across|via;2;o
 langs;längs;along;3;o
 runt;runt, omkring;around;3;o
 mittemot;mittemot;opposite|across from;2;o
@@ -91,8 +91,8 @@ nagonstans;någonstans;somewhere;3;o
 # --- min, din, den här ---
 min;min;my|mine;1;o
 din;din;your|thy;1;o
-hans;hans (också: honom, den);his|him;1;o
-hennes;hennes (också: henne);her|hers;1;o
+hans;hans;his|him;1;o
+hennes;hennes;her|hers;1;o
 var;vår (som tillhör oss);our;1;o
 er;er;your;1;o
 deras;deras;their;2;o
@@ -106,14 +106,14 @@ daligt;dåligt;badly|bad|poorly;2;o
 snabbt;snabbt;quickly|fast;2;o
 langsamt;långsamt;slowly;2;o
 igen;igen, på nytt;again;2;o
-precis;precis, exakt (också: säkert);exactly|precisely|accurately;2;o
+precis;precis, exakt;exactly|precisely|accurately;2;o
 verkligen;verkligen, faktiskt;really|indeed|truly;3;o
 sarskilt;särskilt;especially|particularly;3;o
 vanligtvis;vanligtvis;usually;3;o
 plotsligt;plötsligt;suddenly;3;o
 antligen;äntligen;finally|at last;3;o
 tyvarr;tyvärr;;2;f
-behovs;behövs (мені потрібно = jag behöver);needed|necessary|need;1;o
+behovs;det behövs;needed|necessary|need;1;o
 
 # --- fraser ---
 f-jag-ocksa;Jag också.;;1;f

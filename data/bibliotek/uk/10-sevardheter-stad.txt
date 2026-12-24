@@ -11,7 +11,7 @@
 stad;місто
 centrum;центр
 gata;вулиця
-torg;площа
+torg;площа;torg (också: yta)
 aveny;проспект
 grand;провулок
 stadsdel;район
@@ -23,7 +23,7 @@ bank;банк
 bankomat;банкомат
 post;пошта
 bibliotek;бібліотека
-gathorn;ріг
+gathorn;ріг;gathörn (också: horn)
 by;село
 huvudstad;столиця
 invanare;мешканець
@@ -36,7 +36,7 @@ museum;музей
 kyrka;церква
 katedral;собор
 kloster;монастир
-slott;замок
+slott;замок;slott, borg (också: lås)
 fastning;фортеця
 palats;палац
 monument;пам'ятник
@@ -46,12 +46,12 @@ utstallning;виставка
 galleri;галерея
 tavla;картина
 konst;мистецтво
-historia;історія
+historia;історія;historia (också: berättelse)
 kultur;культура
 arkitektur;архітектура
 arhundrade;століття
 krig;війна
-fred;мир
+fred;мир;fred (också: värld)
 gamla-stan;старе місто
 guidad-tur;екскурсія
 guide;гід
@@ -72,10 +72,10 @@ promenera;гуляти
 promenad;прогулянка
 
 # --- väderstreck ---
-norr;північ
+norr;північ;norr (också: midnatt)
 soder;південь
-oster;схід
-vaster;захід
+oster;схід;öster (också: soluppgång)
+vaster;захід;väster (också: solnedgång)
 
 # --- fraser ---
 f-var-ligger;Де знаходиться музей?;Var ligger museet?

@@ -1,0 +1,122 @@
+# Italienska till master/01-halsningar-grunderna.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- hälsa och ta farväl ---
+hej;ciao;hej, hej då (till vänner)
+hej-2;salve;hej, god dag (artigt men inte stelt)
+god-morgon;buongiorno;god morgon, god dag
+god-kvall;buonasera
+god-natt;buonanotte
+hej-da;arrivederci
+hej-da-2;-
+vi-ses;ci vediamo
+vi-ses-i-morgon;a domani
+valkommen;benvenuto;välkommen (till en kvinna: benvenuta)
+ha-det-bra;stammi bene;ha det bra, sköt om dig (till någon man duar)
+lycka-till;buona fortuna
+
+# --- artighet ---
+tack;grazie
+tack-sa-mycket;grazie mille
+varsagod;per favore
+ursakta;scusi
+forlat;scusa
+ursakta-mig;mi scusi
+ingen-orsak;prego;ingen orsak, varsågod (svar på tack)
+det-gor-inget;non fa niente
+ja;sì
+nej;no
+kanske;forse
+bra;bene;bra (hur något går eller hur man mår)
+sjalvklart;certo
+garna;volentieri
+
+# --- presentera sig ---
+namn;il nome
+efternamn;il cognome
+f-vad-heter-du;Come ti chiami?
+f-vad-heter-ni;Come si chiama?;Vad heter ni? (artigt, till en person)
+f-jag-heter;Mi chiamo Anna.;Jag heter Anna.
+f-trevligt-att-traffas;Piacere!;Trevligt att träffas!
+f-hur-ar-laget;Come va?
+f-bra-tack;Bene, grazie.
+f-och-du;E tu?
+f-och-ni;E Lei?;Och ni? (artigt, till en person)
+f-sadar;Così così.
+f-varifran-kommer-du;Di dove sei?
+f-jag-kommer-fran-sverige;Vengo dalla Svezia.
+sverige;la Svezia
+landet;l'Italia (f);Italien
+svensk;lo svedese, la svedese;svensk (person)
+landsman;l'italiano, l'italiana;italienare
+spraket;l'italiano (m) {-};italienska (språket)
+svenska;lo svedese
+engelska;l'inglese (m) {-}
+
+# --- pronomen och frågeord ---
+jag;io
+du;tu
+han;lui
+hon;lei;hon (med stor bokstav, Lei: ni, artigt till en person)
+det;-
+vi;noi
+ni;voi
+de;loro
+det-har;questo
+vem;chi
+f-vad;che cosa;vad (i tal ofta bara cosa)
+var;dove;var, vart
+vart;-
+varifran;da dove
+nar;quando
+varfor;perché;varför (också: därför att)
+hur;come
+hur-mycket;quanto;hur mycket (hur många: quanti)
+vilken;quale
+vems;di chi
+
+# --- förstå varandra ---
+tala;parlare
+forsta;capire
+veta;sapere {avere};att veta, kunna (ha lärt sig)
+vilja;volere {avere}
+ha;avere
+sprak;la lingua
+ord;la parola
+fraga;la domanda
+svar;la risposta
+finns;c'è;det finns, det är (flera: ci sono)
+finns-inte;non c'è;det finns inte
+har;qui
+dar;lì
+man-kan;si può
+man-far-inte;non si può
+man-maste;bisogna
+
+# --- fraser ---
+f-jag-forstar-inte;Non capisco.
+f-jag-vet-inte;Non lo so.
+f-talar-ni-engelska;Parla inglese?;Talar ni engelska? (artigt)
+f-jag-talar-lite;Parlo un po' di italiano.;Jag talar lite italienska.
+f-langsammare-tack;Più piano, per favore.
+f-vad-ar-det-har;Che cos'è questo?
+f-var-ar-toaletten;Dov'è il bagno?
+f-jag-har-en-fraga;Ho una domanda.
+f-kan-ni-saga-det-en;Può ripetere, per favore?
+f-vad-betyder-det;Che cosa vuol dire?
+f-hur-sager-man;Come si dice in italiano?;Hur säger man det på italienska?
+f-jag-lar-mig;Sto imparando l'italiano.;Jag lär mig italienska.
+f-kan-ni-skriva-det;Me lo può scrivere?
+
+# --- lokalt: italienska hälsningar och tilltal ---
++;va bene;okej, det går bra;1;f
++;Come stai?;Hur mår du?;1;f
++;Come sta?;Hur mår ni? (artigt, till en person);1;f
++;a presto;vi ses snart;2;f
++;di niente;ingen orsak (vardagligt svar på tack);2;f
++;permesso;ursäkta, får jag komma förbi? (också när man kliver in hos någon);2;o
++;signora;frun (artigt tilltal: Buongiorno, signora. Till en man: signore);2;o
++;Pronto?;Hallå? (när man svarar i telefon);2;f
++;in bocca al lupo;lycka till (ordagrant: i vargens gap, man svarar crepi);2;f
++;Tanti auguri!;Grattis!, Lyckönskningar! (födelsedag och högtider);2;f

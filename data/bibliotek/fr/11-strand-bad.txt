@@ -1,0 +1,75 @@
+# Franska till master/11-strand-bad.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- vid vattnet ---
+strand;la plage
+hav;la mer
+strand-2;la côte;kust
+sand;le sable
+vag;la vague
+skugga;l'ombre (f)
+o;l'île (f)
+vik;la baie
+klippa;le rocher;klippa, klippblock
+strandpromenad;le front de mer;strandpromenad, gatan längs havet
+badort;la station balnéaire;badort
+strom;le courant
+storm;la tempête
+djup;profond
+grund;peu profond
+
+# --- bada och sola ---
+simma;nager
+bada;se baigner
+sola;bronzer;att sola, bli brun
+dyka;plonger
+drunkna;se noyer;att drunkna
+solbranna;le bronzage
+baddrakt;le maillot de bain;baddräkt, badkläder
+badbyxor;le short de bain;badshorts
+badtofflor;les tongs (f pl.);flipflops, badtofflor
+solstol;le transat
+parasoll;le parasol
+badhandduk;la serviette de plage
+solkram;la crème solaire
+solglasogon;les lunettes de soleil
+uthyrning;la location
+omkladningsrum;le vestiaire
+badvakt;le maître-nageur
+livboj;la bouée de sauvetage
+luftmadrass;le matelas gonflable
+gummibat;le bateau gonflable;gummibåt (uppblåsbar)
+cyklop;le masque
+dykning;la plongée
+manet;la méduse
+snacka;le coquillage
+vattentemperatur;la température de l'eau
+bastu;le sauna
+badhus;le hammam;hamam, ångbad
+aventyrsbad;le parc aquatique
+
+# --- fraser ---
+f-var-ligger-narmaste-strand;Où est la plage la plus proche?
+f-kan-man-bada-har;On peut se baigner ici?
+f-ar-vattnet-varmt;L'eau est bonne?;Är vattnet varmt? (ordagrant: är vattnet bra?)
+f-vattnet-ar-kallt;L'eau est froide.
+f-vad-kostar-en-solstol;Combien coûte un transat?
+f-ar-det-djupt-har;C'est profond ici?
+f-jag-kan-inte-simma;Je ne sais pas nager.
+f-vi-gar-och-badar;On va se baigner!
+bad-forbjudet;Baignade interdite
+f-kan-ni-halla-ett-oga;Vous pouvez surveiller mes affaires?
+f-jag-har-brant-mig-i;J'ai pris un coup de soleil.
+
+# --- lokalt: Frankrikes kuster och strandliv ---
++;la Méditerranée;Medelhavet;2;s
++;l'Atlantique (m);Atlanten;2;s
++;la Côte d'Azur;Franska rivieran;2;s
++;la marée;tidvatten (marée haute = flod, marée basse = ebb);2;s
++;la baignade surveillée;bevakat bad (skylt);3;s
++;le drapeau rouge;röd flagg (badförbud);3;s
++;la falaise;brant klippa mot havet (som i Normandie);3;s
++;le pédalo;trampbåt;3;s
++;la bouée;badring, boj;3;s
++;le beignet;munk (säljs på stranden);3;s

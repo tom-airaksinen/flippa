@@ -10,6 +10,9 @@
    type: "new" | "improved" | "fixed"   ·   hi: true = höjdpunkt (visas i "Vad är nytt")
    ico/desc används bara för höjdpunkter (kort-vyn). */
 const CHANGELOG = [
+  { date: "24 december 2026", ver: "v455", items: [
+    { t: "Färdiga paket för spanska, franska, italienska och tyska: Resa och vardag, 20 lektioner och runt 1 900 ord per språk, med verbformer, plural och fraser i varje lektion. Det spanska paketet ersätter det gamla på 12 lektioner – har du redan hämtat det får du bara det nya när du hämtar igen.", type: "new", hi: true, ico: "🌍", desc: "Grundkurs i 20 lektioner för spanska, franska, italienska och tyska." },
+  ] },
   { date: "24 december 2026", ver: "v454", items: [
     { t: "Ukrainskans paket Resa och vardag är komplett: 20 lektioner och 1 852 ord, från hälsningar och siffror till hotell, restaurang, hälsa och familj. Har du redan provlektionen får du bara det nya när du hämtar igen.", type: "new" },
   ] },

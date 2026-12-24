@@ -12,10 +12,10 @@ gast;gäst;guest;2;s
 turist;turist;tourist;1;s
 utlanning;utlänning;foreigner;3;s
 land;land;country;1;s
-alder;ålder (också: århundrade);age|century;3;s
+alder;ålder;age|century;3;s
 problem;problem;problem;1;s
 sak;sak, grej;thing;2;s
-f-sanning;sanning (också: det stämmer, eller hur?);truth;2;s
+f-sanning;sanning;truth;2;s
 skamt;skämt;joke;3;s
 nyhet;nyhet;news;3;s
 glad;glad (över något);glad|pleased|happy;1;a
@@ -24,14 +24,14 @@ ledsen;ledsen, sorgsen;sad|sorrowful;2;a
 arg;arg, elak;angry|evil|wicked|mad;3;a
 trott;trött;tired;1;a
 nojd;nöjd;satisfied|content|pleased;3;a
-gift;gift (om en man);married;3;a
+gift;gift;married;3;a
 saker;säker (på sin sak);sure|certain|confident;3;a
 skamta;att skämta;joke;3;v
 halsa;att hälsa, gratulera;congratulate|greet|welcome;3;v
 
 # --- nödläge ---
-hjalp;hjälp;help|aid|assistance;1;s
-polis;polis;police;1;s
+hjalp;hjälp;help|aid|assistance;1;m
+polis;polis;police;1;m
 polis-2;polis (person);policeman|police officer;3;s
 ambulans;ambulans;;1;f
 brandman;brandman;firefighter|fireman;3;s

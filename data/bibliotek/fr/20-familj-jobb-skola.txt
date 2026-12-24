@@ -1,0 +1,116 @@
+# Franska till master/20-familj-jobb-skola.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- familj ---
+familj;la famille
+slakt;les proches (m pl.);anhöriga, närstående
+foraldrar;les parents (m pl.)
+mamma;la mère;mamma, mor
+pappa;papa;pappa (tilltal och vardagligt)
+far;le père;far, pappa
+son;le fils
+dotter;la fille;dotter (också: flicka, tjej)
+bror;le frère
+syster;la sœur
+barn;l'enfant (m)
+barn-2;les enfants (m pl.)
+man;l'homme (m);man
+make;le mari
+kvinna;la femme;kvinna (också: fru)
+fru;l'épouse (f);hustru, maka (i tal oftast: ma femme)
+kille;le mec;kille (vardagligt)
+pojkvan;le copain;pojkvän (också: kompis)
+tjej;la jeune fille;tjej, ung kvinna
+flickvan;la copine;flickvän (också: tjejkompis)
+pojke;le garçon
+flicka;la petite fille;flicka (liten)
+mormor;la grand-mère
+morfar;le grand-père
+barnbarn;le petit-fils;barnbarn (pojke), sonson, dotterson
+morbror;l'oncle (m)
+moster;la tante
+kusin;le cousin
+slakting;le parent;släkting (les parents = föräldrar, men också släktingar)
+brollop;le mariage
+franskild;divorcé
+leksak;le jouet
+
+# --- jobb ---
+arbete;le travail
+yrke;le métier
+kollega;le collègue
+chef;le chef;chef (också: köksmästare)
+kontor;le bureau
+foretag;l'entreprise (f)
+lon;le salaire
+arbetslos;au chômage
+pension;la retraite
+erfarenhet;l'expérience (f)
+tjana;gagner sa vie {je gagne ma vie · j'ai gagné ma vie};att tjäna sitt uppehälle, försörja sig
+larare;le professeur
+ingenjor;l'ingénieur (m)
+programmerare;le développeur;programmerare, utvecklare
+byggnadsarbetare;l'ouvrier du bâtiment (m)
+jurist;l'avocat (m);advokat (också: avokado)
+journalist;le journaliste
+konstnar;l'artiste (m)
+militar;le militaire
+
+# --- skola ---
+skola;l'école (f)
+universitet;l'université (f)
+forskola;l'école maternelle (f);förskola (3–6 år)
+lektion;le cours;lektion, kurs
+klass;la classe
+elev;l'élève (m)
+student;l'étudiant (m)
+studera;faire des études {je fais, nous faisons · j'ai fait};att studera, plugga (på universitet)
+studera-v;étudier;att studera (ett ämne)
+prov;l'examen (m)
+betyg;la note
+laxa;les devoirs
+skrivhafte;le cahier
+penna;le stylo
+blyertspenna;le crayon
+larobok;le manuel
+ordbok;le dictionnaire
+sida;la page
+rast;la pause
+fel;l'erreur (f)
+exempel;l'exemple (m)
+ovning;l'exercice (m)
+bokstav;la lettre;bokstav (också: brev)
+mening;la phrase
+oversatta;traduire
+upprepa;répéter
+rakna;compter
+
+# --- fraser ---
+f-har-du-barn;Tu as des enfants?
+f-jag-har-tva-barn;J'ai deux enfants.
+f-det-har-ar-min-man;C'est mon mari.
+f-det-har-ar-min-fru;C'est ma femme.
+f-var-jobbar-du;Tu travailles où?
+f-jag-studerar;J'étudie le français.;Jag studerar franska.
+f-har-du-syskon;Tu as des frères et sœurs?
+f-jag-ar-gift;Je suis marié.;Jag är gift. (en kvinna skriver mariée)
+f-jag-ar-ingenjor;Je suis ingénieur.
+f-jag-ar-student;Je suis étudiant.;Jag är student. (en kvinna säger étudiante)
+f-jag-ar-pensionar;Je suis à la retraite.
+f-hur-stavas-det;Ça s'écrit comment?
+f-jag-har-gjort-ett-fel;J'ai fait une erreur.
+f-halsa-dina-foraldrar;Passe le bonjour à tes parents!
+f-vilken-klass-gar-du-i;Tu es en quelle classe?
+
+# --- lokalt: fransk familj, skola och arbetsliv ---
++;maman;mamma (tilltal och vardagligt);1;s
++;le boulot;jobb (vardagligt);2;s
++;les beaux-parents (m pl.);svärföräldrar;3;s
++;la belle-mère;svärmor (också: styvmor);3;s
++;la crèche;förskola för de minsta (0–3 år);3;s
++;le collège;högstadium (11–15 år);2;s
++;le lycée;gymnasium (15–18 år);2;s
++;le bac;studentexamen (le baccalauréat);3;s
++;le prof;lärare (vardagligt, en kvinna: la prof);2;s
++;métro, boulot, dodo;ekorrhjulet (ordagrant: tunnelbana, jobb, sova);3;f

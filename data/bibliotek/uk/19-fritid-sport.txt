@@ -30,13 +30,13 @@ tennis;теніс
 ishockey;хокей
 simning;плавання
 lopning;біг
-springa;бігати
+springa;бігати;att springa (ofta eller fram och tillbaka), jogga
 skidor;лижі
 skridskor;ковзани
 gym;спортзал
 traning;тренування
 trana;тренуватися
-lag;команда
+lag;команда;lag (också: kommando)
 spelare;гравець
 match;матч
 seger;перемога

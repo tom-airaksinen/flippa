@@ -19,13 +19,13 @@ servitris;офіціантка
 kock;кухар
 bestalla;замовляти
 bestallning;замовлення
-nota;рахунок
+nota;рахунок;nota (också: konto, ställning i match)
 dricks;чайові
 kontanter;готівка
 betalkort;картка
 vaxel;решта
 portion;порція
-lunch;обід
+lunch;обід;lunch (dagens huvudmål)
 middag;вечеря
 ata-frukost;снідати
 ata-lunch;обідати
@@ -42,7 +42,7 @@ stekt;смажений
 kokt;варений
 ugnsbakad;печений
 grillad;на грилі
-ra;сирий
+ra;сирий;rå (också: fuktig)
 farsk;свіжий
 
 # --- smak ---
@@ -52,7 +52,7 @@ salt;солоний
 sot;солодкий
 sur;кислий
 bitter;гіркий
-stark;гострий
+stark;гострий;stark, het (om mat, också: vass)
 hungrig;голодний
 matt;ситий
 vegetarisk;вегетаріанський

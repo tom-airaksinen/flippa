@@ -1,0 +1,124 @@
+# Spanska (Spanien) till master/01-halsningar-grunderna.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- hälsa och ta farväl ---
+hej;hola
+hej-2;buenas;hej, god dag (vardagligt, hela dagen)
+god-morgon;buenos días;god morgon, god dag (fram till lunch)
+god-kvall;buenas tardes;god eftermiddag, god kväll (från lunch till mörkret)
+god-natt;buenas noches;god kväll, god natt (efter mörkrets inbrott)
+hej-da;adiós
+hej-da-2;hasta luego;hej då, vi ses (det vanligaste avskedet)
+vi-ses;nos vemos
+vi-ses-i-morgon;hasta mañana
+valkommen;bienvenido;välkommen (till en kvinna: bienvenida)
+ha-det-bra;que te vaya bien
+lycka-till;buena suerte
+
+# --- artighet ---
+tack;gracias
+tack-sa-mycket;Muchas gracias.;Tack så mycket.
+varsagod;por favor
+ursakta;perdone
+forlat;perdona
+ursakta-mig;disculpe
+ingen-orsak;De nada.;Ingen orsak. (svar på tack)
+det-gor-inget;no pasa nada
+ja;sí
+nej;no;nej (också: inte)
+kanske;quizás
+bra;bien
+sjalvklart;claro que sí;självklart, javisst
+garna;con mucho gusto
+
+# --- presentera sig ---
+namn;el nombre
+efternamn;el apellido
+f-vad-heter-du;¿Cómo te llamas?
+f-vad-heter-ni;¿Cómo se llama usted?
+f-jag-heter;Me llamo Anna.;Jag heter Anna.
+f-trevligt-att-traffas;Encantado.;Trevligt att träffas. (en kvinna säger encantada)
+f-hur-ar-laget;¿Qué tal?
+f-bra-tack;Bien, gracias.
+f-och-du;¿Y tú?
+f-och-ni;¿Y usted?
+f-sadar;Regular.
+f-varifran-kommer-du;¿De dónde eres?
+f-jag-kommer-fran-sverige;Soy de Suecia.
+sverige;Suecia
+landet;España;Spanien
+svensk;el sueco, la sueca
+landsman;el español, la española;spanjor
+spraket;el español;spanska (språket)
+svenska;el sueco
+engelska;el inglés
+
+# --- pronomen och frågeord ---
+jag;yo
+du;tú
+han;él
+hon;ella
+det;lo;det, den (som objekt: lo sé = jag vet det)
+vi;nosotros
+ni;vosotros;ni (flera, till personer man duar)
+de;ellos
+det-har;esto
+vem;quién
+f-vad;qué
+var;dónde
+vart;adónde
+varifran;de dónde
+nar;cuándo
+varfor;por qué
+hur;cómo
+hur-mycket;cuánto
+vilken;cuál;vilken, vilket (av flera)
+vems;de quién
+
+# --- förstå varandra ---
+tala;hablar
+forsta;entender
+veta;saber;att veta, kunna (ha lärt sig: sé nadar = jag kan simma)
+vilja;querer;att vilja (också: att tycka om, älska någon)
+ha;tener
+sprak;el idioma
+ord;la palabra
+fraga;la pregunta
+svar;la respuesta
+finns;hay;finns, det finns
+finns-inte;no hay;finns inte, det finns inget
+har;aquí;här, hit
+dar;allí;där, dit
+man-kan;se puede
+man-far-inte;no se puede
+man-maste;hay que;man måste, det behövs (följs av infinitiv)
+
+# --- fraser ---
+f-jag-forstar-inte;No entiendo.
+f-jag-vet-inte;No lo sé.
+f-talar-ni-engelska;¿Habla inglés?
+f-jag-talar-lite;Hablo un poco de español.;Jag talar lite spanska.
+f-langsammare-tack;¿Puede hablar más despacio, por favor?;Kan ni tala långsammare, tack?
+f-vad-ar-det-har;¿Qué es esto?
+f-var-ar-toaletten;¿Dónde está el baño?
+f-jag-har-en-fraga;Tengo una pregunta.
+f-kan-ni-saga-det-en;¿Puede repetir, por favor?
+f-vad-betyder-det;¿Qué significa…?;Vad betyder …?
+f-hur-sager-man;¿Cómo se dice … en español?;Hur säger man … på spanska?
+f-jag-lar-mig;Estoy aprendiendo español.;Jag lär mig spanska.
+f-kan-ni-skriva-det;¿Me lo puede escribir?
+
+# --- lokalt: tilltal, vardagshälsningar och högtider ---
++;vale;okej, visst (hörs i varannan mening i Spanien);1;o
++;usted;ni (artigt till en person, verbet står i tredje person);1;o
++;ustedes;ni (artigt till flera);2;o
++;el señor;herre, herr (tilltal utan artikel: señor García);2;s
++;la señora;dam, fru (tilltal utan artikel: señora García);2;s
++;¿Cómo estás?;Hur mår du?, Hur har du det?;1;f
++;hasta pronto;vi ses snart;2;f
++;a lo mejor;kanske (vardagligt);2;f
++;¡Feliz cumpleaños!;Grattis på födelsedagen!;2;f
++;¡Feliz Navidad!;God jul!;3;f
+# ur det gamla paketet
++;Lo siento.;Förlåt, jag är ledsen.;1;f

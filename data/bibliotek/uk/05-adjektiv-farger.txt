@@ -37,7 +37,7 @@ bred;широкий
 smal;вузький
 tjock;товстий
 tunn;тонкий
-tung;важкий
+tung;важкий;tung (också: svår, jobbig)
 latt;легкий
 rund;круглий
 full;повний
@@ -54,7 +54,7 @@ gammal;старий
 ung;молодий
 snabb;швидкий
 langsam;повільний
-dyr;дорогий
+dyr;дорогий;dyr (också: kär)
 billig;дешевий
 varm;теплий
 het;гарячий

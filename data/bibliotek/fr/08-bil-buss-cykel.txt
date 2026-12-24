@@ -1,0 +1,102 @@
+# Franska till master/08-bil-buss-cykel.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- bil och väg ---
+bil;la voiture
+bil-2;le véhicule;fordon (på skyltar och i formell text)
+biluthyrning;la location de voitures
+hyra;louer
+korkort;le permis de conduire
+forare;le conducteur;förare (chaufför: le chauffeur)
+kora;conduire
+vag;la route
+motorvag;l'autoroute (f);motorväg
+korsning;le carrefour
+trafikljus;le feu rouge;trafikljus, rödljus
+bro;le pont;bro (också: däck på fartyg)
+tunnel;le tunnel
+vagmarke;le panneau
+hastighet;la vitesse
+fartgrans;la limitation de vitesse
+trafik;la circulation
+bilko;l'embouteillage (m)
+parkering;le parking
+parkera;se garer
+bensinmack;la station-service
+bensin;l'essence (f)
+diesel;le gazole;diesel (så står det på pumpen)
+hjul;la roue
+dack;le pneu
+motor;le moteur
+bromsar;les freins (m pl.)
+ratt;le volant;ratt
+bagagelucka;le coffre;bagagelucka, bagageutrymme
+navigator;le GPS
+boter;l'amende (f)
+bilverkstad;le garage;bilverkstad (också: garage)
+lastbil;le camion
+motorcykel;la moto
+svanga;tourner
+riktning;la direction
+avstand;la distance
+kilometer;le kilomètre
+vanster;gauche
+hoger;droit
+
+# --- buss och lokaltrafik ---
+buss;le bus
+sparvagn;le tramway;spårvagn (i tal oftast le tram)
+tradbuss;le trolleybus
+taxi;le taxi
+hallplats;l'arrêt (m)
+busstation;la gare routière
+linje;la ligne
+resa;le trajet;resa, sträcka (från en plats till en annan)
+kontrollant;-
+nasta-hallplats;le prochain arrêt
+andhallplats;-
+rusningstid;les heures de pointe
+
+# --- cykel och till fots ---
+cykel;le vélo
+cykla;faire du vélo
+cykelbana;la piste cyclable
+hjalm;le casque
+elsparkcykel;la trottinette électrique
+fotgangare;le piéton
+overgangsstalle;le passage piéton
+gangtunnel;le passage souterrain
+trottoar;le trottoir
+till-fots;à pied
+ga-over;traverser
+
+# --- fraser ---
+f-var-ar-busshallplatsen;Où est l'arrêt de bus?
+f-vilken-buss-gar-till-centrum;Quel bus va au centre-ville?
+f-hur-tar-jag-mig-till;Pour aller à la gare, s'il vous plaît?;Hur tar jag mig till stationen?
+f-stanna-har-tack;Arrêtez-vous ici, s'il vous plaît.
+f-till-den-har-adressen-tack;À cette adresse, s'il vous plaît.
+f-jag-vill-hyra-en-bil;Je voudrais louer une voiture.
+f-vad-kostar-hyran-per-dygn;Combien coûte la location par jour?
+f-var-kan-jag-parkera;Où est-ce que je peux me garer?
+f-var-ligger-narmaste-mack;Où est la station-service la plus proche?
+f-full-tank-tack;Le plein, s'il vous plaît.
+f-ska-ni-av-vid-nasta;Vous descendez à la prochaine?
+f-kan-ni-ringa-efter-en;Vous pouvez m'appeler un taxi?
+f-ar-det-langt-att-ga;C'est loin à pied?
+f-bilen-har-gatt-sonder;La voiture est en panne.
+f-jag-har-fatt-punktering;J'ai un pneu crevé.
+f-far-man-parkera-har;On peut se garer ici?
+
+# --- lokalt: på franska vägar och i lokaltrafiken ---
++;le péage;vägtull, betalstation på motorvägen;1;s
++;le rond-point;rondell;2;s
++;la priorité à droite;högerregeln;3;f
++;sens interdit;förbud mot infart (skylt vid enkelriktad gata);2;f
++;le bouchon;bilkö (vardagligt, egentligen: kork);2;s
++;la panne;motorstopp, driftstopp (en panne = ur funktion);2;s
++;le sans-plomb;blyfri bensin (95 eller 98 på pumpen);3;s
++;le ticket;biljett (buss, tunnelbana, parkering);1;s
++;le car;långfärdsbuss, turistbuss;2;s
++;le covoiturage;samåkning (vanligt sätt att resa mellan städer);3;s

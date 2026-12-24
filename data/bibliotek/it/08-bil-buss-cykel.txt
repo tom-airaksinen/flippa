@@ -1,0 +1,100 @@
+# Italienska till master/08-bil-buss-cykel.txt
+
+# --- bil och väg ---
+bil;la macchina
+bil-2;l'auto (f);bil (kort för automobile, så står det i text och på skyltar)
+biluthyrning;l'autonoleggio (m) {un autonoleggio, due autonoleggi}
+hyra;noleggiare;att hyra (bil, cykel)
+korkort;la patente
+forare;l'autista (m)
+kora;guidare
+vag;la strada;väg, gata
+motorvag;l'autostrada (f);motorväg
+korsning;l'incrocio (m)
+trafikljus;il semaforo
+bro;il ponte;bro (också: däck på fartyg)
+tunnel;il tunnel;tunnel (på vägskyltar: galleria)
+vagmarke;il cartello stradale;vägmärke, vägskylt
+hastighet;la velocità
+fartgrans;il limite di velocità
+trafik;il traffico
+bilko;l'ingorgo (m);bilkö, trafikstockning
+parkering;il parcheggio
+parkera;parcheggiare
+bensinmack;il distributore;bensinmack (också: automat)
+bensin;la benzina {fare benzina}
+diesel;il gasolio {un litro di gasolio};diesel (bränslet)
+hjul;la ruota
+dack;la gomma;däck (också: gummi, suddgummi)
+motor;il motore
+bromsar;i freni
+ratt;il volante
+bagagelucka;il bagagliaio
+navigator;il navigatore
+boter;la multa
+bilverkstad;l'officina (f);bilverkstad, verkstad
+lastbil;il camion
+motorcykel;la moto
+svanga;girare
+riktning;la direzione
+avstand;la distanza
+kilometer;il chilometro
+vanster;sinistro
+hoger;destro
+
+# --- buss och lokaltrafik ---
+buss;l'autobus (m)
+sparvagn;il tram
+tradbuss;il filobus
+taxi;il taxi
+hallplats;la fermata
+busstation;l'autostazione (f)
+linje;la linea
+resa;il tragitto;resa, sträcka (färden från en plats till en annan)
+kontrollant;il controllore
+nasta-hallplats;la prossima fermata
+andhallplats;-
+rusningstid;l'ora di punta (f) {un'ora di punta, due ore di punta}
+
+# --- cykel och till fots ---
+cykel;la bicicletta;cykel (i tal: la bici)
+cykla;andare in bicicletta
+cykelbana;la pista ciclabile
+hjalm;il casco
+elsparkcykel;il monopattino elettrico
+fotgangare;il pedone
+overgangsstalle;le strisce pedonali
+gangtunnel;il sottopassaggio
+trottoar;il marciapiede
+till-fots;a piedi
+ga-over;attraversare
+
+# --- fraser ---
+f-var-ar-busshallplatsen;Dov'è la fermata dell'autobus?
+f-vilken-buss-gar-till-centrum;Quale autobus va in centro?
+f-hur-tar-jag-mig-till;Come arrivo al Colosseo?;Hur tar jag mig till Colosseum?
+f-stanna-har-tack;Si fermi qui, per favore.
+f-till-den-har-adressen-tack;A questo indirizzo, per favore.
+f-jag-vill-hyra-en-bil;Vorrei noleggiare una macchina.
+f-vad-kostar-hyran-per-dygn;Quanto costa il noleggio al giorno?
+f-var-kan-jag-parkera;Dove posso parcheggiare?
+f-var-ligger-narmaste-mack;Dov'è il distributore più vicino?
+f-full-tank-tack;Il pieno, per favore.
+f-ska-ni-av-vid-nasta;Scende alla prossima?
+f-kan-ni-ringa-efter-en;Mi può chiamare un taxi?
+f-ar-det-langt-att-ga;È lontano a piedi?
+f-bilen-har-gatt-sonder;La macchina si è rotta.
+f-jag-har-fatt-punktering;Ho bucato una gomma.
+f-far-man-parkera-har;Si può parcheggiare qui?
+
+# --- lokalt: på italienska vägar ---
++;la ZTL;zona a traffico limitato: stadskärna där bara behöriga får köra (kameror och dryga böter);1;s
++;il pedaggio;vägtull (på motorvägen);2;s
++;l'autogrill (m);rastplats med bar och restaurang vid motorvägen;2;s
++;la rotonda;rondell;2;s
++;il senso unico;enkelriktat;2;s
++;il divieto di sosta;parkeringsförbud;2;s
++;le strisce blu;blå parkeringsrutor (avgift, vita är gratis och gula reserverade);2;s
++;il motorino;moped, skoter;2;s
++;il pullman;långfärdsbuss;2;s
++;il casello;betalstation på motorvägen;3;s

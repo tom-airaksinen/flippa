@@ -1,0 +1,136 @@
+# Italienska till master/03-smaord.txt
+
+# --- binda ihop ---
+och;e
+f-och-men;invece;däremot, i stället (vid kontrast: E tu invece?)
+men;ma
+eller;o
+f-eller;oppure;eller, eller också (mellan två alternativ)
+darfor-att;siccome;eftersom (i början av meningen, mitt i meningen heter det perché)
+darfor;quindi;därför, så, alltså
+om;se
+ocksa;anche
+ocksa-2;pure;också (vardagligare, mest i tal)
+inte;non
+bara;solo
+mer-an;più di
+aven;perfino;till och med, även
+da;allora;då, i så fall (också utfyllnadsord: jaha, nå)
+till-exempel;per esempio
+
+# --- hur mycket ---
+mycket;molto
+lite;un po'
+mer;più
+mindre;meno
+manga;tanto {tanto, tanta, tanti, tante};mycket, många (av något: tanta gente, tanti turisti)
+fa;poco {poco, poca, pochi, poche};lite, få, för lite
+nagra;qualche;några, ett par (följs av singular: qualche giorno)
+alla;tutti
+allt;tutto
+ingenting;niente
+nagonting;qualcosa
+nagon;qualcuno
+ingen;nessuno
+varje;ogni
+annan;altro {altro, altra, altri, altre}
+samma;lo stesso
+ungefar;circa
+nastan;quasi
+tillrackligt;abbastanza
+for;troppo
+tillsammans;insieme
+ensam;da solo;ensam, själv (en kvinna säger da sola)
+
+# --- prepositioner ---
+i;in
+hos;da;hos, från (da Maria: hos Maria, da Roma: från Rom)
+pa;su;på, ovanpå (också: upp)
+med;con
+till;a;till, i, på (om plats: a Roma, a casa)
+fran;-
+utan;senza
+for-2;per
+om-2;di;om, av, från (parlare di: prata om, di Stoccolma: från Stockholm)
+efter;dopo
+fore;prima di;före (i tid)
+under;sotto
+over;sopra
+bakom;dietro
+mellan;tra;mellan (också om tid: tra un'ora, om en timme)
+bredvid;accanto a
+genom;attraverso
+langs;lungo la strada;längs vägen (lungo: längs)
+runt;intorno a
+mittemot;di fronte a
+
+# --- riktning och läge ---
+hit;qua;här, hit (vardagligt, mindre exakt än qui)
+dit;là;där, dit (längre bort än lì)
+till-hoger;a destra
+till-vanster;a sinistra
+rakt-fram;dritto;rakt fram (sempre dritto: bara rakt fram)
+tillbaka;indietro
+framat;avanti;framåt (också: stig in!, nästa!)
+nara;vicino
+langt-bort;lontano
+uppe;di sopra;uppe, en trappa upp
+nere;di sotto;nere, en trappa ner
+inne;dentro
+ute;fuori
+hemma;a casa;hemma, hem
+hem;-
+overallt;dappertutto
+ingenstans;da nessuna parte
+nagonstans;da qualche parte
+
+# --- min, din, den här ---
+min;mio {il mio, la mia, i miei, le mie}
+din;tuo {il tuo, la tua, i tuoi, le tue}
+hans;suo {il suo, la sua, i suoi, le sue};hans, hennes, sin (med stor bokstav, Suo: er, artigt)
+hennes;-
+var;nostro {il nostro, la nostra, i nostri, le nostre}
+er;vostro {il vostro, la vostra, i vostri, le vostre};er (till flera)
+deras;il loro;deras (böjs inte: il loro, la loro, i loro, le loro)
+sin;proprio {proprio, propria, propri, proprie};sin egen, egen
+den-har;-
+den-dar;quello;den där, det där
+sadan;così;så, sådan (una cosa così: en sådan sak)
+
+# --- sätt ---
+daligt;male
+snabbt;velocemente
+langsamt;lentamente
+igen;di nuovo
+precis;esattamente
+verkligen;davvero
+sarskilt;soprattutto
+vanligtvis;di solito
+plotsligt;all'improvviso
+antligen;finalmente
+tyvarr;purtroppo
+behovs;serve;det behövs (mi serve: jag behöver, om flera saker: servono)
+
+# --- fraser ---
+f-jag-ocksa;Anch'io.
+f-allt-ar-bra;Tutto bene.
+f-inte-an;Non ancora.
+f-lite-till-tack;Ancora un po', per favore.
+f-det-ar-allt;È tutto.
+f-det-ar-nara;È vicino.
+f-ar-det-langt-harifran;È lontano da qui?
+f-jag-har-inte-tid;Non ho tempo.
+f-jag-ar-hemma;Sono a casa.
+f-ar-det-har-ditt;È tuo questo?
+
+# --- lokalt: småord och utfyllnadsord i talspråket ---
++;ecco;här är, varsågod, se där (Ecco il caffè.);1;o
++;boh;ingen aning, vet inte (sägs med en axelryckning);2;o
++;dai;kom igen!, lägg av! (uppmaning eller protest);2;o
++;magari;kanske (som svar: om det ändå vore så!);2;o
++;cioè;det vill säga, alltså (vanligt utfyllnadsord);2;o
++;piano;sakta, försiktigt, tyst;2;o
++;giù;ner, nere;2;o
++;davanti a;framför;2;o
++;fino a;fram till, ända till;2;o
++;Basta così.;Det räcker så., Det var allt. (i butiken);2;f

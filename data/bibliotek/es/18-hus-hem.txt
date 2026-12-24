@@ -1,0 +1,95 @@
+# Spanska till master/18-hus-hem.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+# hyra: el alquiler står i lektion 11 (uthyrning, hyra). bord: la mesa står i lektion 12.
+
+# --- huset ---
+hus;la casa;hus, hem
+hem;el hogar;hem (högtidligare än la casa)
+lagenhet;el piso;lägenhet (också: våning)
+rum;el cuarto;rum (i en bostad, vardagligare än la habitación)
+kok;la cocina;kök (också: spis)
+sovrum;el dormitorio
+vardagsrum;el salón
+badrum;el baño;badrum (också: toalett)
+dorr;la puerta
+fonster;la ventana
+vagg;la pared
+golv;el suelo
+tak;el techo
+tak-2;el tejado
+gard;el patio
+tradgard;el jardín
+staket;la valla
+garage;el garaje
+kallare;el sótano
+granne;el vecino
+vard;el dueño;ägare, värd (till huset)
+hyra;-
+renovering;la reforma;renovering (av bostad)
+mysig;acogedor
+
+# --- möbler och saker ---
+mobler;los muebles
+bord;-
+stol;la silla
+fatolj;el sillón
+soffa;el sofá
+skap;el armario
+hylla;la estantería
+spegel;el espejo
+lampa;la lámpara
+matta;la alfombra
+gardin;la cortina
+tv-apparat;la televisión;tv, tv-apparat
+dator;el ordenador
+barbar-dator;el portátil
+internet;internet
+
+# --- kök och hushåll ---
+kylskap;el frigorífico
+spis;la vitrocerámica;spis (glaskeramikhäll)
+ugn;el horno
+mikrovagsugn;el microondas
+tvattmaskin;la lavadora
+vattenkokare;el hervidor;vattenkokare
+kastrull;la olla;kastrull, gryta
+stekpanna;la sartén
+porslin;la vajilla;porslin, servis
+kran;el grifo
+sopor;la basura
+dammsugare;la aspiradora
+strykjarn;la plancha
+gas;el gas
+sla-pa;encender;att slå på, sätta på, tända
+stanga-av;apagar
+tvatta;poner la lavadora;att tvätta (kläder), köra en maskin
+bygga;construir
+flytta;mudarse
+
+# --- fraser ---
+f-var-bor-du;¿Dónde vives?
+f-jag-bor-i-lagenhet;Vivo en un piso.
+f-kom-in;¡Adelante!;Kom in!, Stig på!
+f-varsagod-och-sitt;Siéntese, por favor.
+f-kann-er-som-hemma;Estás en tu casa.;Känn dig som hemma. (ordagrant: du är i ditt hus)
+f-tand-lampan;Enciende la luz.
+f-slack-lampan;Apaga la luz.
+f-stang-dorren-tack;Cierra la puerta, por favor.
+f-oppna-fonstret;Abre la ventana.
+f-vad-mysigt-ni-har-det;¡Qué casa más acogedora!;Vad mysigt ni har det! (ordagrant: vilket mysigt hem)
+f-jag-hyr-en-lagenhet;Alquilo un piso.
+f-hur-manga-rum-har-lagenheten;¿Cuántas habitaciones tiene el piso?
+f-var-kan-jag-tvatta-klader;¿Dónde puedo lavar la ropa?
+
+# --- lokalt ---
++;la persiana;rulljalusi (sitter utanpå nästan alla fönster);2;s
++;el portal;port, entré (till ett flerfamiljshus);2;s
++;el telefonillo;porttelefon;3;s
++;la azotea;takterrass (platt tak man kan gå på);3;s
++;el chalé;villa, fristående hus;3;s
++;la nevera;kylskåp (vardagligt);2;s
++;la tele;tv (vardagligt);2;s
++;el casero;hyresvärd;3;s
++;el tendedero;torkställning, tvättlina;3;s
++;el compañero de piso;den man delar lägenhet med;3;f

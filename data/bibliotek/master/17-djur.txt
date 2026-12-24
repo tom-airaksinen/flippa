@@ -8,7 +8,7 @@
 djur;djur;animal|beast;1;s
 husdjur;husdjur;;2;f
 hund;hund;dog;1;s
-katt;katt (hankatt, eller katt i allmänhet);cat|tomcat;1;s
+katt;katt;cat|tomcat;1;s
 katt-2;katt (honkatt);cat;2;s
 hast;häst;horse;1;s
 ko;ko;cow;1;s

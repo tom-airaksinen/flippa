@@ -1,0 +1,91 @@
+# Franska till master/19-fritid-sport.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- fritid ---
+fritid;le temps libre
+hobby;le passe-temps;hobby, tidsfördriv
+vila;le repos
+fest;la soirée;fest, party (på kvällen)
+traff;le rendez-vous;träff, avtalat möte
+inbjudan;l'invitation (f)
+klubb;le club
+samla;collectionner;att samla (på något)
+traffas;se retrouver;att träffas, ses (som avtalat)
+
+# --- sport ---
+sport;le sport
+spel;le jeu
+spela;jouer
+boll;le ballon;boll (stor, t.ex. fotboll)
+fotboll;le football
+basket;le basket {du basket}
+volleyboll;le volley
+tennis;le tennis
+ishockey;le hockey sur glace
+simning;la natation
+lopning;la course à pied
+springa;faire du jogging {je fais, nous faisons · j'ai fait};att jogga, vara ute och springa
+skidor;les skis (m pl.)
+skridskor;les patins à glace (m pl.)
+gym;la salle de sport
+traning;l'entraînement (m)
+trana;s'entraîner
+lag;l'équipe (f)
+spelare;le joueur
+match;le match {un match, des matchs}
+seger;la victoire
+vinna;gagner;att vinna (också: att tjäna pengar)
+forlora;-
+supporter;le supporter
+stadion;le stade
+schack;les échecs (m pl.)
+spelkort;le jeu de cartes;kortspel, kortlek
+yoga;le yoga
+fiske;-
+
+# --- musik, film och böcker ---
+musik;la musique
+sang;la chanson
+sjunga;chanter
+dans;la danse
+dansa;danser
+gitarr;la guitare
+konsert;le concert
+bio;le cinéma
+film;le film
+tv-serie;la série
+bok;le livre
+tidning;le journal
+tidskrift;le magazine
+rita;dessiner;att rita
+
+# --- fraser ---
+f-vad-gor-du-pa-fritiden;Qu'est-ce que tu fais pendant ton temps libre?
+f-jag-tycker-om-att-lasa;J'aime lire.
+f-vi-gar-pa-bio;On va au cinéma!
+f-garna;Oui, avec plaisir!;Ja, gärna!
+f-tyvarr-jag-kan-inte;Désolé, je ne peux pas.;Tyvärr, jag kan inte. (en kvinna skriver désolée)
+f-haller-du-pa-med-nagon;Tu fais du sport?
+f-jag-spelar-fotboll;Je joue au football.
+f-jag-spelar-gitarr;Je joue de la guitare.
+f-vill-du-folja-med-mig;Tu veux venir avec moi?
+f-vilken-musik-lyssnar-du-pa;Tu écoutes quoi comme musique?
+f-jag-gillar-den-har-filmen;J'aime bien ce film.
+f-ska-vi-ses-klockan-sju;On se retrouve à sept heures?
+f-det-var-jattekul;C'était vraiment sympa.
+f-vad-star-det;Quel est le score?
+f-vem-vann;Qui a gagné?
+f-vilket-lag-haller-du-pa;Tu es pour quelle équipe?
+
+# --- lokalt: fransk fritid ---
++;la pétanque;boule (kulspel på grus);2;s
++;le foot;fotboll (vardagligt);2;s
++;le rugby;rugby (stort i sydvästra Frankrike);3;s
++;les Bleus (m pl.);franska landslaget (de blå);3;s
++;Allez les Bleus!;Heja Frankrike!;3;f
++;le Tour de France;Tour de France (cykelloppet i juli);3;s
++;l'apéro (m);fördrink med tilltugg, sättet att umgås före maten (vardagligt);2;s
++;la bande dessinée;tecknad serie, seriealbum (förkortas la BD);3;s
++;la Fête de la musique;musikfesten den 21 juni (gratis konserter överallt);3;s
++;faire la fête;att festa;2;f

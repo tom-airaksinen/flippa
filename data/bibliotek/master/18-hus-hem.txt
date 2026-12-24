@@ -5,14 +5,14 @@
 # lokalt per språk: boendeformer, det som hör till ett hembesök i landet
 
 # --- huset ---
-hus;hus, byggnad (också: flerfamiljshus);house|building;1;s
+hus;hus, byggnad;house|building;1;s
 hem;hem, hus;home|house;1;s
 lagenhet;lägenhet;apartment|flat;1;s
 rum;rum;room;1;s
-kok;kök (också: kokkonst);kitchen|cuisine;1;s
+kok;kök;kitchen|cuisine;1;s
 sovrum;sovrum;bedroom;2;s
 vardagsrum;vardagsrum;living room|drawing room|sitting room|parlour;2;s
-badrum;badrum (också: badkar);bath|bathroom|bathtub;1;s
+badrum;badrum;bath|bathroom|bathtub;1;s
 dorr;dörr;door;1;s
 fonster;fönster;window;1;s
 vagg;vägg;wall;2;s
@@ -45,28 +45,28 @@ gardin;gardin;curtain|blind;3;s
 tv-apparat;tv-apparat;television|TV;2;s
 dator;dator;computer;1;s
 barbar-dator;bärbar dator;laptop|notebook;2;s
-internet;internet;Internet;1;s
+internet;internet;Internet;1;m
 
 # --- kök och hushåll ---
 kylskap;kylskåp;refrigerator|fridge;1;s
-spis;spis (också: platta);stove|cooker|slab|plate;2;s
+spis;spis;stove|cooker|slab|plate;2;s
 ugn;ugn;oven;3;s
-mikrovagsugn;mikrovågsugn (vardagligt);microwave;3;s
+mikrovagsugn;mikrovågsugn;microwave;3;s
 tvattmaskin;tvättmaskin;;2;f
 vattenkokare;vattenkokare, tekanna;kettle|teapot;2;s
 kastrull;kastrull;saucepan|pot|pan;3;s
 stekpanna;stekpanna;frying pan|pan|skillet;3;s
-porslin;porslin, disk;dishes|tableware|crockery;2;s
+porslin;porslin, disk;dishes|tableware|crockery;2;m
 kran;kran;tap|faucet|crane;2;s
 sopor;sopor, skräp;garbage|rubbish|trash|litter;2;s
 dammsugare;dammsugare;vacuum cleaner|hoover;3;s
 strykjarn;strykjärn;iron;3;s
-gas;gas;gas;3;s
+gas;gas;gas;3;m
 sla-pa;att slå på, sätta på;turn on|switch on|include;2;v
 stanga-av;att stänga av, släcka;turn off|switch off;2;v
 tvatta;att tvätta (kläder);wash|launder;2;v
 bygga;att bygga;build|construct;3;v
-flytta;att flytta (till ny bostad), köra över;move|cross|run over;3;v
+flytta;att flytta (till ny bostad);move|cross|run over;3;v
 
 # --- fraser ---
 f-var-bor-du;Var bor du?;;1;f

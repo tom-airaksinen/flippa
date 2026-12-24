@@ -1,0 +1,75 @@
+# Tyska till master/11-strand-bad.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- vid vattnet ---
+strand;der Strand
+hav;das Meer
+strand-2;die Küste;kust
+sand;der Sand {der Sand, kein Plural}
+vag;die Welle
+skugga;der Schatten
+o;die Insel
+vik;die Bucht
+klippa;die Klippe
+strandpromenad;die Strandpromenade;strandpromenad
+badort;der Badeort;badort
+strom;die Strömung
+storm;der Sturm
+djup;tief
+grund;flach;grund, platt
+
+# --- bada och sola ---
+simma;schwimmen {sein}
+bada;baden
+sola;sich sonnen
+dyka;tauchen {sein}
+drunkna;ertrinken;att drunkna
+solbranna;die Bräune
+baddrakt;der Badeanzug
+badbyxor;die Badehose
+badtofflor;die Badelatschen (pl.)
+solstol;der Liegestuhl
+parasoll;der Sonnenschirm
+badhandduk;das Badetuch
+solkram;die Sonnencreme
+solglasogon;die Sonnenbrille
+uthyrning;der Verleih
+omkladningsrum;der Umkleideraum
+badvakt;der Rettungsschwimmer
+livboj;der Rettungsring
+luftmadrass;die Luftmatratze
+gummibat;das Schlauchboot
+cyklop;die Taucherbrille;cyklop, dykmask
+dykning;das Tauchen
+manet;die Qualle
+snacka;die Muschel
+vattentemperatur;die Wassertemperatur
+bastu;die Sauna
+badhus;das Hallenbad;badhus, simhall
+aventyrsbad;das Erlebnisbad
+
+# --- fraser ---
+f-var-ligger-narmaste-strand;Wo ist der nächste Strand?
+f-kan-man-bada-har;Kann man hier baden?
+f-ar-vattnet-varmt;Ist das Wasser warm?
+f-vattnet-ar-kallt;Das Wasser ist kalt.
+f-vad-kostar-en-solstol;Was kostet ein Liegestuhl?
+f-ar-det-djupt-har;Ist es hier tief?
+f-jag-kan-inte-simma;Ich kann nicht schwimmen.
+f-vi-gar-och-badar;Wir gehen baden!
+bad-forbjudet;Baden verboten
+f-kan-ni-halla-ett-oga;Können Sie kurz auf meine Sachen aufpassen?
+f-jag-har-brant-mig-i;Ich habe einen Sonnenbrand.
+
+# --- lokalt ---
++;die Ostsee;Östersjön;2;s
++;die Nordsee;Nordsjön;2;s
++;der Strandkorb;strandkorg (flätad stol med tak, hyrs vid Nordsjön och Östersjön);2;s
++;das Watt;vadehav, havsbotten som torrläggs vid ebb (Nordsjön);3;s
++;die Ebbe;ebb;3;s
++;die Flut;flod (högvatten);3;s
++;das Freibad;utomhusbad, friluftsbad;2;s
++;der Badesee;badsjö;3;s
++;die Kurtaxe;kuravgift (turistskatt per dag på badorter);3;s
++;der Sonnenbrand;solsveda (bränd hud);2;s

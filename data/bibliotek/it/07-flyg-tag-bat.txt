@@ -1,0 +1,129 @@
+# Italienska till master/07-flyg-tag-bat.txt
+
+# --- resa i allmänhet ---
+resa;il viaggio
+tur;la gita;utflykt, kortare resa
+resa-v;viaggiare
+biljett;il biglietto
+enkelbiljett;il biglietto di sola andata
+tur-retur;andata e ritorno
+kopa;comprare
+boka;prenotare
+bokning;la prenotazione
+plats;il posto
+ledig;libero
+upptagen;occupato
+bagage;il bagaglio;bagage (oftast i plural: i bagagli)
+resvaska;la valigia
+vaska;la borsa
+ryggsack;lo zaino
+pass;il passaporto
+passagerare;il passeggero
+tidtabell;l'orario (m);tidtabell (också: tid, öppettider)
+avgang;la partenza
+ankomst;l'arrivo (m)
+forsening;il ritardo
+bli-forsenad;essere in ritardo {sono in ritardo};att vara försenad, komma för sent
+installd;cancellato
+vanta;aspettare
+aka;andare in treno {vado in treno · sono andato in treno};att åka tåg (andare in macchina: åka bil)
+komma-fram;arrivare {essere}
+avga;partire;att avgå, ge sig av, resa iväg
+byta;cambiare treno {cambio treno · ho cambiato treno};att byta tåg
+byte;il cambio;byte (också: valutaväxling, växel)
+stiga-pa;salire {essere};att stiga på, gå upp
+stiga-av;scendere {essere};att stiga av, gå ner
+ingang;l'ingresso (m);ingång (också: inträde)
+utgang;l'uscita (f)
+kassa;la biglietteria;biljettlucka, biljettkontor
+ko;la fila
+upplysning;le informazioni;upplysningar, information
+grans;il confine
+tull;la dogana
+passkontroll;il controllo passaporti
+
+# --- tåg ---
+tag;il treno
+jarnvagsstation;la stazione;station, järnvägsstation
+station;la stazione centrale;centralstationen
+perrong;il binario;spår, perrong (tåget går från binario 5)
+spar;-
+vagn;la carrozza
+kupe;lo scompartimento
+sovvagn;il vagone letto
+restaurangvagn;la carrozza ristorante
+tagvard;il capotreno;tågmästare, konduktör
+nattag;il treno notturno
+snabbtag;il treno ad alta velocità;snabbtåg, höghastighetståg
+tunnelbana;la metropolitana;tunnelbana (i tal: la metro)
+jarnvag;la ferrovia
+nasta-station;la prossima stazione
+slutstation;il capolinea;slutstation, ändhållplats
+
+# --- flyg ---
+flygplan;l'aereo (m)
+flygplats;l'aeroporto (m)
+flyg;il volo
+flyga;volare {avere}
+flygbolag;la compagnia aerea
+terminal;il terminal
+gate;il gate;gate (på skyltar också: uscita)
+incheckning;il check-in;incheckning (på flyget och på hotell)
+boardingkort;la carta d'imbarco
+ombordstigning;l'imbarco (m)
+sakerhetskontroll;il controllo di sicurezza
+handbagage;il bagaglio a mano
+bagageutlamning;il ritiro bagagli
+direktflyg;il volo diretto
+fonsterplats;il posto finestrino
+gangplats;il posto corridoio
+sakerhetsbalte;la cintura di sicurezza
+start;il decollo
+landning;l'atterraggio (m)
+pilot;il pilota
+flygvardinna;la hostess;flygvärdinna (könsneutralt: l'assistente di volo)
+
+# --- båt & färja ---
+bat;la barca
+fartyg;la nave
+farja;il traghetto
+hamn;il porto
+kaj;il molo
+hytt;la cabina
+dack;-
+aka-bat;andare in barca {vado in barca · sono andato in barca};att åka båt
+ombord;a bordo
+flytvast;il giubbotto di salvataggio
+overfart;la traversata
+kapten;il capitano
+sjosjuka;il mal di mare
+kryssning;la crociera
+segelbat;la barca a vela
+
+# --- fraser ---
+f-en-biljett;Un biglietto per Firenze, per favore.;En biljett till Florens, tack.
+f-nar-gar-taget;A che ora parte il treno?
+f-var-kopa;Dove posso comprare il biglietto?
+f-vad-kostar;Quanto costa un biglietto?
+f-ledig-plats;È libero questo posto?
+f-var-utgang;Dov'è l'uscita?
+f-trevlig-resa;Buon viaggio!
+f-vilken-perrong;Da che binario parte?;Från vilket spår går det?
+f-gar-taget-till;Questo treno va a Venezia?;Går det här tåget till Venedig?
+f-var-byta;Dove devo cambiare?
+f-taget-forsenat;Il treno è in ritardo.
+f-missat-taget;Ho perso il treno.
+f-har-bokning;Ho una prenotazione.
+f-hur-lang-tid;Quanto dura il viaggio?
+
+# --- lokalt: italienska tåg och båtar ---
++;convalidare il biglietto;att stämpla biljetten (måste göras före avgång på regionaltåg, annars böter);1;f
++;il treno regionale;regionaltåg (billigt, stannar överallt, inga platsbiljetter);2;s
++;la Freccia;Trenitalias snabbtåg (Frecciarossa, Frecciargento);2;s
++;la coincidenza;anslutning (nästa tåg vid ett byte);2;s
++;lo sciopero;strejk (vanligt i trafiken, aviseras i förväg);2;s
++;la prima classe;första klass (andra klass: la seconda classe);2;s
++;il vaporetto;båtbussen i Venedig;2;s
++;soppresso;inställt (om tåg, på avgångstavlan);3;a
++;la cuccetta;liggvagnsplats;3;s
++;l'aliscafo (m);bärplansbåt (snabb färja till öarna);3;s

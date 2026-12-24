@@ -16,8 +16,8 @@ pengar;гроші
 pris;ціна
 rabatt;знижка
 rea;розпродаж
-kvitto;чек
-pase;пакет
+kvitto;чек;kvitto (också: check)
+pase;пакет;påse, kasse (också: paket)
 korg;кошик
 forsaljare;продавець
 kund;покупець
@@ -28,15 +28,15 @@ provrum;примірювальна;provrum (på skyltar ofta примірочн�
 prova;приміряти
 byte;обмін
 valutavaxling;обмін валют
-aterkop;повернення
+aterkop;повернення;återköp, retur (också: återkomst)
 spendera;витрачати
-passa;підходити
+passa;підходити;att passa (också: komma fram till)
 
 # --- kläder ---
 klader;одяг
-ha-pa-sig;носити
+ha-pa-sig;носити;att ha på sig, bära (ofta)
 ta-pa;одягати
-ta-av;знімати
+ta-av;знімати;att ta av (också: filma, hyra)
 skjorta;сорочка
 t-shirt;футболка
 byxor;штани
@@ -49,7 +49,7 @@ jacka;куртка
 kappa;пальто
 kostym;костюм
 strumpor;шкарпетки
-underklader;білизна
+underklader;білизна;underkläder (också: tvätt, sängkläder)
 mossa;шапка
 hatt;капелюх
 halsduk;шарф
@@ -57,7 +57,7 @@ handskar;рукавички
 balte;ремінь
 ficka;кишеня
 knapp;ґудзик
-blixtlas;блискавка
+blixtlas;блискавка;blixtlås (också: blixt)
 
 # --- skor och accessoarer ---
 skor;взуття
@@ -69,10 +69,10 @@ sandaler;сандалі
 glasogon;окуляри
 paraply;парасолька
 smycke;прикраса
-ring;каблучка
+ring;каблучка;ring (med sten)
 bomull;бавовна
 ull;вовна
-lader;шкіра
+lader;шкіра;läder (också: hud)
 
 # --- fraser ---
 f-jag-tittar-bara;Я просто дивлюся.

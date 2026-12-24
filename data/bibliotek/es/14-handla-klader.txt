@@ -1,0 +1,113 @@
+# Spanska till master/14-handla-klader.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- i butiken ---
+affar;la tienda
+stormarknad;el supermercado
+marknad;el mercado;marknad, saluhall
+kopcentrum;el centro comercial
+pengar;el dinero
+pris;el precio
+rabatt;el descuento
+rea;las rebajas
+kvitto;el recibo
+pase;la bolsa
+korg;la cesta
+forsaljare;el dependiente;expedit, butiksbiträde
+kund;el cliente
+inkop;la compra
+present;el regalo
+storlek;la talla;storlek (på kläder)
+provrum;el probador
+prova;probarse
+byte;-
+valutavaxling;el cambio de moneda
+aterkop;la devolución
+spendera;gastar
+passa;quedar bien;att passa, sitta bra (om kläder)
+
+# --- kläder ---
+klader;la ropa
+ha-pa-sig;llevar puesto;att ha på sig
+ta-pa;ponerse
+ta-av;quitarse
+skjorta;la camisa
+t-shirt;la camiseta
+byxor;los pantalones
+jeans;los vaqueros
+shorts;los pantalones cortos
+klanning;el vestido
+kjol;la falda
+troja;el jersey
+jacka;la chaqueta
+kappa;el abrigo
+kostym;el traje
+strumpor;los calcetines
+underklader;la ropa interior
+mossa;el gorro
+hatt;el sombrero
+halsduk;la bufanda
+handskar;los guantes
+balte;el cinturón
+ficka;el bolsillo
+knapp;el botón
+blixtlas;la cremallera
+
+# --- skor och accessoarer ---
+skor;los zapatos
+kangor;las botas de montaña;vandringskängor
+gympaskor;las zapatillas;gympaskor, sneakers (också: tofflor)
+finskor;los zapatos de tacón;högklackade skor
+stovlar;las botas;stövlar, kängor
+sandaler;las sandalias
+glasogon;las gafas
+paraply;el paraguas
+smycke;la joya
+ring;el anillo
+bomull;el algodón
+ull;la lana
+lader;el cuero
+
+# --- fraser ---
+f-jag-tittar-bara;Solo estoy mirando, gracias.;Jag tittar bara, tack.
+f-kan-jag-prova;¿Me lo puedo probar?
+f-jag-tar-den;Me lo llevo.
+f-kontant-eller-kort;¿En efectivo o con tarjeta?
+f-var-ar-provrummet;¿Dónde están los probadores?
+f-har-ni-en-storre-storlek;¿Tienen una talla más grande?
+f-har-ni-den-i-en;¿Lo tienen en otro color?
+f-den-passar-mig;Me queda bien.
+f-den-ar-for-stor-for;Me queda grande.
+f-den-ar-for-liten-for;Me queda pequeño.
+f-vilken-storlek-har-ni;¿Qué talla tiene?
+f-behover-ni-en-pase;¿Quiere una bolsa?;Vill ni ha en påse?
+f-kan-jag-fa-kvittot;¿Me da el recibo, por favor?
+f-hur-lange-har-ni-oppet;¿Hasta qué hora abren?
+f-kan-jag-fa-det-billigare;¿Me hace un descuento?;Kan jag få det billigare? (ordagrant: ger ni mig rabatt?)
+f-jag-vill-lamna-tillbaka-den;Quiero devolver esto.
+
+# --- ur det gamla paketet ---
++;la panadería;bageri;2;s
++;la carnicería;köttaffär, charkdisk;3;s
++;el cajero;kassör;3;s
++;el euro;euro;1;s
++;el céntimo;cent (växelmynt);3;s
++;la tarjeta de crédito;kreditkort;2;f
++;la caja;kassa (i butik), låda, ask;2;s
++;el bote;burk;3;s
++;el kilo;kilo;2;s
++;¿Dónde está el mercado?;Var ligger marknaden?;1;f
++;¿Tienen …?;Har ni …?;1;f
++;¿Aceptan tarjeta?;Tar ni kort?;2;f
++;¿Me da una bolsa, por favor?;Kan jag få en påse, tack?;2;f
+
+# --- lokalt ---
++;el tique;kassakvitto (vardagligt, skrivs också ticket);2;s
++;el mercadillo;gatumarknad, loppmarknad;2;s
++;la frutería;frukt- och gröntaffär;2;s
++;el estanco;tobaksaffär (säljer också frimärken och resekort);3;s
++;las alpargatas;espadriller (tygskor med repsula);3;s
++;el abanico;solfjäder;3;s
++;¿Quién es el último?;Vem är sist i kön? (så frågar man i butik och på marknad);2;f
++;¿Cuánto es?;Vad blir det? (när man ska betala);1;f

@@ -1,0 +1,110 @@
+# Italienska till master/15-kropp-halsa.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- kroppen ---
+kropp;il corpo
+huvud;la testa
+ansikte;il viso
+oga;l'occhio (m)
+ora;l'orecchio (m) {un orecchio, due orecchie}
+nasa;il naso
+mun;la bocca
+tand;il dente
+tunga;-
+hals;il collo
+hals-2;la gola
+axel;la spalla
+arm;il braccio {un braccio, due braccia};arm
+finger;il dito {un dito, due dita};finger, tå
+ben;la gamba;ben
+kna;il ginocchio {un ginocchio, due ginocchia}
+rygg;la schiena
+mage;la pancia
+brost;il petto
+hjarta;il cuore
+magsack;lo stomaco
+blod;il sangue
+hud;la pelle;hud (också: läder, skinn)
+skelettben;l'osso (m) {un osso, due ossa}
+har;i capelli
+
+# --- sjuk och frisk ---
+halsa;la salute
+sjukdom;la malattia
+sjuk;malato
+frisk;sano
+smarta;il dolore
+gora-ont;fare male {fa male · ha fatto male}
+ma;-
+vara-sjuk;stare male {sto male, stiamo male · sono stato male};att vara sjuk, må dåligt
+behandla;curare
+andas;respirare
+hosta;tossire
+temperatur;la temperatura
+feber;la febbre
+hosta-2;la tosse
+snuva;il naso che cola;snuva (rinnande näsa)
+forkylning;il raffreddore
+influensa;l'influenza (f)
+sar;la ferita
+brannskada;la scottatura
+bett;la puntura;stick, bett (av insekt, också: spruta)
+blodtryck;la pressione
+gravid;incinta
+somn;il sonno
+drom;il sogno
+stress;lo stress
+
+# --- vård och apotek ---
+lakare;il medico
+sjukhus;l'ospedale (m)
+sjukskoterska;l'infermiera (f)
+tandlakare;il dentista
+apotek;la farmacia
+medicin;la medicina
+tablett;la compressa
+recept;la ricetta
+smartstillande;l'antidolorifico (m)
+antibiotika;l'antibiotico (m)
+salva;la pomata
+droppar;le gocce
+plaster;il cerotto
+bandage;la benda
+spruta;l'iniezione (f)
+vaccination;la vaccinazione
+prov;l'analisi (f)
+operation;l'operazione (f)
+tandborste;lo spazzolino da denti
+tandkram;il dentifricio
+kam;il pettine
+
+# --- fraser ---
+f-jag-mar-daligt;Mi sento male.
+f-jag-har-ont-i-huvudet;Ho mal di testa.
+f-jag-har-ont-i-magen;Ho mal di pancia.
+f-jag-har-feber;Ho la febbre.
+f-var-ligger-narmaste-apotek;Dov'è la farmacia più vicina?
+f-det-gor-ont-har;Mi fa male qui.
+f-har-ni-nagot-mot-hosta;Ha qualcosa per la tosse?
+f-jag-ar-forkyld;Ho il raffreddore.
+f-jag-mar-illa;Ho la nausea.
+f-jag-ar-yr;Mi gira la testa.
+f-jag-ar-gravid;Sono incinta.
+f-hur-mar-ni;Come si sente?;Hur mår ni? (hur känner ni er)
+f-jag-mar-redan-battre;Sto già meglio.
+f-krya-pa-dig;Guarisci presto!
+f-prosit;Salute!;Prosit! (också: Skål!)
+f-jag-tar-den-har-medicinen;Prendo questa medicina.
+f-ring-efter-en-lakare;Chiamate un medico!
+f-behover-jag-recept;Serve la ricetta?
+
+# --- lokalt: kropp och vård i Italien ---
++;la mano;hand;1;s
++;il piede;fot;1;s
++;il mal di gola;halsont;2;f
++;la farmacia di turno;jourapotek (öppet natt och helg);3;f
++;il medico di base;husläkare;3;f
++;la tessera sanitaria;sjukförsäkringskort;3;f
++;la tachipirina;febernedsättande med paracetamol (märkesnamnet alla säger);3;s
++;il colpo d'aria;drag (som enligt italienare ger nackspärr och förkylning);3;f

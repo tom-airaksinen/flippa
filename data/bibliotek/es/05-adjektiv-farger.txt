@@ -1,0 +1,118 @@
+# Spanska (Spanien) till master/05-adjektiv-farger.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- färger ---
+farg;el color
+rod;rojo
+bla;azul
+ljusbla;azul claro
+gul;amarillo
+gron;verde
+svart;negro
+vit;blanco
+gra;gris
+brun;marrón
+orange;naranja {naranja, naranjas}
+rosa;rosa {rosa, rosas}
+lila;morado
+gyllene;dorado
+ljus;claro;ljus (också: klar, tydlig)
+mork;oscuro
+fargad;de colores;färgad, i färg, färgglad
+
+# --- storlek och form ---
+stor;grande
+liten;pequeño
+lang;largo
+kort;corto
+hog;alto
+lag;bajo
+bred;ancho
+smal;estrecho
+tjock;gordo;tjock (om personer och saker)
+tunn;delgado;tunn, smal (om personer och saker)
+tung;pesado;tung (också: jobbig, tjatig)
+latt;ligero;lätt (i vikt)
+rund;redondo
+full;lleno
+tom;vacío
+hel;entero
+
+# --- bra och dålig ---
+bra;bueno;bra, god
+snall;amable;snäll, vänlig
+dalig;malo
+vacker;bonito
+ny;nuevo
+gammal;viejo
+ung;joven
+snabb;rápido
+langsam;lento
+dyr;caro
+billig;barato
+varm;caliente;varm, het (om saker, mat och vatten)
+het;-
+kall;frío
+ren;limpio
+smutsig;sucio
+vat;mojado
+torr;seco
+hard;duro
+mjuk;blando
+stark;fuerte
+svag;débil
+oppen;abierto;öppen, öppet (också på skylt)
+stangd;cerrado;stängd, stängt (också på skylt)
+ratt;correcto
+fel;incorrecto
+viktig;importante
+intressant;interesante
+trakig;aburrido
+glad;alegre
+enkel;fácil;enkel, lätt (att göra)
+svar;difícil
+mojlig;posible
+fardig;listo;färdig, klar (också: smart)
+lugn;tranquilo
+tyst;silencioso
+hogljudd;ruidoso
+farlig;peligroso
+saker;seguro;säker, trygg (också: säker på sin sak)
+kand;famoso;känd, berömd
+vanlig;normal;vanlig, normal
+konstig;raro
+bekvam;cómodo
+gratis;gratis
+nodvandig;necesario
+battre;mejor
+bast;el mejor;bäst, den bästa
+storre;más grande
+underbar;precioso
+trevlig;agradable
+
+# --- fraser ---
+f-det-ar-valdigt-vackert;Es muy bonito aquí.;Det är väldigt vackert här.
+f-det-ar-for-dyrt;Es demasiado caro.
+f-vad-bra-toppen;¡Qué bien!
+f-vilken-farg;¿De qué color?
+f-vilken-fin-dag;¡Qué día más bonito!
+f-det-ar-inte-svart;No es difícil.
+f-det-ar-intressant;Es interesante.
+f-allt-ar-klart;Todo listo.
+f-ratt-det-stammer;¡Exacto!
+
+# --- lokalt: vardagliga omdömen ---
++;majo;trevlig, schysst (vardagligt om personer);2;a
++;simpático;trevlig, sympatisk (om personer);2;a
++;divertido;rolig, kul;2;a
++;estupendo;jättebra, strålande;2;a
++;guay;häftig, kul, toppen (ungdomligt talspråk);3;o
++;¡Qué chulo!;Vad snyggt!, Vad häftigt! (vardagligt);3;f
++;moreno;mörkhårig, mörkhyad, solbränd;3;a
++;rubio;blond, ljushårig;3;a
++;templado;ljummen, mild;3;a
+# ur det gamla paketet
++;feo;ful;3;a
++;mayor;gammal (om personer), äldre;2;a
++;antiguo;gammal (om saker), antik;2;a

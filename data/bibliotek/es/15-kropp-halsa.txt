@@ -1,0 +1,116 @@
+# Spanska till master/15-kropp-halsa.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- kroppen ---
+kropp;el cuerpo
+huvud;la cabeza
+ansikte;la cara
+oga;el ojo
+ora;la oreja
+nasa;la nariz
+mun;la boca
+tand;el diente
+tunga;la lengua;tunga (också: språk)
+hals;el cuello
+hals-2;la garganta
+axel;el hombro
+arm;el brazo;arm
+finger;el dedo;finger, tå
+ben;la pierna;ben
+kna;la rodilla
+rygg;la espalda
+mage;la barriga;mage, buk
+brost;el pecho
+hjarta;el corazón
+magsack;el estómago;magsäck, mage
+blod;la sangre
+hud;la piel
+skelettben;el hueso
+har;el pelo
+
+# --- sjuk och frisk ---
+halsa;la salud
+sjukdom;la enfermedad
+sjuk;enfermo
+frisk;sano
+smarta;el dolor
+gora-ont;doler {me duele, me duelen · me dolió · dolido};att göra ont (me duele = jag har ont)
+ma;sentirse;att känna sig, må
+vara-sjuk;estar enfermo
+behandla;curar;att bota, behandla
+andas;respirar
+hosta;toser
+temperatur;la temperatura
+feber;la fiebre
+hosta-2;la tos
+snuva;los mocos;snuva, snor (tengo mocos = jag är snuvig)
+forkylning;el resfriado
+influensa;la gripe
+sar;la herida
+brannskada;la quemadura
+bett;la picadura;stick, bett (av insekt)
+blodtryck;la tensión;blodtryck (också: spänning)
+gravid;embarazada
+somn;el sueño;sömn, dröm (också: sömnighet)
+drom;-
+stress;el estrés
+
+# --- vård och apotek ---
+lakare;el médico
+sjukhus;el hospital
+sjukskoterska;la enfermera
+tandlakare;el dentista
+apotek;la farmacia
+medicin;el medicamento
+tablett;la pastilla
+recept;la receta
+smartstillande;el analgésico
+antibiotika;el antibiótico
+salva;la pomada
+droppar;las gotas
+plaster;la tirita
+bandage;la venda
+spruta;la inyección
+vaccination;la vacuna;vaccin, vaccination
+prov;el análisis
+operation;la operación
+tandborste;el cepillo de dientes
+tandkram;la pasta de dientes
+kam;el peine
+
+# --- fraser ---
+f-jag-mar-daligt;No me encuentro bien.;Jag mår inte bra.
+f-jag-har-ont-i-huvudet;Me duele la cabeza.
+f-jag-har-ont-i-magen;Me duele el estómago.
+f-jag-har-feber;Tengo fiebre.
+f-var-ligger-narmaste-apotek;¿Dónde está la farmacia más cercana?
+f-det-gor-ont-har;Me duele aquí.
+f-har-ni-nagot-mot-hosta;¿Tienen algo para la tos?
+f-jag-ar-forkyld;Estoy resfriado.;Jag är förkyld. (en kvinna säger resfriada)
+f-jag-mar-illa;Tengo náuseas.
+f-jag-ar-yr;Estoy mareado.;Jag är yr. (en kvinna säger mareada)
+f-jag-ar-gravid;Estoy embarazada.
+f-hur-mar-ni;¿Cómo se encuentra?;Hur mår ni? (artigt, till en sjuk)
+f-jag-mar-redan-battre;Ya me encuentro mejor.
+f-krya-pa-dig;¡Que te mejores!
+f-prosit;¡Jesús!;Prosit! (när någon nyser)
+f-jag-tar-den-har-medicinen;Tomo este medicamento.
+f-ring-efter-en-lakare;¡Llame a un médico!
+f-behover-jag-recept;¿Necesito receta?
+
+# --- ur det gamla paketet ---
++;la mano;hand;1;s
++;las náuseas;illamående;2;s
++;¿Tienen algo para el dolor de cabeza?;Har ni något mot huvudvärk?;2;f
+
+# --- lokalt ---
++;el pie;fot;1;s
++;el dolor de cabeza;huvudvärk;2;f
++;urgencias;akuten, akutmottagning;1;f
++;el centro de salud;vårdcentral;2;f
++;la farmacia de guardia;jourapotek (öppet natt och helg);2;f
++;la insolación;solsting;2;s
++;el ibuprofeno;ibuprofen (vanligaste värktabletten, finns på apotek);3;s
++;la tarjeta sanitaria;sjukförsäkringskort (EU-kortet heter tarjeta sanitaria europea);3;f
++;¡Que se mejore!;Krya på er! (artigt);3;f

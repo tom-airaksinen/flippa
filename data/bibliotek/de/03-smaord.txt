@@ -1,0 +1,139 @@
+# Tyska till master/03-smaord.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+# Tyskans adverb är samma ord som adjektivet: schlecht, schnell och langsam står i lektion 05.
+
+# --- binda ihop ---
+och;und
+f-och-men;-
+men;aber
+eller;oder
+f-eller;ob;om, huruvida (ich weiß nicht, ob …)
+darfor-att;weil
+darfor;deshalb
+om;wenn;om (villkor), när
+ocksa;auch
+ocksa-2;-
+inte;nicht
+bara;nur
+mer-an;mehr als
+aven;sogar
+da;dann;då, i så fall, sedan
+till-exempel;zum Beispiel
+
+# --- hur mycket ---
+mycket;sehr;mycket, väldigt (framför adjektiv)
+lite;ein bisschen
+mer;mehr
+mindre;weniger
+manga;viel;mycket, många (viele)
+fa;wenig;lite, få (wenige)
+nagra;ein paar
+alla;alle
+allt;alles
+ingenting;nichts
+nagonting;etwas
+nagon;jemand
+ingen;niemand
+varje;jeder;varje, var och en (jeder, jede, jedes)
+annan;andere
+samma;derselbe;samma (derselbe, dieselbe, dasselbe)
+ungefar;ungefähr
+nastan;fast
+tillrackligt;genug;tillräckligt
+for;zu;för (zu viel, zu groß), också: till (zum Bahnhof)
+tillsammans;zusammen
+ensam;allein
+
+# --- prepositioner ---
+i;in
+hos;bei
+pa;auf;på (ovanpå, auf dem Tisch)
+med;mit
+till;bis;till, fram till (bis morgen, bis Berlin)
+fran;von;från, av
+utan;ohne
+for-2;für
+om-2;über;över, ovanför, också: om (angående)
+efter;nach;efter, också: till (städer och länder, nach Berlin)
+fore;vor;före, framför
+under;unter
+over;-
+bakom;hinter
+mellan;zwischen
+bredvid;neben;bredvid
+genom;durch
+langs;entlang
+runt;um;runt, omkring (också vid klockslag: um fünf Uhr)
+mittemot;gegenüber
+
+# --- riktning och läge ---
+hit;hierher
+dit;dorthin
+till-hoger;rechts
+till-vanster;links
+rakt-fram;geradeaus
+tillbaka;zurück
+framat;vorwärts
+nara;nah
+langt-bort;weit;långt, långt bort
+uppe;oben
+nere;unten
+inne;drinnen
+ute;draußen
+hemma;zu Hause
+hem;nach Hause
+overallt;überall
+ingenstans;nirgendwo
+nagonstans;irgendwo
+
+# --- min, din, den här ---
+min;mein, meine
+din;dein, deine
+hans;sein, seine;hans, sin, dess
+hennes;ihr, ihre;hennes, deras (med stor bokstav, Ihr: er, artigt)
+var;unser, unsere
+er;euer, eure;er (till flera som man duar)
+deras;-
+sin;-
+den-har;dieser;den här (dieser, diese, dieses)
+den-dar;der da;den där (i tal: der da, die da, das da)
+sadan;so ein;sådan, en sån (so ein, so eine)
+
+# --- sätt ---
+daligt;-
+snabbt;-
+langsamt;-
+igen;wieder
+precis;genau
+verkligen;wirklich
+sarskilt;besonders
+vanligtvis;normalerweise
+plotsligt;plötzlich
+antligen;endlich
+tyvarr;leider
+behovs;man braucht;man behöver, det behövs
+
+# --- fraser ---
+f-jag-ocksa;Ich auch.
+f-allt-ar-bra;Alles gut.
+f-inte-an;Noch nicht.
+f-lite-till-tack;Noch ein bisschen, bitte.
+f-det-ar-allt;Das ist alles.
+f-det-ar-nara;Das ist in der Nähe.;Det är nära, i närheten.
+f-ar-det-langt-harifran;Ist es weit von hier?
+f-jag-har-inte-tid;Ich habe keine Zeit.
+f-jag-ar-hemma;Ich bin zu Hause.
+f-ar-det-har-ditt;Ist das deins?
+
+# --- lokalt: partiklar och småord utan rak svensk motsvarighet ---
++;doch;jo (ja på en nekad fråga), ändå;1;o
++;kein;ingen, inget (kein, keine);1;o
++;aus;ur, från (ett land, en stad, ett rum);1;o
++;an;vid, intill, på (en vägg);2;o
++;sondern;utan (efter nekande: nicht heute, sondern morgen);2;o
++;mal;partikel som mjukar upp en uppmaning (Schau mal!);2;o
++;ziemlich;ganska;2;o
++;gleich;strax, genast;2;o
++;gar nicht;inte alls;2;f
++;na ja;nåja, tja;3;f

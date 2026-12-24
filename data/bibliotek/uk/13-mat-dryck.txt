@@ -13,7 +13,7 @@ livsmedel;продукти
 brod;хліб
 smor;масло
 matolja;олія
-ost;сир
+ost;сир;ost (också: kvarg)
 mjolk;молоко
 agg;яйце
 graddfil;сметана
@@ -24,7 +24,7 @@ grot;каша
 mjol;борошно
 socker;цукор
 salt;сіль
-peppar;перець
+peppar;перець;peppar (också: paprika)
 honung;мед
 sylt;варення
 sas;соус
@@ -37,7 +37,7 @@ kyckling;курка
 flaskkott;свинина
 notkott;яловичина
 fisk;риба
-korv;ковбаса
+korv;ковбаса;korv (kall, i skivor)
 varmkorv;сосиска
 skinka;шинка
 
@@ -80,7 +80,7 @@ vatten;вода
 mineralvatten;мінеральна вода
 kolsyrat-vatten;газована вода
 vatten-utan-kolsyra;вода без газу
-juice;сік
+juice;сік;juice (också: saft)
 te;чай
 kaffe;кава
 ol;пиво

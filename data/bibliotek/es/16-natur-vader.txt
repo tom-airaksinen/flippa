@@ -1,0 +1,97 @@
+# Spanska till master/16-natur-vader.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+# vader: el tiempo står redan i lektion 02 (tid, också: väder)
+
+# --- väder ---
+vader;-
+sol;el sol
+mane;la luna
+himmel;el cielo
+moln;la nube
+regn;la lluvia
+sno;la nieve
+vind;el viento
+dimma;la niebla
+askvader;la tormenta;åskväder, oväder
+aska;el trueno
+frost;la helada {una helada, dos heladas};frost, frostnatt
+hetta;el calor;hetta, värme
+grad;el grado
+vaderprognos;la previsión del tiempo
+klimat;el clima
+luft;el aire
+solig;soleado
+molnig;nublado
+regnig;lluvioso
+fuktig;húmedo
+klar;despejado
+varmt;Hace calor.;Det är varmt.
+kallt;Hace frío.;Det är kallt.
+hett;Hace mucho calor.;Det är hett.
+lysa;brillar
+blasa;soplar
+frysa;congelarse
+
+# --- landskap ---
+natur;la naturaleza
+berg;la montaña
+kulle;la colina
+skog;el bosque
+trad;el árbol
+blomma;la flor
+gras;la hierba
+lov;la hoja;löv, blad (också: pappersark)
+aker;el campo;fält, åker (också: landsbygd)
+flod;el río
+sjo;el lago
+vattenfall;la cascada
+grotta;la cueva
+dal;el valle
+stig;el sendero
+jord;la tierra
+sten;la piedra
+eld;el fuego
+stjarna;la estrella
+varld;el mundo
+vaxa;crecer
+
+# --- ute i naturen ---
+vandring;el senderismo;vandring (som aktivitet)
+talt;la tienda de campaña
+sovsack;el saco de dormir
+lagereld;la hoguera
+camping;el camping
+naturreservat;el parque natural;naturreservat, naturpark
+
+# --- fraser ---
+f-vad-ar-det-for-vader;¿Qué tiempo hace hoy?
+f-det-ar-varmt-idag;Hoy hace calor.
+f-det-ar-kallt-idag;Hoy hace frío.
+f-det-regnar;Está lloviendo.
+f-det-snoar;Está nevando.
+f-jag-fryser;Tengo frío.
+f-jag-ar-varm-jag-svettas;Tengo calor, estoy sudando.
+f-solen-skiner;Hace sol.;Solen skiner. (ordagrant: det gör sol)
+f-hur-blir-vadret-i-morgon;¿Qué tiempo va a hacer mañana?
+f-hur-manga-grader-ar-det;¿Cuántos grados hace?
+f-minus-fem;Cinco bajo cero.;Minus fem. (ordagrant: fem under noll)
+f-det-blaser-hart;Hace mucho viento.
+f-det-blir-aska;Va a haber tormenta.
+f-sa-vackert;¡Qué bonito!
+f-vadret-ar-underbart;¡Qué buen tiempo hace!;Vilket fint väder!
+
+# --- ur det gamla paketet ---
++;llover {llueve · llovió · llovido};att regna;1;v
++;nevar {nieva · nevó · nevado};att snöa;2;v
+
+# --- lokalt ---
++;la ola de calor;värmebölja;2;f
++;el bochorno;kvav, tryckande värme;3;s
++;la sequía;torka;3;s
++;Hace bueno.;Det är fint väder. (vardagligt);2;f
++;la sierra;bergskedja, bergstrakt;2;s
++;los Pirineos;Pyrenéerna;3;s
++;la meseta;högplatån (mitt i Spanien);3;s
++;el olivo;olivträd;2;s
++;la ruta;vandringsled, tur;2;s

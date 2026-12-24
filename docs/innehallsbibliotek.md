@@ -72,6 +72,22 @@ ovanligt**, och **lokal krydda** vägs in på nivå 2–3.
 - `favorit` lämnas tom. **`minnesregel` lämnas alltid tom.** Fältet är inlärarens eget knep för att komma ihåg ordet, inte en plats för kommentarer, kontext eller förklaringar. Det fylls i av den som flippar. (Tom 2026-09, igen 2026-11-25; `scripts/bygg-paket.py` stoppar bygget och testsviten faller om ett paket bär minnesregel.)
 - UTF-8, bevara accenter. Fält med `;` eller `,` omsluts med `"`.
 
+## Så skrivs en språkfil (master + `scripts/bygg-paket.py`)
+
+Gäller paketen "Resa och vardag" (uk, es, fr, it, de). Mastern i `data/bibliotek/master/` har 20 lektioner; varje språk har en fil per lektion i `data/bibliotek/<språk>/`. `bygg-paket.py kolla <språk>` ska ge 0 fel, `visa <språk>` skriver ut korten för granskning.
+
+- **En rad per masterrad, i masterns ordning:** `id;ord`. Passar masterns svenska inte ordet: `id;ord;egen svenska`. Har språket inget eget ord, eller vore framsidan en dubblett: `id;-`.
+- **Rader vars svenska börjar med §** (landet, språket) måste få egen svenska. Fraser med … får ett konkret exempel och egen svenska ("En biljett till Lyon, tack.").
+- **Lokala ord sist i filen:** `+;ord;svenska;prio;klass` (klass s, v, a, f eller o). Fem till tio per lektion: sådant som hör till landet och språket.
+- **Substantiv på es, fr, it, de skrivs med bestämd artikel:** `la mesa`, `der Tisch`. Där artikeln inte visar genus: `l'eau (f)`, `l'uomo (m)`, `el agua (f)`. Bara plural: `die Eltern (pl.)`, `les toilettes (f pl.)`. Egennamn utan artikel där språket inte har någon (`España`, `Deutschland`, men `la France`). Skriptet stoppar på fel genus och fyller i plural (`un pan, dos panes` · `das Brot, die Brote`). Markören går att sätta även på en rad som mastern klassar som fras (`l'eau chaude (f)`).
+- **Massord har klass `m` i mastern** (pengar, mjölk, väder, fotboll) och får ingen plural på es, fr, it, de. Är språkets ord räknebart ger språkfilen formen själv (`le glaçon {un glaçon, des glaçons}`). Omvänt stänger `{-}` av en böjning som blir fel (`l'italiano (m) {-}` för språket).
+- **Ukrainska substantiv skrivs utan markör;** skriptet lägger på `(m)`, `(f)`, `(n)` där ändelsen inte avslöjar genus.
+- **Verb i infinitiv,** reflexiva i ordboksform (`levantarse`, `se lever`, `alzarsi`, `sich setzen`). Skriptet fyller i temaformer: es `tengo, tiene · tuve · tenido`, fr `je prends, nous prenons · j'ai pris`, it `prendo, prendiamo · ho preso`, de `fährt · fuhr · ist gefahren`, uk presens + aspektpar. Opersonliga verb och fel i ordboken rättas med egen `{böjning}` efter ordet (`llover {llueve · llovió · llovido}`). Ger ordboken två hjälpverb väljer språkfilen: `fahren {sein}`, `sortir {être}`, `finire {avere}`.
+- **Adjektiv i maskulin grundform.** De romanska språken får formerna ifyllda (`nuevo, nueva, nuevos, nuevas`).
+- **Svenska sidan:** verb "att X", substantiv obestämd form, förklaringar inom parentes. Säger en kvinna frasen annorlunda står maskulinformen på kortet och "(en kvinna säger …)" i svenskan.
+- **En framsida får bara finnas en gång i paketet.** Inga semikolon i texten, rak apostrof, ingen minnesregel. Franska skrivs utan mellanslag före frågetecken och utropstecken.
+- **Varningar läses, de stoppar inte:** "finns inte i ordboken" betyder kontrollera stavningen, "ordboken säger" betyder kontrollera att ordet är rätt val.
+
 ## App-roadmap (efter pilot)
 1. `level`- + `topic`-fält på lektioner; auto-paus av nivå >1 vid import.
 2. Nivåmärke i lektionslistan.

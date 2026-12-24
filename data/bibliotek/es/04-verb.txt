@@ -1,0 +1,133 @@
+# Spanska (Spanien) till master/04-verb.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- vara, göra, röra sig ---
+vara;ser;att vara (egenskap och identitet: soy sueco)
+gora;hacer
+ga;ir;att gå, åka (ta sig någonstans)
+ga-v;andar;att gå (till fots)
+aka;-
+komma;venir
+ga-in;entrar
+komma-tillbaka;volver
+stanna-kvar;quedarse
+lamna-kvar;dejar;att lämna kvar, lämna (också: låta)
+stanna;parar
+springa;correr
+sta;estar de pie
+sitta;estar sentado
+ligga;estar tumbado
+bara;llevar;att bära, ta med sig (också: ha på sig)
+ta-med;traer;att ta med, komma med (hit)
+falla;caerse
+
+# --- se, säga, tänka ---
+se;ver
+titta;mirar
+hora;oír
+lyssna;escuchar
+saga;decir
+fraga;preguntar
+svara;contestar
+beratta;contar;att berätta (också: att räkna)
+tanka;pensar
+tro;creer
+minnas;acordarse;att minnas, komma ihåg (acordarse de algo)
+glomma;olvidar
+lasa;leer
+skriva;escribir
+lara-sig;aprender
+forklara;explicar
+visa;enseñar;att visa (också: att lära ut)
+ringa;llamar;att ringa, kalla på
+betyda;significar {significa · significó · significado}
+tycka;opinar
+halla-med;estar de acuerdo
+
+# --- ta, ge, börja ---
+ta;coger;att ta (i handen, bussen, en gata)
+ge;dar
+fa;recibir
+lagga;poner;att lägga, ställa, sätta
+stalla;colocar;att ställa, placera
+halla;sujetar;att hålla (i något), hålla fast
+oppna;abrir
+stanga;cerrar
+leta;buscar
+hitta;encontrar
+tappa-bort;perder
+betala;pagar
+kosta;costar {cuesta, cuestan · costó · costado}
+salja;vender
+anvanda;usar
+hjalpa;ayudar
+be;pedir;att be om, beställa
+forsoka;intentar;att försöka
+borja;empezar
+sluta;terminar
+fortsatta;seguir;att fortsätta (också: att följa)
+byta;cambiar;att byta, ändra, växla
+valja;elegir
+skicka;enviar
+bjuda-in;invitar;att bjuda in, bjuda på
+tacka;dar las gracias
+
+# --- leva och må ---
+leva;vivir
+arbeta;trabajar
+vila;descansar
+sova;dormir
+vakna;despertarse
+stiga-upp;levantarse
+ata;comer
+dricka;beber
+laga-mat;cocinar
+tvatta;lavar;att tvätta
+kla-pa-sig;vestirse
+alska;encantar {me encanta, me encantan · me encantó · encantado};att älska, tycka väldigt mycket om (me encanta = jag älskar det)
+alska-v;amar;att älska (högtidligt, till vardags säger man te quiero)
+falla-i-smaken;gustar {me gusta, me gustan · me gustó · gustado};att falla i smaken (me gusta = jag tycker om det)
+kunna;poder
+kunna-v;-
+vara-tvungen;tener que
+kanna;sentir
+kanna-nagon;conocer
+skratta;reírse
+grata;llorar
+le;sonreír
+traffa;encontrarse;att träffa, stöta på (encontrarse con alguien)
+hoppas;esperar;att vänta, hoppas
+vara-radd;tener miedo
+bli;hacerse;att bli (med tiden eller genom eget val: hacerse médico, hacerse tarde)
+handa;pasar {pasa · pasó · pasado};att hända (också: att gå förbi, tillbringa)
+roka;fumar
+
+# --- fraser ---
+f-vad-gor-du;¿Qué haces?
+f-jag-kan-inte;No puedo.
+f-jag-gillar-det;Me gusta.
+f-nu-gar-vi;¡Vamos!
+f-vanta-lite;¡Espera un momento!
+f-kan-ni-hjalpa-mig;¿Me puede ayudar?
+f-jag-bor-i-stockholm;Vivo en Estocolmo.
+f-ursakta-kan-ni-saga-mig;Perdone, ¿me puede decir dónde está la estación?;Ursäkta, kan ni säga mig var stationen ligger?
+f-vart-gar-du;¿Adónde vas?
+f-kom-hit;¡Ven aquí!
+f-titta;¡Mira!
+f-jag-vill-sova;Quiero dormir.
+f-jag-minns-inte;No me acuerdo.
+f-jag-har-glomt;Se me ha olvidado.
+f-jag-alskar-dig;Te quiero.
+
+# --- lokalt: verb och uppmaningar utan rak svensk motsvarighet ---
++;estar;att vara (tillstånd och plats: estoy cansado, estoy en casa);1;v
++;tomar;att ta, dricka, äta (tomar un café, tomar algo = ta något att dricka);1;v
++;probar;att prova, smaka på;2;v
++;sentarse;att sätta sig;2;v
++;apetecer {apetece · apeteció · apetecido};att locka, ha lust med (me apetece un café = jag är sugen på kaffe);2;v
++;soler {suelo, suele · solía};att bruka (suelo desayunar a las ocho = jag brukar äta frukost klockan åtta);3;v
++;madrugar;att stiga upp tidigt, i ottan;3;v
++;trasnochar;att vara uppe sent, vaka in på småtimmarna;3;v
++;¡Oiga!;Hallå där!, Ursäkta! (artigt, för att få någons uppmärksamhet);2;f
++;¡Anda!;Nämen!, Oj då! (förvåning);3;f

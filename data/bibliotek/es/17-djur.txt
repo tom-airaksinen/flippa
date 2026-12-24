@@ -1,0 +1,99 @@
+# Spanska till master/17-djur.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+# flyga: volar står i lektion 07, spanskan har inget eget ord för "flyga fram och tillbaka"
+
+# --- husdjur och gårdens djur ---
+djur;el animal
+husdjur;la mascota
+hund;el perro
+katt;el gato
+katt-2;la gata
+hast;el caballo
+ko;la vaca
+gris;el cerdo
+far;la oveja
+get;la cabra
+tupp;el gallo
+anka;el pato
+gas;el ganso
+kanin;el conejo
+bondgard;la granja
+veterinar;el veterinario
+
+# --- vilda djur ---
+bjorn;el oso
+varg;el lobo
+rav;el zorro
+hare;la liebre
+hjort;el ciervo;hjort
+alg;el alce
+ekorre;la ardilla
+igelkott;el erizo
+mus;el ratón
+orm;la serpiente
+groda;la rana
+skoldpadda;la tortuga
+lejon;el león
+tiger;el tigre
+elefant;el elefante
+apa;el mono
+delfin;el delfín
+haj;el tiburón
+djurpark;el zoo
+vild;salvaje
+
+# --- fåglar och småkryp ---
+fagel;el pájaro
+duva;la paloma
+orn;el águila (f)
+svan;el cisne
+mas;la gaviota
+uggla;el búho
+insekt;el insecto
+mygga;el mosquito
+fluga;la mosca
+bi;la abeja
+geting;la avispa
+fjaril;la mariposa
+spindel;la araña
+myra;la hormiga
+fasting;la garrapata
+svans;el rabo
+vinge;el ala (f)
+tass;la pata;tass, ben (på djur)
+
+# --- vad djur gör ---
+mata;dar de comer;att mata, ge mat
+bita;morder
+flyga;-
+fanga;atrapar
+
+# --- fraser ---
+f-har-du-husdjur;¿Tienes mascota?
+f-jag-har-en-hund;Tengo un perro.
+f-bits-hunden;¿Muerde el perro?
+f-var-inte-radd-den-bits;No tengas miedo, no muerde.
+f-far-jag-klappa;¿Puedo acariciarlo?
+f-vad-heter-den;¿Cómo se llama el perro?;Vad heter hunden?
+f-jag-har-blivit-myggbiten;Me han picado los mosquitos.
+f-jag-ar-radd-for-hundar;Me dan miedo los perros.
+f-varning-for-hunden;¡Cuidado con el perro!
+f-jag-tycker-om-djur;Me gustan los animales.
+
+# --- ur det gamla paketet ---
++;la gallina;höna;2;s
++;el toro;tjur;1;s
++;el corzo;rådjur;3;s
++;el jabalí;vildsvin;3;s
++;la cigüeña;stork;3;s
++;¿Hay animales peligrosos por aquí?;Finns det farliga djur här?;2;f
+
+# --- lokalt ---
++;el pez;fisk (levande, i vattnet);2;s
++;el burro;åsna;2;s
++;picar;att sticka, bita (om insekter), också: att vara stark (om mat);2;v
++;la lagartija;liten ödla (sitter på murar och husväggar);3;s
++;la cucaracha;kackerlacka;3;s
++;el lince ibérico;iberiskt lodjur (Spaniens mest kända hotade djur);3;f
++;la corrida de toros;tjurfäktning;3;f

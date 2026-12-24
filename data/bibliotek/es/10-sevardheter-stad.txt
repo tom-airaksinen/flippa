@@ -1,0 +1,113 @@
+# Spanska (Spanien) till master/10-sevardheter-stad.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- i staden ---
+stad;la ciudad
+centrum;el centro
+gata;la calle
+torg;la plaza
+aveny;la avenida
+grand;el callejón
+stadsdel;el barrio
+adress;la dirección;adress (också: riktning)
+karta;el mapa
+byggnad;el edificio
+park;el parque
+bank;el banco;bank (också: bänk)
+bankomat;el cajero automático
+post;Correos;posten, postkontor (gula skyltar, sägs utan artikel: voy a Correos)
+bibliotek;la biblioteca
+gathorn;la esquina
+by;el pueblo;by, småstad (också: folk)
+huvudstad;la capital
+invanare;el habitante
+manniska;la persona
+manniskor;la gente {la gente es};människor, folk (singular på spanska)
+
+# --- sevärdheter ---
+sevardhet;el lugar de interés;sevärdhet
+museum;el museo
+kyrka;la iglesia
+katedral;la catedral
+kloster;el monasterio
+slott;el castillo
+fastning;la fortaleza;fästning, borg
+palats;el palacio
+monument;el monumento;monument, minnesmärke (också: historisk sevärdhet)
+torn;la torre
+teater;el teatro
+utstallning;la exposición
+galleri;la galería
+tavla;el cuadro
+konst;el arte
+historia;la historia
+kultur;la cultura
+arkitektur;la arquitectura
+arhundrade;el siglo
+krig;la guerra
+fred;la paz
+gamla-stan;el casco antiguo
+guidad-tur;la visita guiada;guidad tur, rundtur
+guide;el guía
+intradesbiljett;-
+fritt-intrade;entrada gratuita
+oppettider;el horario de apertura
+stangt;-
+oppet;-
+foto;la foto
+fotografera;sacar fotos;att fotografera, ta bilder (också: hacer fotos)
+souvenir;el recuerdo;souvenir (också: minne)
+vykort;la postal
+fontan;la fuente;fontän (också: källa)
+kyrkogard;el cementerio
+utsiktsplats;el mirador
+besoka;visitar
+promenera;pasear
+promenad;el paseo;promenad (också: strandpromenad, esplanad)
+
+# --- väderstreck ---
+norr;el norte {al norte de};norr (al norte de = norr om)
+soder;el sur {al sur de};söder (al sur de = söder om)
+oster;el este {al este de};öster (al este de = öster om)
+vaster;el oeste {al oeste de};väster (al oeste de = väster om)
+
+# --- fraser ---
+f-var-ligger;¿Dónde está la Plaza Mayor?;Var ligger Plaza Mayor?
+f-hur-kommer-jag-till-centrum;¿Cómo llego al centro?
+f-jag-letar-efter;Estoy buscando la calle Mayor.;Jag letar efter Calle Mayor.
+f-tva-biljetter-tack;Dos entradas, por favor.
+f-kan-ni-visa-pa-kartan;¿Me lo puede enseñar en el mapa?
+f-svang-till-hoger;Gire a la derecha.
+f-ga-rakt-fram;Siga todo recto.;Fortsätt rakt fram. (till fots eller i bil)
+f-nar-oppnar-museet;¿A qué hora abre el museo?
+f-nar-stanger-ni;¿A qué hora cierran?
+f-far-man-fotografera-har;¿Se pueden sacar fotos?;Får man fotografera?
+f-kan-ni-ta-en-bild;¿Nos puede hacer una foto?
+f-vad-ar-vart-att-se;¿Qué merece la pena ver aquí?
+f-det-ligger-runt-hornet;Está a la vuelta de la esquina.
+f-finns-det-en-guidad-tur;¿Tienen guía en inglés?;Har ni en guide på engelska?
+f-vad-ar-det-dar-for;¿Qué edificio es ese?
+f-finns-det-studentrabatt;¿Hay descuento para estudiantes?
+
+# --- lokalt: spanska platser och byggnadstyper ---
++;la plaza mayor;stora torget (finns i nästan varje spansk stad);1;s
++;el ayuntamiento;stadshus, kommun;2;s
++;la oficina de turismo;turistbyrå;1;s
++;el plano;stadskarta, tunnelbanekarta;2;s
++;el alcázar;alcázar (morisk borg eller kungapalats, till exempel i Sevilla);2;s
++;la mezquita;moské (Mezquitan i Córdoba är i dag katedral);2;s
++;la judería;de gamla judiska kvarteren (till exempel i Córdoba och Toledo);3;s
++;la plaza de toros;tjurfäktningsarena;3;s
++;la estatua;staty;2;s
+# ur det gamla paketet
++;la muralla;stadsmur, ringmur;2;s
++;el portón;port, stor grind;3;s
++;la entrada principal;huvudingång, entré;2;s
++;la visita;besök;2;s
++;el grupo;grupp;2;s
++;¿Cuánto cuesta la entrada?;Vad kostar inträdet?;1;f
++;¿Está abierto hoy?;Är det öppet idag?;1;f
++;¿Dónde está la entrada?;Var är ingången?;2;f
++;¿Hay descuento para niños?;Finns det barnrabatt?;2;f
++;¿Cuánto dura la visita?;Hur lång tid tar rundturen?;2;f

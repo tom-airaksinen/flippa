@@ -1,0 +1,112 @@
+# Tyska till master/15-kropp-halsa.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- kroppen ---
+kropp;der Körper
+huvud;der Kopf
+ansikte;das Gesicht
+oga;das Auge
+ora;das Ohr
+nasa;die Nase
+mun;der Mund
+tand;der Zahn
+tunga;die Zunge
+hals;der Nacken;nacke
+hals-2;der Hals;hals (både utsidan och insidan)
+axel;die Schulter
+arm;der Arm;arm
+finger;der Finger
+ben;das Bein;ben
+kna;das Knie
+rygg;der Rücken
+mage;der Bauch
+brost;die Brust
+hjarta;das Herz
+magsack;der Magen
+blod;das Blut {das Blut, kein Plural}
+hud;die Haut
+skelettben;der Knochen
+har;das Haar
+
+# --- sjuk och frisk ---
+halsa;die Gesundheit
+sjukdom;die Krankheit
+sjuk;krank
+frisk;gesund
+smarta;der Schmerz
+gora-ont;wehtun
+ma;sich fühlen
+vara-sjuk;krank sein {ist krank · war krank · ist krank gewesen}
+behandla;behandeln;att behandla
+andas;atmen
+hosta;husten
+temperatur;die Temperatur
+feber;das Fieber {das Fieber, kein Plural}
+hosta-2;der Husten {der Husten, kein Plural}
+snuva;der Schnupfen {der Schnupfen, kein Plural}
+forkylning;die Erkältung
+influensa;die Grippe
+sar;die Wunde
+brannskada;die Verbrennung
+bett;der Stich;stick, bett (av insekt)
+blodtryck;der Blutdruck {der Blutdruck, kein Plural}
+gravid;schwanger
+somn;der Schlaf {der Schlaf, kein Plural}
+drom;der Traum
+stress;der Stress {der Stress, kein Plural}
+
+# --- vård och apotek ---
+lakare;der Arzt;läkare (kvinna: die Ärztin)
+sjukhus;das Krankenhaus
+sjukskoterska;die Krankenschwester
+tandlakare;der Zahnarzt
+apotek;die Apotheke
+medicin;das Medikament
+tablett;die Tablette
+recept;das Rezept
+smartstillande;das Schmerzmittel
+antibiotika;das Antibiotikum
+salva;die Salbe
+droppar;die Tropfen (pl.)
+plaster;das Pflaster
+bandage;der Verband
+spruta;die Spritze
+vaccination;die Impfung
+prov;der Test;prov, test (hos läkaren)
+operation;die Operation
+tandborste;die Zahnbürste
+tandkram;die Zahnpasta
+kam;der Kamm
+
+# --- fraser ---
+f-jag-mar-daligt;Mir geht es nicht gut.
+f-jag-har-ont-i-huvudet;Ich habe Kopfschmerzen.
+f-jag-har-ont-i-magen;Ich habe Bauchschmerzen.
+f-jag-har-feber;Ich habe Fieber.
+f-var-ligger-narmaste-apotek;Wo ist die nächste Apotheke?
+f-det-gor-ont-har;Hier tut es weh.
+f-har-ni-nagot-mot-hosta;Haben Sie etwas gegen Husten?
+f-jag-ar-forkyld;Ich bin erkältet.
+f-jag-mar-illa;Mir ist schlecht.
+f-jag-ar-yr;Mir ist schwindelig.
+f-jag-ar-gravid;Ich bin schwanger.
+f-hur-mar-ni;Wie geht es Ihnen?;Hur mår ni? (artigt)
+f-jag-mar-redan-battre;Es geht mir schon besser.
+f-krya-pa-dig;Gute Besserung!
+f-prosit;Gesundheit!
+f-jag-tar-den-har-medicinen;Ich nehme dieses Medikament.
+f-ring-efter-en-lakare;Rufen Sie einen Arzt!
+f-behover-jag-recept;Brauche ich dafür ein Rezept?
+
+# --- lokalt ---
++;die Hand;hand;1;s
++;der Fuß;fot;1;s
++;der Hausarzt;husläkare (dit går man först);2;s
++;die Notaufnahme;akutmottagning;2;s
++;die Krankenkasse;sjukkassa (den lagstadgade sjukförsäkringen);3;s
++;die Sprechstunde;mottagningstid (hos läkaren);3;s
++;rezeptfrei;receptfri;3;a
++;der Kreislauf;blodomlopp, cirkulation (tyskens förklaring till yrsel och matthet);3;s
++;der Kamillentee;kamomillte (huskuren mot det mesta);3;s
++;Was fehlt Ihnen?;Vad har ni för besvär? (läkarens fråga);2;f

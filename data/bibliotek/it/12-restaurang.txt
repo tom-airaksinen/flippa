@@ -1,0 +1,98 @@
+# Italienska till master/12-restaurang.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- på restaurangen ---
+restaurang;il ristorante
+kafe;il bar;kafé, bar (i Italien samma ställe)
+bar;-
+lunchrestaurang;la mensa
+bord;il tavolo
+meny;il menù
+servitor;il cameriere
+servitris;la cameriera
+kock;il cuoco
+bestalla;ordinare
+bestallning;l'ordinazione (f)
+nota;il conto
+dricks;la mancia
+kontanter;i contanti
+betalkort;la carta di credito;betalkort, kreditkort
+vaxel;il resto
+portion;la porzione
+lunch;il pranzo
+middag;la cena
+ata-frukost;fare colazione {faccio colazione, facciamo colazione · ho fatto colazione}
+ata-lunch;pranzare
+ata-middag;cenare
+
+# --- rätter och tillagning ---
+ratt;il piatto;rätt, maträtt (också: tallrik)
+forratt;l'antipasto (m)
+varmratt;il secondo piatto;varmrätt, huvudrätt (kött eller fisk, efter pastan)
+efterratt;il dolce
+soppa;la zuppa
+sallad;l'insalata (f)
+stekt;fritto;stekt, friterad
+kokt;bollito
+ugnsbakad;al forno
+grillad;alla griglia
+ra;crudo
+farsk;fresco
+
+# --- smak ---
+smak;il sapore
+god;squisito;jättegod, utsökt
+salt;salato
+sot;dolce
+sur;aspro
+bitter;amaro
+stark;piccante
+hungrig;affamato
+matt;sazio
+vegetarisk;vegetariano
+allergi;l'allergia (f)
+
+# --- på bordet ---
+tallrik;-
+gaffel;la forchetta
+kniv;il coltello
+sked;il cucchiaio
+glas;il bicchiere
+kopp;la tazza
+vinglas;il calice
+flaska;la bottiglia
+servett;il tovagliolo
+
+# --- fraser ---
+f-ett-bord-for-tva-tack;Un tavolo per due, per favore.
+f-kan-jag-fa-menyn;Mi porta il menù, per favore?
+f-jag-tar;Prendo le lasagne.;Jag tar lasagnen.
+f-notan-tack;Il conto, per favore.
+f-kan-jag-betala-med-kort;Posso pagare con la carta?
+f-smaklig-maltid;Buon appetito!
+f-det-var-jattegott;Era buonissimo.
+f-vad-rekommenderar-ni;Che cosa mi consiglia?
+f-ar-det-ledigt-har;Qui è libero?
+f-jag-ar-vegetarian;Sono vegetariano.;Jag är vegetarian. (en kvinna säger vegetariana)
+f-jag-ar-allergisk-mot;Sono allergico alle noci.;Jag är allergisk mot nötter. (en kvinna säger allergica)
+f-utan-kott-tack;Senza carne, per favore.
+f-en-ol-till-tack;Un'altra birra, per favore.
+f-ata-har-eller-ta-med;Da mangiare qui o da portare via?
+f-jag-tar-med-det;Lo porto via.
+f-vi-vill-betala-var-for;Vorremmo pagare separatamente.
+f-det-har-har-jag-inte;Questo non l'ho ordinato.
+f-behall-vaxeln;Tenga il resto.
+f-har-ni-en-meny-pa;Avete un menù in inglese?
+
+# --- lokalt: italienskt på restaurang ---
++;il primo piatto;förstarätt (pasta, risotto eller soppa);1;f
++;il contorno;tillbehör (grönsaker eller potatis, beställs separat);2;s
++;la trattoria;enklare restaurang med husmanskost;2;s
++;la pizzeria;pizzeria;2;s
++;il coperto;kuvertavgift (står på notan, per person);2;s
++;la tavola calda;enkel lunchservering med färdiga varma rätter;3;f
++;l'aperitivo (m);fördrink med tilltugg före middagen;2;s
++;Cin cin!;Skål!;1;f
++;il digestivo;stark dryck efter maten (grappa, amaro, limoncello);3;s
++;al dente;med tuggmotstånd (om pasta);3;f

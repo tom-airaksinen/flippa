@@ -1,0 +1,101 @@
+# Tyska till master/14-handla-klader.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- i butiken ---
+affar;das Geschäft
+stormarknad;der Supermarkt;stormarknad, mataffär
+marknad;der Markt
+kopcentrum;das Einkaufszentrum
+pengar;das Geld {das Geld, kein Plural}
+pris;der Preis
+rabatt;der Rabatt
+rea;der Ausverkauf;rea, utförsäljning
+kvitto;die Quittung
+pase;die Tüte
+korg;der Korb
+forsaljare;der Verkäufer
+kund;der Kunde
+inkop;der Einkauf
+present;das Geschenk
+storlek;die Größe
+provrum;die Umkleidekabine
+prova;anprobieren
+byte;der Umtausch;byte (av en vara)
+valutavaxling;der Geldwechsel
+aterkop;die Rückgabe
+spendera;ausgeben
+passa;passen
+
+# --- kläder ---
+klader;die Kleidung {die Kleidung, kein Plural}
+ha-pa-sig;anhaben;att ha på sig
+ta-pa;anziehen {haben}
+ta-av;ausziehen {haben}
+skjorta;das Hemd
+t-shirt;das T-Shirt
+byxor;die Hose
+jeans;die Jeans
+shorts;die Shorts (pl.)
+klanning;das Kleid
+kjol;der Rock
+troja;der Pullover
+jacka;die Jacke
+kappa;der Mantel
+kostym;der Anzug;kostym
+strumpor;die Socke;strumpa, socka
+underklader;die Unterwäsche {die Unterwäsche, kein Plural}
+mossa;die Mütze
+hatt;der Hut
+halsduk;der Schal
+handskar;der Handschuh;handske, vante
+balte;der Gürtel;bälte
+ficka;die Hosentasche;ficka (byxficka)
+knapp;der Knopf
+blixtlas;der Reißverschluss
+
+# --- skor och accessoarer ---
+skor;der Schuh;sko
+kangor;der Wanderschuh;vandringskänga, känga
+gympaskor;der Turnschuh;gympasko
+finskor;der Pumps;pumps (damsko med klack)
+stovlar;der Stiefel;stövel
+sandaler;die Sandale;sandal
+glasogon;die Brille
+paraply;der Regenschirm
+smycke;der Schmuck {der Schmuck, kein Plural};smycken
+ring;der Ring
+bomull;die Baumwolle
+ull;die Wolle {die Wolle, kein Plural}
+lader;das Leder
+
+# --- fraser ---
+f-jag-tittar-bara;Ich schaue nur.
+f-kan-jag-prova;Kann ich das anprobieren?
+f-jag-tar-den;Das nehme ich.
+f-kontant-eller-kort;Bar oder mit Karte?
+f-var-ar-provrummet;Wo sind die Umkleidekabinen?;Var är provrummen?
+f-har-ni-en-storre-storlek;Haben Sie das eine Nummer größer?;Har ni den en storlek större?
+f-har-ni-den-i-en;Haben Sie das in einer anderen Farbe?
+f-den-passar-mig;Das passt mir.
+f-den-ar-for-stor-for;Das ist mir zu groß.
+f-den-ar-for-liten-for;Das ist mir zu klein.
+f-vilken-storlek-har-ni;Welche Größe haben Sie?
+f-behover-ni-en-pase;Brauchen Sie eine Tüte?
+f-kan-jag-fa-kvittot;Kann ich bitte die Quittung haben?
+f-hur-lange-har-ni-oppet;Wie lange haben Sie geöffnet?
+f-kan-jag-fa-det-billigare;Geht es auch etwas günstiger?
+f-jag-vill-lamna-tillbaka-den;Ich möchte das zurückgeben.
+
+# --- lokalt ---
++;der Euro {der Euro, die Euros · zehn Euro};euro;1;s
++;der Cent {der Cent, die Cents · zehn Cent};cent;2;s
++;der Laden;affär, butik (vardagligt);2;s
++;der Kassenbon;kassakvitto (i kassan säger man ofta bara der Bon);2;s
++;die Bäckerei;bageri;2;s
++;die Drogerie;drogeri (butik för hygien, smink och hushållsartiklar);3;s
++;der Wochenmarkt;torgmarknad (en eller två gånger i veckan);3;s
++;der Flohmarkt;loppmarknad;3;s
++;das Pfand;pant (på flaskor och burkar);2;s
++;die Klamotten (pl.);kläder (vardagligt);3;s
++;Sonst noch etwas?;Något mer? (frågar expediten);2;f

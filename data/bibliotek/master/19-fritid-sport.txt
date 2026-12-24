@@ -7,7 +7,7 @@
 # --- fritid ---
 fritid;fritid;;1;f
 hobby;hobby;hobby;2;s
-vila;vila, ledighet;rest|relaxation|recreation;1;s
+vila;vila, ledighet;rest|relaxation|recreation;1;m
 fest;fest, party;party;2;s
 traff;träff, möte;meeting|encounter|appointment;2;s
 inbjudan;inbjudan;invitation;3;s
@@ -20,20 +20,20 @@ sport;sport, idrott;sport;1;s
 spel;spel, lek, match;game|play;1;s
 spela;att spela, leka;play;1;v
 boll;boll;ball;1;s
-fotboll;fotboll;football|soccer;1;s
-basket;basket;basketball;3;s
-volleyboll;volleyboll;volleyball;3;s
-tennis;tennis;tennis;3;s
-ishockey;ishockey;hockey;3;s
-simning;simning;swimming;2;s
-lopning;löpning;run|running;2;s
-springa;att springa (ofta eller fram och tillbaka), jogga;run;2;v
+fotboll;fotboll;football|soccer;1;m
+basket;basket;basketball;3;m
+volleyboll;volleyboll;volleyball;3;m
+tennis;tennis;tennis;3;m
+ishockey;ishockey;hockey;3;m
+simning;simning;swimming;2;m
+lopning;löpning;run|running;2;m
+springa;att springa, jogga;run;2;v
 skidor;skidor;ski;2;s
 skridskor;skridskor;skate;3;s
 gym;gym, idrottshall;gym|gymnasium|sports hall;2;s
 traning;träning;training|workout|practice;2;s
 trana;att träna;train|practise|practice|exercise;2;v
-lag;lag (också: kommando);team|command;2;s
+lag;lag;team|command;2;s
 spelare;spelare;player;3;s
 match;match;match;2;s
 seger;seger;victory|win;2;s
@@ -41,13 +41,13 @@ vinna;att vinna;win;2;v
 forlora;att förlora;lose;3;v
 supporter;supporter;fan|supporter;3;s
 stadion;stadion;stadium;3;s
-schack;schack;chess;3;s
+schack;schack;chess;3;m
 spelkort;spelkort, kortspel;card|map;3;s
-yoga;yoga;yoga;3;s
-fiske;fiske;fishing;3;s
+yoga;yoga;yoga;3;m
+fiske;fiske;fishing;3;m
 
 # --- musik, film och böcker ---
-musik;musik;music;1;s
+musik;musik;music;1;m
 sang;sång, låt;song;1;s
 sjunga;att sjunga;sing;2;v
 dans;dans;dance;2;s

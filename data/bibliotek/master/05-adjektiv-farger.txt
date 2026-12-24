@@ -34,7 +34,7 @@ bred;bred;wide|broad;2;a
 smal;smal, trång;narrow;2;a
 tjock;tjock;thick|fat;2;a
 tunn;tunn;thin;2;a
-tung;tung (också: svår, jobbig);heavy|difficult|hard;2;a
+tung;tung;heavy|difficult|hard;2;a
 latt;lätt;light|easy;2;a
 rund;rund;round;3;a
 full;full;full;2;a
@@ -51,7 +51,7 @@ gammal;gammal;old;1;a
 ung;ung;young;1;a
 snabb;snabb;fast|quick|rapid;1;a
 langsam;långsam;slow;2;a
-dyr;dyr (också: kär);expensive|dear;1;a
+dyr;dyr;expensive|dear;1;a
 billig;billig;cheap|inexpensive;1;a
 varm;varm;warm;1;a
 het;het;hot;1;a

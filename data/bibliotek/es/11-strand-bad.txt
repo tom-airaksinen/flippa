@@ -1,0 +1,75 @@
+# Spanska till master/11-strand-bad.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- vid vattnet ---
+strand;la playa
+hav;el mar
+strand-2;la costa;kust
+sand;la arena
+vag;la ola
+skugga;la sombra
+o;la isla
+vik;la bahía
+klippa;la roca
+strandpromenad;el paseo marítimo
+badort;el pueblo costero;badort, kustort
+strom;la corriente
+storm;el temporal
+djup;profundo
+grund;poco profundo;grund (om vatten)
+
+# --- bada och sola ---
+simma;nadar
+bada;bañarse
+sola;tomar el sol
+dyka;bucear;att dyka (under vattnet)
+drunkna;ahogarse;att drunkna
+solbranna;el bronceado
+baddrakt;el bañador;badkläder (baddräkt eller badbyxor)
+badbyxor;-
+badtofflor;las chanclas;badtofflor, flipflops
+solstol;la tumbona
+parasoll;la sombrilla
+badhandduk;la toalla de playa
+solkram;la crema solar
+solglasogon;las gafas de sol
+uthyrning;el alquiler;uthyrning, hyra
+omkladningsrum;el vestuario
+badvakt;el socorrista
+livboj;el salvavidas
+luftmadrass;la colchoneta
+gummibat;la barca hinchable
+cyklop;las gafas de buceo;cyklop, dykmask
+dykning;el buceo
+manet;la medusa
+snacka;la concha
+vattentemperatur;la temperatura del agua
+bastu;la sauna
+badhus;el balneario;kurbad, spaanläggning
+aventyrsbad;el parque acuático
+
+# --- fraser ---
+f-var-ligger-narmaste-strand;¿Dónde está la playa más cercana?
+f-kan-man-bada-har;¿Podemos bañarnos aquí?;Kan vi bada här?
+f-ar-vattnet-varmt;¿Está caliente el agua?
+f-vattnet-ar-kallt;El agua está fría.
+f-vad-kostar-en-solstol;¿Cuánto cuesta una tumbona?
+f-ar-det-djupt-har;¿Es profundo aquí?
+f-jag-kan-inte-simma;No sé nadar.
+f-vi-gar-och-badar;¡Vamos a bañarnos!
+bad-forbjudet;Prohibido bañarse
+f-kan-ni-halla-ett-oga;¿Puede vigilar mis cosas un momento?;Kan ni hålla ett öga på mina saker en stund?
+f-jag-har-brant-mig-i;Me he quemado con el sol.
+
+# --- lokalt ---
++;la orilla;strandkant, vattenbryn;2;s
++;el chiringuito;strandbar, enkel servering på stranden;2;s
++;la cala;liten vik mellan klippor;2;s
++;la bandera roja;röd flagg (badförbud);2;f
++;el Mediterráneo;Medelhavet;2;s
++;las Canarias;Kanarieöarna;3;s
++;las Baleares;Balearerna (Mallorca, Menorca, Ibiza);3;s
++;el flotador;badring;3;s
++;la marea;tidvatten;3;s
++;¿Aquí cubre?;Är det djupt här? (ordagrant: bottnar man inte här?);3;f

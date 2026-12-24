@@ -1,0 +1,103 @@
+# Franska till master/10-sevardheter-stad.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- i staden ---
+stad;la ville
+centrum;le centre-ville
+gata;la rue
+torg;-
+aveny;l'avenue (f)
+grand;la ruelle
+stadsdel;le quartier
+adress;l'adresse (f)
+karta;le plan;karta, stadskarta
+byggnad;le bâtiment
+park;le parc
+bank;la banque
+bankomat;le distributeur de billets
+post;la poste
+bibliotek;la bibliothèque
+gathorn;le coin;hörn, gathörn
+by;le village
+huvudstad;la capitale
+invanare;l'habitant (m)
+manniska;la personne
+manniskor;les gens (m pl.)
+
+# --- sevärdheter ---
+sevardhet;le monument;sevärdhet, minnesmärke, monument
+museum;le musée
+kyrka;l'église (f)
+katedral;la cathédrale
+kloster;le monastère
+slott;le château
+fastning;la forteresse
+palats;le palais
+monument;la statue;staty
+torn;la tour
+teater;le théâtre
+utstallning;l'exposition (f)
+galleri;la galerie
+tavla;le tableau
+konst;l'art (m)
+historia;l'histoire (f)
+kultur;la culture
+arkitektur;l'architecture (f)
+arhundrade;le siècle
+krig;la guerre
+fred;la paix
+gamla-stan;la vieille ville
+guidad-tur;la visite guidée;guidad tur, visning
+guide;le guide
+intradesbiljett;le billet d'entrée
+fritt-intrade;entrée libre
+oppettider;les horaires d'ouverture
+stangt;-
+oppet;-
+foto;la photo
+fotografera;prendre des photos;att fotografera, ta bilder
+souvenir;le souvenir;souvenir (också: minne)
+vykort;la carte postale
+fontan;la fontaine
+kyrkogard;le cimetière
+utsiktsplats;le point de vue
+besoka;visiter;att besöka (en plats, ett museum)
+promenera;se promener
+promenad;la promenade
+
+# --- väderstreck ---
+norr;le nord
+soder;le sud
+oster;l'est (m)
+vaster;l'ouest (m)
+
+# --- fraser ---
+f-var-ligger;Où se trouve la cathédrale?;Var ligger katedralen?
+f-hur-kommer-jag-till-centrum;Comment aller au centre-ville?
+f-jag-letar-efter;Je cherche l'office de tourisme.;Jag letar efter turistbyrån.
+f-tva-biljetter-tack;Deux billets, s'il vous plaît.
+f-kan-ni-visa-pa-kartan;Vous pouvez me montrer sur le plan?
+f-svang-till-hoger;Tournez à droite.
+f-ga-rakt-fram;Allez tout droit.
+f-nar-oppnar-museet;Le musée ouvre à quelle heure?
+f-nar-stanger-ni;Vous fermez à quelle heure?
+f-far-man-fotografera-har;On peut prendre des photos ici?
+f-kan-ni-ta-en-bild;Vous pouvez nous prendre en photo?
+f-vad-ar-vart-att-se;Qu'est-ce qu'il y a à voir ici?
+f-det-ligger-runt-hornet;C'est juste au coin de la rue.
+f-finns-det-en-guidad-tur;Il y a une visite guidée en anglais?
+f-vad-ar-det-dar-for;C'est quoi, ce bâtiment?
+f-finns-det-studentrabatt;Il y a un tarif étudiant?
+
+# --- lokalt: franska platser och byggnader, ord ur historien ---
++;l'office de tourisme (m);turistbyrå;1;s
++;la mairie;rådhus, kommunhus (finns i varje by);2;s
++;le boulevard;boulevard, bred huvudgata med träd;2;s
++;l'arrondissement (m);stadsdelsområde (Paris har tjugo, numrerade);3;s
++;l'abbaye (f);kloster, klosterkyrka;3;s
++;la tour Eiffel;Eiffeltornet;1;f
++;le Louvre;Louvren (konstmuseet i Paris);2;f
++;le château de Versailles;slottet i Versailles;2;f
++;le Moyen Âge;medeltiden;3;f
++;la Révolution;franska revolutionen 1789;3;f

@@ -1,0 +1,138 @@
+# Franska till master/03-smaord.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- binda ihop ---
+och;et
+f-och-men;-
+men;mais
+eller;ou
+f-eller;est-ce que;gör en mening till en ja/nej-fråga (Est-ce qu'il y a …? = Finns det …?)
+darfor-att;parce que
+darfor;donc;därför, så, alltså
+om;si;om (villkor), också: jo (ja som svar på en nekande fråga)
+ocksa;aussi
+ocksa-2;-
+inte;ne … pas;inte (i talspråk ofta bara pas)
+bara;seulement
+mer-an;plus que;mer än (framför tal: plus de)
+aven;même
+da;alors;då, i så fall, alltså
+till-exempel;par exemple
+
+# --- hur mycket ---
+mycket;très
+lite;un peu
+mer;plus
+mindre;moins
+manga;beaucoup;många, mycket (beaucoup de + substantiv)
+fa;peu;få, för lite (peu de + substantiv)
+nagra;quelques
+alla;tout le monde;alla (om människor)
+allt;tout
+ingenting;rien
+nagonting;quelque chose
+nagon;quelqu'un
+ingen;personne;ingen (om människor)
+varje;chaque;varje
+annan;autre
+samma;le même;samma (femininum: la même)
+ungefar;environ
+nastan;presque
+tillrackligt;assez
+for;trop
+tillsammans;ensemble
+ensam;seul;ensam, själv (femininum: seule)
+
+# --- prepositioner ---
+i;dans
+hos;chez
+pa;sur;på, ovanpå
+med;avec
+till;jusqu'à;till, fram till, ända till
+fran;de;från, av (också ägande: la valise de Tom)
+utan;sans
+for-2;pour
+om-2;à propos de;om, angående
+efter;après
+fore;avant;före, innan (i tid)
+under;sous
+over;au-dessus de
+bakom;derrière
+mellan;entre
+bredvid;à côté de
+genom;par;genom, via
+langs;le long de
+runt;autour de
+mittemot;en face de
+
+# --- riktning och läge ---
+hit;par ici;hit, den här vägen
+dit;là-bas;dit, där borta
+till-hoger;à droite
+till-vanster;à gauche
+rakt-fram;tout droit
+tillbaka;en arrière;bakåt, tillbaka (om riktning)
+framat;en avant
+nara;près;nära (près de la gare = nära stationen)
+langt-bort;loin
+uppe;en haut
+nere;en bas
+inne;à l'intérieur
+ute;dehors
+hemma;à la maison;hemma, hem
+hem;chez moi;hem (till mig), hemma hos mig
+overallt;partout
+ingenstans;nulle part
+nagonstans;quelque part
+
+# --- min, din, den här ---
+min;mon;min (femininum: ma, plural: mes)
+din;ton;din (femininum: ta, plural: tes)
+hans;son;hans, hennes, sin (femininum: sa, plural: ses)
+hennes;-
+var;notre;vår (som tillhör oss, plural: nos)
+er;votre;er, också din när man niar (plural: vos)
+deras;leur;deras (plural: leurs)
+sin;-
+den-har;ce;den här, den där (framför substantiv, femininum: cette, plural: ces)
+den-dar;celui-là;den där (när man pekar, femininum: celle-là)
+sadan;comme ça;sådan, så där (un sac comme ça = en sådan väska)
+
+# --- sätt ---
+daligt;mal
+snabbt;vite
+langsamt;lentement
+igen;de nouveau
+precis;exactement
+verkligen;vraiment
+sarskilt;surtout;särskilt, framför allt
+vanligtvis;d'habitude
+plotsligt;tout à coup
+antligen;enfin
+tyvarr;malheureusement
+behovs;avoir besoin de;att behöva (j'ai besoin de … = jag behöver …)
+
+# --- fraser ---
+f-jag-ocksa;Moi aussi.
+f-allt-ar-bra;Tout va bien.
+f-inte-an;Pas encore.
+f-lite-till-tack;Encore un peu, s'il vous plaît.
+f-det-ar-allt;C'est tout.
+f-det-ar-nara;C'est tout près.
+f-ar-det-langt-harifran;C'est loin d'ici?
+f-jag-har-inte-tid;Je n'ai pas le temps.
+f-jag-ar-hemma;Je suis à la maison.
+f-ar-det-har-ditt;C'est à toi?
+
+# --- lokalt: småord som franskan har och svenskan saknar, utfyllnadsord ---
++;à;i, på, till (à Paris, à la gare, à midi);1;o
++;en;i, på, med (en France, en été, en train);1;o
++;devant;framför;1;o
++;y;dit, där (j'y vais = jag går dit);2;o
++;voilà;här är, varsågod, så där ja;1;o
++;quand même;ändå, i alla fall;2;f
++;en fait;faktiskt, egentligen;2;f
++;du coup;så, alltså (talspråkets vanligaste utfyllnadsord);3;f
++;moi non plus;inte jag heller;2;f
++;n'est-ce pas?;eller hur?;3;f

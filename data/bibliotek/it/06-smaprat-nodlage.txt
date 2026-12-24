@@ -1,0 +1,97 @@
+# Italienska till master/06-smaprat-nodlage.txt
+
+# --- småprat ---
+van;l'amico (m)
+vaninna;l'amica (f)
+bekant;il conoscente
+gast;l'ospite (m);gäst (också: värd)
+turist;il turista
+utlanning;lo straniero
+land;il paese;land (också: by, småstad)
+alder;l'età (f)
+problem;il problema
+sak;la cosa
+f-sanning;la verità
+skamt;lo scherzo
+nyhet;la notizia
+glad;contento
+lycklig;felice
+ledsen;triste
+arg;arrabbiato
+trott;stanco
+nojd;soddisfatto
+gift;sposato
+saker;-
+skamta;scherzare
+halsa;salutare;att hälsa, säga hej eller hej då
+
+# --- nödläge ---
+hjalp;l'aiuto (m)
+polis;la polizia {chiamare la polizia}
+polis-2;il poliziotto
+ambulans;l'ambulanza (f) {un'ambulanza, due ambulanze}
+brandman;il pompiere;brandman (officiellt: il vigile del fuoco)
+brand;l'incendio (m)
+olycka;l'incidente (m) {un incidente, due incidenti}
+trafikolycka;l'incidente stradale (m);trafikolycka
+fara;il pericolo
+tjuv;il ladro
+stold;il furto
+stjala;rubare
+planbok;il portafoglio
+telefon;il telefono
+dokument;il documento
+ambassad;l'ambasciata (f)
+konsulat;il consolato
+forsakring;l'assicurazione (f)
+nodutgang;l'uscita di emergenza (f) {un'uscita di emergenza}
+forbjudet;vietato
+trasig;rotto
+ga-sonder;rompersi {si rompe · si è rotto}
+forsvinna;sparire
+
+# --- fraser: småprat ---
+f-jag-ar-har-pa-semester;Sono qui in vacanza.
+f-jag-ar-turist;Sono un turista.;Jag är turist. (en kvinna säger una turista)
+f-jag-trivs-valdigt-bra-har;Mi trovo molto bene qui.
+f-ha-en-bra-dag;Buona giornata!
+f-inga-problem;Nessun problema.
+f-hur-gammal-ar-du;Quanti anni hai?
+f-jag-ar-ar;Ho trent'anni.;Jag är trettio år.
+f-vad-jobbar-du-med;Che lavoro fai?
+f-ar-du-har-for-forsta;È la prima volta che vieni qui?
+f-tycker-du-om;Ti piace l'Italia?;Tycker du om Italien?
+f-tack-detsamma;Grazie, altrettanto!
+f-vad-synd;Che peccato!
+f-jag-ar-trott;Sono stanco.;Jag är trött. (en kvinna säger stanca)
+f-jag-haller-med;Sono d'accordo.
+f-det-spelar-ingen-roll;Non importa.
+f-det-var-trevligt-att-prata;È stato un piacere parlare con te.
+
+# --- fraser: nödläge ---
+f-hjalp;Aiuto!
+f-jag-behover-hjalp;Ho bisogno di aiuto.
+f-ring-polisen;Chiami la polizia!
+f-ring-efter-ambulans;Chiami un'ambulanza!
+f-jag-behover-en-lakare;Ho bisogno di un medico.
+f-jag-har-gatt-vilse;Mi sono perso.;Jag har gått vilse. (en kvinna säger persa)
+f-jag-har-tappat-mitt-pass;Ho perso il passaporto.
+f-se-upp-forsiktigt;Attenzione!
+f-min-planbok-har-blivit-stulen;Mi hanno rubato il portafoglio.
+f-var-ligger-narmaste-sjukhus;Dov'è l'ospedale più vicino?
+f-vad-har-hant;Che cosa è successo?
+f-allt-ar-i-sin-ordning;Tutto a posto.
+f-det-ar-brattom;È urgente.
+f-lamna-mig-i-fred;Mi lasci in pace!;Lämna mig i fred! (artigt, till någon man duar: Lasciami in pace!)
+f-far-jag-lana-er-telefon;Posso usare il Suo telefono?
+
+# --- lokalt: nödnummer och det man möter i en kris i Italien ---
++;il 112;nödnumret i Italien och hela EU (sägs uno uno due);1;f
++;il pronto soccorso {al pronto soccorso};akutmottagning;1;s
++;il cellulare;mobiltelefon;1;s
++;i carabinieri;karabinjärerna (militär poliskår som också sköter vanligt polisarbete);2;s
++;la denuncia;polisanmälan (behövs för försäkringen);2;s
++;il borseggiatore;ficktjuv;2;s
++;la guardia medica;jourläkare (kvällar, nätter och helger);3;s
++;la questura;polishuset (dit går man för att göra en anmälan);3;s
++;Al ladro!;Ta fast tjuven!;3;f

@@ -13,18 +13,21 @@ slakt;родина
 foraldrar;батьки
 mamma;мама
 pappa;тато
-far;батько
+far;батько;far (formellt)
 son;син
 dotter;дочка
 bror;брат
 syster;сестра
 barn;дитина
 barn-2;діти
-man;чоловік
+man;чоловік;man (också: make)
+make;-
 kvinna;жінка
 fru;дружина
-kille;хлопець
-tjej;дівчина
+kille;хлопець;kille (också: pojkvän)
+pojkvan;-
+tjej;дівчина;tjej (också: flickvän)
+flickvan;-
 pojke;хлопчик
 flicka;дівчинка
 mormor;бабуся
@@ -44,7 +47,7 @@ yrke;професія
 kollega;колега
 chef;начальник
 kontor;офіс
-foretag;компанія
+foretag;компанія;företag (också: sällskap)
 lon;зарплата
 arbetslos;безробітний
 pension;пенсія
@@ -70,7 +73,7 @@ student;студент
 studera;вчитися
 studera-v;вивчати
 prov;іспит
-betyg;оцінка
+betyg;оцінка;betyg (också: bedömning)
 laxa;домашнє завдання
 skrivhafte;зошит
 penna;ручка
@@ -94,7 +97,7 @@ f-jag-har-tva-barn;У мене двоє дітей.
 f-det-har-ar-min-man;Це мій чоловік.
 f-det-har-ar-min-fru;Це моя дружина.
 f-var-jobbar-du;Де ти працюєш?
-f-jag-studerar-ukrainska;Я вивчаю українську.
+f-jag-studerar;Я вивчаю українську.;Jag studerar ukrainska.
 f-har-du-syskon;У тебе є брати чи сестри?
 f-jag-ar-gift;Я одружений.;Jag är gift. (en kvinna säger заміжня)
 f-jag-ar-ingenjor;Я інженер.

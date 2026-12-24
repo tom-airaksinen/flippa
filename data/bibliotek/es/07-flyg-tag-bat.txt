@@ -1,0 +1,129 @@
+# Spanska (Spanien) till master/07-flyg-tag-bat.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- resa i allmänhet ---
+resa;el viaje
+tur;la excursión;utflykt, kortare tur
+resa-v;viajar
+biljett;el billete;biljett (till tåg, buss, flyg)
+enkelbiljett;el billete de ida
+tur-retur;ida y vuelta
+kopa;comprar
+boka;reservar
+bokning;la reserva
+plats;el asiento
+ledig;libre
+upptagen;ocupado
+bagage;el equipaje
+resvaska;la maleta
+vaska;el bolso;väska, handväska
+ryggsack;la mochila
+pass;el pasaporte
+passagerare;el pasajero
+tidtabell;el horario;tidtabell (också: öppettider, schema)
+avgang;la salida;avgång, utgång
+ankomst;la llegada
+forsening;el retraso
+bli-forsenad;llegar tarde
+installd;cancelado
+vanta;-
+aka;ir en tren;att åka tåg (ir en + färdmedel: ir en coche, ir en avión)
+komma-fram;llegar
+avga;salir;att avgå, ge sig av (också: att gå ut)
+byta;hacer transbordo
+byte;el transbordo
+stiga-pa;subir;att stiga på (också: att gå upp)
+stiga-av;bajar;att stiga av (också: att gå ner)
+ingang;la entrada;ingång (också: inträdesbiljett)
+utgang;-
+kassa;la taquilla
+ko;la cola
+upplysning;la información
+grans;la frontera
+tull;la aduana
+passkontroll;el control de pasaportes
+
+# --- tåg ---
+tag;el tren
+jarnvagsstation;la estación de tren
+station;la estación
+perrong;el andén
+spar;la vía
+vagn;el vagón
+kupe;el compartimento
+sovvagn;el coche cama
+restaurangvagn;el coche cafetería;restaurangvagn, bistrovagn
+tagvard;el revisor;tågvärd, konduktör (också: biljettkontrollant i buss och tunnelbana)
+nattag;el tren nocturno
+snabbtag;el tren de alta velocidad
+tunnelbana;el metro
+jarnvag;el ferrocarril
+nasta-station;la próxima estación
+slutstation;la última estación
+
+# --- flyg ---
+flygplan;el avión
+flygplats;el aeropuerto
+flyg;el vuelo
+flyga;volar
+flygbolag;la aerolínea
+terminal;la terminal
+gate;la puerta de embarque
+incheckning;la facturación;incheckning (på flygplatsen)
+boardingkort;la tarjeta de embarque
+ombordstigning;el embarque
+sakerhetskontroll;el control de seguridad
+handbagage;el equipaje de mano
+bagageutlamning;la recogida de equipajes
+direktflyg;el vuelo directo
+fonsterplats;el asiento de ventanilla
+gangplats;el asiento de pasillo
+sakerhetsbalte;el cinturón de seguridad
+start;el despegue
+landning;el aterrizaje
+pilot;el piloto
+flygvardinna;la azafata
+
+# --- båt & färja ---
+bat;el barco
+fartyg;el buque;fartyg, skepp (större)
+farja;el ferry
+hamn;el puerto
+kaj;el muelle
+hytt;el camarote
+dack;la cubierta
+aka-bat;navegar;att segla, åka båt
+ombord;a bordo
+flytvast;el chaleco salvavidas
+overfart;la travesía
+kapten;el capitán
+sjosjuka;el mareo;sjösjuka, åksjuka, yrsel
+kryssning;el crucero
+segelbat;el velero
+
+# --- fraser ---
+f-en-biljett;Un billete para Sevilla, por favor.;En biljett till Sevilla, tack.
+f-nar-gar-taget;¿A qué hora sale el tren?
+f-var-kopa;¿Dónde puedo comprar un billete?
+f-vad-kostar;¿Cuánto cuesta un billete?
+f-ledig-plats;¿Está libre este asiento?
+f-var-utgang;¿Dónde está la salida?
+f-trevlig-resa;¡Buen viaje!
+f-vilken-perrong;¿De qué andén sale?
+f-gar-taget-till;¿Este tren va a Madrid?;Går det här tåget till Madrid?
+f-var-byta;¿Dónde tengo que cambiar de tren?;Var ska jag byta tåg?
+f-taget-forsenat;El tren lleva retraso.
+f-missat-taget;He perdido el tren.
+f-har-bokning;Tengo una reserva.
+f-hur-lang-tid;¿Cuánto dura el viaje?
+
+# --- lokalt: spanska tåg och det som ropas ut ---
++;Renfe;Renfe (det statliga tågbolaget);2;s
++;el AVE {un AVE, dos AVE};AVE (höghastighetståget, Madrid–Sevilla på två och en halv timme);2;s
++;el cercanías;pendeltåg (lokaltågen kring storstäderna, skyltas Cercanías);2;s
++;la clase turista;ekonomiklass, andra klass;3;s
++;la escala;mellanlandning;2;s
++;facturar;att checka in (bagage);2;v
++;con destino a;med destination, mot (i utrop: tren con destino a Madrid);3;f
++;procedente de;från, ankommande från (i utrop och på tavlor);3;f

@@ -1,0 +1,134 @@
+# Tyska till master/04-verb.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+# {sein} eller {haben} efter verbet väljer hjälpverb där ordboken ger båda.
+
+# --- vara, göra, röra sig ---
+vara;sein
+gora;machen
+ga;gehen
+ga-v;laufen {sein};att gå till fots (vardagligt), också: att springa
+aka;fahren {sein};att åka (med fordon), köra
+komma;kommen
+ga-in;hineingehen;att gå in
+komma-tillbaka;zurückkommen
+stanna-kvar;bleiben
+lamna-kvar;lassen;att lämna kvar, låta
+stanna;anhalten;att stanna, stoppa
+springa;rennen {sein}
+sta;stehen {haben}
+sitta;sitzen {haben}
+ligga;liegen {haben}
+bara;tragen;att bära (också kläder)
+ta-med;mitbringen;att ta med sig (hit), ha med sig
+falla;fallen
+
+# --- se, säga, tänka ---
+se;sehen
+titta;schauen
+hora;hören
+lyssna;zuhören
+saga;sagen
+fraga;fragen
+svara;antworten
+beratta;erzählen
+tanka;denken
+tro;glauben
+minnas;sich erinnern
+glomma;vergessen
+lasa;lesen
+skriva;schreiben
+lara-sig;lernen
+forklara;erklären
+visa;zeigen
+ringa;anrufen
+betyda;bedeuten
+tycka;meinen;att tycka, mena
+halla-med;zustimmen
+
+# --- ta, ge, börja ---
+ta;nehmen
+ge;geben
+fa;bekommen {haben}
+lagga;legen
+stalla;stellen
+halla;halten;att hålla (också: att stanna, om buss och tåg)
+oppna;öffnen
+stanga;schließen
+leta;suchen
+hitta;finden;att hitta (också: att tycka, ich finde das gut)
+tappa-bort;verlieren
+betala;bezahlen
+kosta;kosten
+salja;verkaufen
+anvanda;benutzen
+hjalpa;helfen
+be;bitten
+forsoka;versuchen;att försöka
+borja;anfangen {haben}
+sluta;aufhören;att sluta, upphöra
+fortsatta;weitermachen
+byta;wechseln
+valja;wählen
+skicka;schicken
+bjuda-in;einladen
+tacka;danken
+
+# --- leva och må ---
+leva;leben;att leva
+arbeta;arbeiten
+vila;sich ausruhen;att vila, koppla av
+sova;schlafen
+vakna;aufwachen
+stiga-upp;aufstehen {sein}
+ata;essen
+dricka;trinken
+laga-mat;kochen;att laga mat, koka
+tvatta;waschen;att tvätta
+kla-pa-sig;sich anziehen
+alska;mögen;att tycka om, gilla
+alska-v;lieben;att älska
+falla-i-smaken;gefallen;att falla i smaken (das gefällt mir = jag gillar det)
+kunna;können;att kunna
+kunna-v;-
+vara-tvungen;müssen
+kanna;fühlen
+kanna-nagon;kennen
+skratta;lachen
+grata;weinen
+le;lächeln
+traffa;treffen
+hoppas;hoffen
+vara-radd;Angst haben
+bli;werden
+handa;passieren {sein}
+roka;rauchen
+
+# --- fraser ---
+f-vad-gor-du;Was machst du?
+f-jag-kan-inte;Ich kann nicht.
+f-jag-gillar-det;Das gefällt mir.
+f-nu-gar-vi;Gehen wir!
+f-vanta-lite;Warte mal!
+f-kan-ni-hjalpa-mig;Können Sie mir helfen?
+f-jag-bor-i-stockholm;Ich wohne in Stockholm.
+f-ursakta-kan-ni-saga-mig;Entschuldigung, können Sie mir sagen, wo der Bahnhof ist?;Ursäkta, kan ni säga mig var stationen ligger?
+f-vart-gar-du;Wohin gehst du?
+f-kom-hit;Komm her!
+f-titta;Schau mal!
+f-jag-vill-sova;Ich will schlafen.
+f-jag-minns-inte;Ich weiß es nicht mehr.
+f-jag-har-glomt;Ich habe es vergessen.
+f-jag-alskar-dig;Ich liebe dich.
+
+# --- lokalt: modalverb och vardagsverb ---
++;wohnen;att bo;1;v
++;ich möchte;jag skulle vilja (artigt för jag vill);1;f
++;brauchen;att behöva;1;v
++;dürfen;att få (ha lov);2;v
++;sollen;att skola, böra;2;v
++;probieren;att prova, smaka på;2;v
++;mitnehmen;att ta med sig (härifrån);2;v
++;aufmachen;att öppna (vardagligt);2;v
++;zumachen;att stänga (vardagligt);2;v
++;Einen Moment, bitte.;Ett ögonblick, tack.;1;f

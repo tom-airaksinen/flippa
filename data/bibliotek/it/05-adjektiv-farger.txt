@@ -1,0 +1,113 @@
+# Italienska till master/05-adjektiv-farger.txt
+
+# --- färger ---
+farg;il colore
+rod;rosso
+bla;blu;blå (böjs inte)
+ljusbla;azzurro;ljusblå, himmelsblå
+gul;giallo
+gron;verde
+svart;nero
+vit;bianco
+gra;grigio
+brun;marrone
+orange;arancione
+rosa;rosa;rosa (böjs inte)
+lila;viola;lila (böjs inte)
+gyllene;dorato
+ljus;chiaro
+mork;scuro
+fargad;colorato
+
+# --- storlek och form ---
+stor;grande {grande, grandi}
+liten;piccolo
+lang;lungo;lång (om saker och tid)
+kort;corto;kort (om saker, om tid: breve)
+hog;alto
+lag;basso
+bred;largo;bred, vid
+smal;stretto
+tjock;grosso;tjock, grov, stor (om person: grasso)
+tunn;sottile;tunn (om person: magro)
+tung;pesante;tung
+latt;leggero;lätt (i vikt)
+rund;rotondo
+full;pieno
+tom;vuoto
+hel;intero
+
+# --- bra och dålig ---
+bra;buono;bra, god
+snall;gentile;snäll, vänlig
+dalig;cattivo;dålig, elak
+vacker;bello {bello, bella, belli, belle}
+ny;nuovo
+gammal;vecchio
+ung;giovane
+snabb;veloce
+langsam;lento
+dyr;caro;dyr (också: kär)
+billig;economico
+varm;caldo;varm, het
+het;bollente;het, skållhet
+kall;freddo
+ren;pulito
+smutsig;sporco
+vat;bagnato
+torr;asciutto;torr (om vin, klimat och hud: secco)
+hard;duro
+mjuk;morbido
+stark;forte
+svag;debole
+oppen;aperto;öppen (också på skylt: öppet)
+stangd;chiuso;stängd (också på skylt: stängt)
+ratt;giusto
+fel;sbagliato
+viktig;importante
+intressant;interessante
+trakig;noioso
+glad;allegro;glad, munter
+enkel;semplice
+svar;difficile
+mojlig;possibile
+fardig;pronto
+lugn;tranquillo
+tyst;silenzioso
+hogljudd;rumoroso
+farlig;pericoloso
+saker;sicuro;säker, trygg (också: säker på sin sak)
+kand;famoso
+vanlig;comune
+konstig;strano
+bekvam;comodo
+gratis;gratis
+nodvandig;necessario
+battre;migliore;bättre (adjektiv, som adverb: meglio)
+bast;il migliore;bäst, den bästa
+storre;più grande
+underbar;meraviglioso
+trevlig;piacevole
+
+# --- fraser ---
+f-det-ar-valdigt-vackert;È bellissimo.
+f-det-ar-for-dyrt;È troppo caro.
+f-vad-bra-toppen;Che bello!;Vad bra!, Vad härligt!
+f-vilken-farg;Di che colore?
+f-vilken-fin-dag;Che bella giornata!
+f-det-ar-inte-svart;Non è difficile.
+f-det-ar-intressant;È interessante.
+f-allt-ar-klart;È tutto pronto.
+f-ratt-det-stammer;Esatto!
+
+# --- lokalt: vardagliga omdömen ---
++;bravo;duktig (Bravo!: Bra gjort!, till en kvinna Brava!);1;a
++;facile;lätt (att göra);1;a
++;simpatico;trevlig, sympatisk (om person);1;a
++;brutto;ful, dålig (brutto tempo: dåligt väder);1;a
++;divertente;rolig, kul;2;a
++;carino;söt, gullig, trevlig;2;a
++;bellissimo;jättefin, underbar (ändelsen -issimo förstärker: buonissimo, carissimo);2;a
++;Perfetto!;Perfekt!, Toppen!;1;f
++;in gamba;duktig, skärpt (ordagrant: i benet);3;f
++;gli Azzurri;de blå (smeknamn på Italiens landslag);3;s

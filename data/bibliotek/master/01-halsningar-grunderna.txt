@@ -21,13 +21,13 @@ lycka-till;lycka till;;2;f
 # --- artighet ---
 tack;tack;thank;1;o
 tack-sa-mycket;tack så mycket;;1;f
-varsagod;varsågod, snälla, tack (när man ber om något);;1;f
+varsagod;snälla, tack (när man ber om något);;1;f
 ursakta;ursäkta, förlåt (till någon man niar);sorry|excuse|pardon;1;o
 forlat;förlåt (till någon man duar);;2;o
 ursakta-mig;ursäkta mig (för att få uppmärksamhet);sorry|excuse|pardon;2;o
 ingen-orsak;ingen orsak;;1;f
 det-gor-inget;det gör inget;;2;f
-ja;ja (också: så, på det viset);yes;1;o
+ja;ja;yes;1;o
 nej;nej;no;1;o
 kanske;kanske;maybe|perhaps|possibly;1;o
 bra;bra, okej;good|well|okay|fine;1;o
@@ -49,10 +49,10 @@ f-sadar;Sådär.;;2;f
 f-varifran-kommer-du;Varifrån kommer du?;;1;f
 f-jag-kommer-fran-sverige;Jag kommer från Sverige.;;1;f
 sverige;Sverige;Sweden;1;s
-ukraina;Ukraina;Ukraine;1;s
+landet;§ landet där språket talas;;1;s
 svensk;svensk (person);Swede;2;s
-ukrainare;ukrainare;Ukrainian;2;s
-ukrainska;ukrainska (språket);;1;f
+landsman;§ person från landet;;2;s
+spraket;§ språket;;1;f
 svenska;svenska (språket);;2;f
 engelska;engelska (språket);;1;f
 
@@ -61,19 +61,19 @@ jag;jag;I;1;o
 du;du;you|thou;1;o
 han;han;he;1;o
 hon;hon;she;1;o
-det;det, den (om neutrumord);it;2;o
+det;det;it;2;o
 vi;vi;we;1;o
-ni;ni (flera, eller artigt till en);you;1;o
+ni;ni (flera);you;1;o
 de;de;they;1;o
 det-har;det här, detta;this|it;1;o
 vem;vem;who;1;o
-f-vad;vad (också bisatsens att: jag vet att …);what;1;o
+f-vad;vad;what;1;o
 var;var;where;1;o
 vart;vart;where;2;o
 varifran;varifrån;where from|whence;2;o
 nar;när;when;1;o
 varfor;varför;why;1;o
-hur;hur (också: som, liksom);how;1;o
+hur;hur;how;1;o
 hur-mycket;hur mycket, hur många;how much|how many;1;o
 vilken;vilken, hurdan;which|what;1;o
 vems;vems;whose;3;o
@@ -81,7 +81,7 @@ vems;vems;whose;3;o
 # --- förstå varandra ---
 tala;att tala, prata;speak|talk;1;v
 forsta;att förstå;understand;1;v
-veta;att veta, kunna, känna (någon);know;1;v
+veta;att veta;know;1;v
 vilja;att vilja;want;1;v
 ha;att ha, äga;have;1;v
 sprak;språk;language;1;s
@@ -100,13 +100,13 @@ man-maste;man måste, det behövs;need|necessary|must;1;o
 f-jag-forstar-inte;Jag förstår inte.;;1;f
 f-jag-vet-inte;Jag vet inte.;;1;f
 f-talar-ni-engelska;Talar ni engelska?;;1;f
-f-jag-talar-lite-ukrainska;Jag talar lite ukrainska.;;1;f
+f-jag-talar-lite;§ Jag talar lite (språket).;;1;f
 f-langsammare-tack;Långsammare, tack.;;1;f
 f-vad-ar-det-har;Vad är det här?;;1;f
 f-var-ar-toaletten;Var är toaletten?;;1;f
 f-jag-har-en-fraga;Jag har en fråga.;;2;f
 f-kan-ni-saga-det-en;Kan ni säga det en gång till?;;2;f
 f-vad-betyder-det;Vad betyder det?;;2;f
-f-hur-sager-man-pa-ukrainska;Hur säger man … på ukrainska?;;2;f
-f-jag-lar-mig-ukrainska;Jag lär mig ukrainska.;;2;f
+f-hur-sager-man;§ Hur säger man det på (språket)?;;2;f
+f-jag-lar-mig;§ Jag lär mig (språket).;;2;f
 f-kan-ni-skriva-det;Kan ni skriva det?;;3;f

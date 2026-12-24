@@ -1,0 +1,93 @@
+# Franska till master/17-djur.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- husdjur och gårdens djur ---
+djur;l'animal (m)
+husdjur;l'animal de compagnie (m)
+hund;le chien
+katt;le chat
+katt-2;-
+hast;le cheval
+ko;la vache
+gris;le cochon
+far;le mouton
+get;la chèvre
+tupp;le coq
+anka;le canard
+gas;l'oie (f)
+kanin;le lapin
+bondgard;la ferme
+veterinar;le vétérinaire
+
+# --- vilda djur ---
+bjorn;l'ours (m)
+varg;le loup
+rav;le renard
+hare;le lièvre
+hjort;le cerf;hjort
+alg;l'élan (m)
+ekorre;l'écureuil (m)
+igelkott;le hérisson
+mus;la souris
+orm;le serpent
+groda;la grenouille
+skoldpadda;la tortue
+lejon;le lion
+tiger;le tigre
+elefant;l'éléphant (m)
+apa;le singe
+delfin;le dauphin
+haj;le requin
+djurpark;le zoo
+vild;sauvage
+
+# --- fåglar och småkryp ---
+fagel;l'oiseau (m)
+duva;le pigeon
+orn;l'aigle (m)
+svan;le cygne
+mas;la mouette
+uggla;la chouette
+insekt;l'insecte (m)
+mygga;le moustique
+fluga;la mouche
+bi;l'abeille (f)
+geting;la guêpe
+fjaril;le papillon
+spindel;l'araignée (f)
+myra;la fourmi
+fasting;la tique
+svans;-
+vinge;l'aile (f)
+tass;la patte
+
+# --- vad djur gör ---
+mata;nourrir
+bita;mordre
+flyga;s'envoler {je m'envole, nous nous envolons · je me suis envolé};att flyga iväg, lyfta
+fanga;attraper
+
+# --- fraser ---
+f-har-du-husdjur;Tu as des animaux?
+f-jag-har-en-hund;J'ai un chien.
+f-bits-hunden;Est-ce que votre chien mord?
+f-var-inte-radd-den-bits;N'aie pas peur, il ne mord pas.
+f-far-jag-klappa;Je peux le caresser?
+f-vad-heter-den;Il s'appelle comment?
+f-jag-har-blivit-myggbiten;Je me suis fait piquer par un moustique.
+f-jag-ar-radd-for-hundar;J'ai peur des chiens.
+f-varning-for-hunden;Attention au chien!
+f-jag-tycker-om-djur;J'aime les animaux.
+
+# --- lokalt: franska djur, smeknamn och läten ---
++;Chien méchant;Varning för hunden (skylt, ordagrant: elak hund);2;f
++;le coq gaulois;den galliska tuppen (Frankrikes symbol);3;s
++;cocorico;kuckeliku (också franskt segerrop);3;o
++;le minou;kisse (smeknamn på katt);3;s
++;le toutou;vovve;3;s
++;l'escargot (m);snigel (äts med vitlökssmör);2;s
++;la cigale;cikada (Provences ljud om sommaren);3;s
++;le sanglier;vildsvin;3;s
++;la marmotte;murmeldjur (i Alperna);3;s
++;ma puce;gumman, gubben (smeknamn, ordagrant: min loppa);3;f

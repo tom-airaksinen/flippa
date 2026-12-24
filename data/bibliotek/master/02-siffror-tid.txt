@@ -39,7 +39,7 @@ tvahundra;tvåhundra;two hundred;3;o
 femhundra;femhundra;five hundred;3;o
 tusen;tusen;thousand;1;s
 miljon;miljon;million;3;s
-tal;tal, siffra (också: datum i månaden);number|date;2;s
+tal;tal, siffra;number|date;2;s
 forsta;första;first;1;a
 andra;andra;second;1;a
 tredje;tredje;third;2;a
@@ -51,7 +51,7 @@ en-och-en-halv;en och en halv;one and a half;3;o
 # --- dagar ---
 dag;dag;day;1;s
 vecka;vecka;week;1;s
-manad;månad (också: måne);month;1;s
+manad;månad;month;1;s
 ar;år;year;1;s
 mandag;måndag;Monday;1;s
 tisdag;tisdag;Tuesday;1;s
@@ -79,7 +79,7 @@ ofta;ofta;often;2;o
 ibland;ibland;sometimes;2;o
 sallan;sällan;rarely|seldom;3;o
 redan;redan;already;2;o
-annu;ännu, fortfarande (också: mer, till);still|yet|more;2;o
+annu;ännu, fortfarande;still|yet|more;2;o
 lange;länge;long;2;o
 varje-dag;varje dag;every day|daily;2;o
 
@@ -92,7 +92,7 @@ pa-morgonen;på morgonen;morning;1;o
 pa-dagen;på dagen;daytime|afternoon|day;2;o
 pa-kvallen;på kvällen;evening;1;o
 pa-natten;på natten;night;2;o
-tid;tid (också: timme i klockslag);time;1;s
+tid;tid;time;1;s
 timme;timme, klockslag;hour|o'clock;1;s
 minut;minut;minute;1;s
 sekund;sekund;second;3;s

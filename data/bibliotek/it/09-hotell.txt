@@ -1,0 +1,85 @@
+# Italienska till master/09-hotell.txt
+
+# --- boka och checka in ---
+hotell;l'hotel (m)
+vandrarhem;l'ostello (m)
+rum;la camera;rum (på hotell)
+enkelrum;la camera singola
+dubbelrum;la camera doppia;dubbelrum (kan ha två sängar)
+reception;la reception
+receptionist;il portiere;portier, receptionist (också: målvakt)
+nyckel;la chiave
+vaning;il piano;våning (il piano terra: bottenvåningen)
+hiss;l'ascensore (m)
+trappa;le scale;trappa, trappor
+korridor;il corridoio
+incheckning;-
+utcheckning;il check-out
+dygn;-
+overnatta;passare la notte {passo la notte · ho passato la notte}
+pris-per-natt;il prezzo a notte
+frukost;la colazione
+betalning;il pagamento
+deposition;la cauzione;deposition (handpenning vid bokning: la caparra)
+
+# --- i rummet ---
+sang;il letto
+dubbelsang;il letto matrimoniale
+kudde;il cuscino
+tacke;la coperta;filt, täcke (duntäcke: il piumone)
+lakan;il lenzuolo {un lenzuolo, due lenzuola}
+handduk;l'asciugamano (m)
+dusch;la doccia
+toalett;la toilette;toalett (i tal oftast il bagno, på skyltar: servizi)
+toalettpapper;la carta igienica
+tval;il sapone
+schampo;lo shampoo
+hartork;l'asciugacapelli (m);hårtork (i tal: il phon)
+varmvatten;l'acqua calda (f)
+luftkonditionering;l'aria condizionata (f) {con aria condizionata}
+uppvarmning;il riscaldamento
+balkong;il balcone
+utsikt;la vista;utsikt (vista mare: havsutsikt)
+ljus;la luce;ljus, belysning (också: ström, el)
+wifi;il wifi
+losenord;la password
+eluttag;la presa;eluttag (la presa di corrente)
+laddare;il caricabatterie
+kassaskap;la cassaforte
+stadning;la pulizia;städning (på hotell: le pulizie)
+stada;pulire {avere};att städa, göra rent
+ovasen;il rumore
+bagageforvaring;il deposito bagagli
+tvattinrattning;la lavanderia
+pool;la piscina
+
+# --- fraser ---
+f-jag-har-bokat-ett-rum;Ho prenotato una camera.
+f-har-ni-lediga-rum;Avete camere libere?
+f-for-tva-natter;Per due notti.
+f-hur-mycket-kostar-rummet-per;Quanto costa la camera a notte?
+f-ingar-frukost;La colazione è compresa?
+f-vad-ar-losenordet-till-wifi;Qual è la password del wifi?
+f-nar-ar-det-frukost;A che ora è la colazione?
+f-nar-ska-man-checka-ut;A che ora è il check-out?
+f-jag-checkar-ut-idag;Oggi faccio il check-out.
+f-kan-jag-fa-nyckeln;Posso avere la chiave?
+f-kan-jag-lamna-bagaget-har;Posso lasciare i bagagli qui?
+f-pa-vilken-vaning;A che piano?
+f-fungerar-inte;L'aria condizionata non funziona.;Luftkonditioneringen fungerar inte.
+f-det-finns-inget-varmvatten;Non c'è acqua calda.
+f-kan-jag-fa-en-handduk;Posso avere un altro asciugamano?
+f-kan-jag-byta-rum;Posso cambiare camera?
+f-det-ar-mycket-ovasen-i;C'è molto rumore in camera.
+f-vack-mig-klockan-sju-tack;Mi può svegliare alle sette, per favore?
+
+# --- lokalt: bo i Italien ---
++;l'albergo (m);hotell (det italienska ordet, står på många skyltar);1;s
++;la tassa di soggiorno;turistskatt per person och natt, betalas på plats;2;s
++;il pernottamento;övernattning (så räknas nätterna på hotellräkningen);3;s
++;la camera matrimoniale;dubbelrum med dubbelsäng;2;s
++;l'agriturismo (m);boende på bondgård, ofta med gårdens egen mat;2;s
++;il B&B;bed and breakfast (uttalas bi-and-bi);2;s
++;la mezza pensione;halvpension (frukost och middag ingår);3;s
++;la casa vacanze;semesterlägenhet, semesterhus att hyra;2;s
++;il bidet;bidé (finns i nästan alla italienska badrum);3;s

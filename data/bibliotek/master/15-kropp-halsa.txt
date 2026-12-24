@@ -26,12 +26,13 @@ mage;mage, buk;belly|stomach|abdomen;1;s
 brost;bröst, bröstkorg;chest|breast;3;s
 hjarta;hjärta;heart;2;s
 magsack;magsäck;stomach;3;s
-blod;blod;blood;2;s
+blod;blod;blood;2;m
+hud;hud;skin;2;s
 skelettben;skelettben, ben i kroppen;bone;3;s
 har;hår;hair;2;s
 
 # --- sjuk och frisk ---
-halsa;hälsa;health;1;s
+halsa;hälsa;health;1;m
 sjukdom;sjukdom;illness|disease|sickness;2;s
 sjuk;sjuk;sick|ill;1;a
 frisk;frisk;healthy;2;a
@@ -42,18 +43,20 @@ vara-sjuk;att vara sjuk;be ill|be sick|ail;3;v
 behandla;att behandla, bota;treat|cure|heal;3;v
 andas;att andas;breathe;3;v
 hosta;att hosta;cough;3;v
-temperatur;temperatur (också: feber);temperature|fever;1;s
-hosta-2;hosta;cough;2;s
-snuva;snuva;runny nose|cold|rhinitis|coryza;2;s
+temperatur;temperatur;temperature|fever;1;s
+feber;feber;fever;1;s
+hosta-2;hosta;cough;2;m
+snuva;snuva;runny nose|cold|rhinitis|coryza;2;m
 forkylning;förkylning;cold|chill;1;s
 influensa;influensa;flu|influenza|grippe;3;s
 sar;sår;wound;2;s
 brannskada;brännskada;burn;3;s
 bett;bett, stick;bite|sting;3;s
-blodtryck;blodtryck (också: tryck);pressure;3;s
+blodtryck;blodtryck;pressure;3;m
 gravid;gravid;pregnant;2;a
-somn;sömn (också: dröm);sleep|dream;2;s
-stress;stress;stress;3;s
+somn;sömn;sleep|dream;2;m
+drom;dröm;dream;3;s
+stress;stress;stress;3;m
 
 # --- vård och apotek ---
 lakare;läkare;doctor|physician;1;s

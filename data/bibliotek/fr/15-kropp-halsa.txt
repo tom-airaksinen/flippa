@@ -1,0 +1,112 @@
+# Franska till master/15-kropp-halsa.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- kroppen ---
+kropp;le corps
+huvud;la tête
+ansikte;le visage
+oga;l'œil (m)
+ora;l'oreille (f)
+nasa;le nez
+mun;la bouche
+tand;la dent
+tunga;-
+hals;le cou
+hals-2;la gorge
+axel;l'épaule (f)
+arm;le bras;arm
+finger;le doigt
+ben;la jambe;ben
+kna;le genou
+rygg;le dos
+mage;le ventre
+brost;la poitrine
+hjarta;le cœur
+magsack;l'estomac (m)
+blod;le sang
+hud;la peau
+skelettben;l'os (m)
+har;les cheveux (m pl.)
+
+# --- sjuk och frisk ---
+halsa;la santé
+sjukdom;la maladie
+sjuk;malade
+frisk;en bonne santé;frisk, vid god hälsa
+smarta;la douleur
+gora-ont;faire mal {ça fait mal · ça a fait mal}
+ma;se sentir
+vara-sjuk;tomber malade {je tombe malade · je suis tombé malade};att bli sjuk
+behandla;soigner
+andas;respirer
+hosta;tousser
+temperatur;la température
+feber;la fièvre
+hosta-2;la toux
+snuva;le nez qui coule;snuva, rinnande näsa
+forkylning;le rhume
+influensa;la grippe
+sar;la blessure;sår, skada
+brannskada;la brûlure
+bett;la piqûre;stick, bett (av insekt)
+blodtryck;la tension;blodtryck
+gravid;enceinte
+somn;le sommeil
+drom;le rêve
+stress;le stress
+
+# --- vård och apotek ---
+lakare;le médecin
+sjukhus;l'hôpital (m)
+sjukskoterska;l'infirmière (f)
+tandlakare;le dentiste
+apotek;la pharmacie
+medicin;le médicament
+tablett;le comprimé
+recept;l'ordonnance (f);recept (från läkare)
+smartstillande;l'antidouleur (m)
+antibiotika;les antibiotiques (m pl.)
+salva;la pommade
+droppar;les gouttes (f pl.)
+plaster;le pansement
+bandage;le bandage
+spruta;l'injection (f);spruta, injektion (vardagligt: la piqûre)
+vaccination;le vaccin;vaccin, vaccination
+prov;l'analyse (f);prov, analys (t.ex. blodprov)
+operation;l'opération (f)
+tandborste;la brosse à dents
+tandkram;le dentifrice
+kam;le peigne
+
+# --- fraser ---
+f-jag-mar-daligt;Je ne me sens pas bien.
+f-jag-har-ont-i-huvudet;J'ai mal à la tête.
+f-jag-har-ont-i-magen;J'ai mal au ventre.
+f-jag-har-feber;J'ai de la fièvre.
+f-var-ligger-narmaste-apotek;Où est la pharmacie la plus proche?
+f-det-gor-ont-har;J'ai mal ici.
+f-har-ni-nagot-mot-hosta;Vous avez quelque chose contre la toux?
+f-jag-ar-forkyld;Je suis enrhumé.;Jag är förkyld. (en kvinna skriver enrhumée)
+f-jag-mar-illa;J'ai la nausée.
+f-jag-ar-yr;J'ai la tête qui tourne.
+f-jag-ar-gravid;Je suis enceinte.
+f-hur-mar-ni;Comment vous sentez-vous?
+f-jag-mar-redan-battre;Je me sens déjà mieux.
+f-krya-pa-dig;Bon rétablissement!
+f-prosit;À tes souhaits!;Prosit! (till någon man duar)
+f-jag-tar-den-har-medicinen;Je prends ce médicament.
+f-ring-efter-en-lakare;Appelez un médecin!
+f-behover-jag-recept;Il faut une ordonnance?
+
+# --- lokalt: kroppsdelar som mastern slår ihop, fransk vård ---
++;la main;hand;1;s
++;le pied;fot;1;s
++;À vos souhaits!;Prosit! (artigt eller till flera);2;f
++;le généraliste;allmänläkare, husläkare;2;s
++;la pharmacie de garde;jourapotek (öppet nätter och söndagar);3;s
++;le SAMU;ambulanssjukvården (nås på nummer 15);2;s
++;la carte Vitale;det franska sjukförsäkringskortet;3;s
++;le Doliprane;paracetamol (det vanligaste märket);3;s
++;la tisane;örtte (klassisk huskur);3;s
++;la crise de foie;magbesvär efter för mycket mat (ordagrant: leveranfall);3;s

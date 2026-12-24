@@ -1,0 +1,147 @@
+# Italienska till master/02-siffror-tid.txt
+# Veckodagar och månader skrivs utan artikel, som i en italiensk ordlista.
+
+# --- siffror ---
+noll;zero
+ett;uno
+tva;due
+tre;tre
+fyra;quattro
+fem;cinque
+sex;sei
+sju;sette
+atta;otto
+nio;nove
+tio;dieci
+elva;undici
+tolv;dodici
+tretton;tredici
+fjorton;quattordici
+femton;quindici
+sexton;sedici
+sjutton;diciassette
+arton;diciotto
+nitton;diciannove
+tjugo;venti
+tjugoen;ventuno
+trettio;trenta
+fyrtio;quaranta
+femtio;cinquanta
+sextio;sessanta
+sjuttio;settanta
+attio;ottanta
+nittio;novanta
+hundra;cento
+tvahundra;duecento
+femhundra;cinquecento
+tusen;mille;tusen (två tusen: duemila)
+miljon;il milione {un milione, due milioni}
+tal;il numero;tal, siffra, nummer
+forsta;primo
+andra;secondo
+tredje;terzo
+sista;ultimo
+nasta;prossimo
+halft;la metà
+en-och-en-halv;uno e mezzo
+
+# --- dagar ---
+dag;il giorno
+vecka;la settimana
+manad;il mese
+ar;l'anno (m)
+mandag;lunedì;måndag (il lunedì: på måndagar)
+tisdag;martedì
+onsdag;mercoledì
+torsdag;giovedì
+fredag;venerdì
+lordag;sabato
+sondag;domenica;söndag (la domenica: på söndagar)
+helg;il fine settimana
+arbetsdag;il giorno feriale
+helgdag;la festa
+idag;oggi
+i-morgon;domani
+i-gar;ieri
+i-overmorgon;dopodomani
+i-forrgar;l'altro ieri
+nu;adesso
+sedan;poi
+tidigt;presto;tidigt (också: snart, fort)
+sent;tardi
+snart;tra poco;snart, om en liten stund
+alltid;sempre
+aldrig;mai;aldrig (i en mening: non … mai)
+ofta;spesso
+ibland;a volte
+sallan;raramente
+redan;già
+annu;ancora;ännu, fortfarande (också: en gång till, mer)
+lange;a lungo
+varje-dag;ogni giorno
+
+# --- dygnet och klockan ---
+morgon;la mattina;morgon, förmiddag
+kvall;la sera
+natt;la notte
+klockan-tolv-pa-dagen;il mezzogiorno {a mezzogiorno}
+pa-morgonen;di mattina
+pa-dagen;di giorno
+pa-kvallen;di sera
+pa-natten;di notte
+tid;il tempo;tid (också: väder)
+timme;l'ora (f)
+minut;il minuto
+sekund;il secondo
+klocka;l'orologio (m)
+kvart;il quarto;kvart, fjärdedel (un quarto d'ora: en kvart)
+en-halvtimme;mezz'ora
+
+# --- månader och årstider ---
+januari;gennaio
+februari;febbraio
+mars;marzo
+april;aprile
+maj;maggio
+juni;giugno
+juli;luglio
+augusti;agosto
+september;settembre
+oktober;ottobre
+november;novembre
+december;dicembre
+var;la primavera
+sommar;l'estate (f)
+host;l'autunno (m)
+vinter;l'inverno (m)
+datum;la data
+fodelsedag;il compleanno
+semester;le vacanze;semester, lov
+lov;le vacanze scolastiche;skollov
+# --- fraser ---
+f-vad-ar-klockan;Che ore sono?
+f-klockan-ar-tre;Sono le tre.
+f-klockan-fem;Alle cinque.
+f-halv-fyra;Le tre e mezza.;Halv fyra. (ordagrant: tre och en halv)
+f-vilken-dag-ar-det-idag;Che giorno è oggi?
+f-idag-ar-det-mandag;Oggi è lunedì.
+f-vilket-datum-ar-det-idag;Quanti ne abbiamo oggi?;Vilket datum är det idag? (ordagrant: hur många har vi idag?)
+f-pa-mandag;Arrivo lunedì.;Jag kommer på måndag. (ingen preposition före dagen)
+f-om-en-timme;Tra un'ora.
+f-for-en-vecka-sedan;Una settimana fa.
+f-hur-lange;Per quanto tempo?
+nasta-vecka;la settimana prossima
+i-ar;quest'anno
+forra-aret;l'anno scorso
+
+# --- lokalt: klockslag, dygnet och italienska ledigheter ---
++;il pomeriggio;eftermiddag;1;s
++;stasera;i kväll;1;o
++;stamattina;i morse, nu på morgonen;2;o
++;subito;genast, med en gång;1;o
++;È l'una.;Klockan är ett.;2;f
++;Sono le tre meno un quarto.;Klockan är kvart i tre.;2;f
++;la mezzanotte {a mezzanotte};midnatt;3;s
++;le ferie;semester, ledighet från jobbet (Buone ferie!);2;s
++;Ferragosto;den 15 augusti, helgdagen då hela Italien har semester;2;o
++;fare il ponte;att ta klämdag (ordagrant: göra bron);3;f

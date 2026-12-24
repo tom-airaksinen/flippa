@@ -1,0 +1,116 @@
+# Italienska till master/20-familj-jobb-skola.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- familj ---
+familj;la famiglia
+slakt;i parenti;släkt, släktingar
+foraldrar;i genitori
+mamma;la mamma
+pappa;il papà
+far;il padre
+son;il figlio
+dotter;la figlia
+bror;il fratello
+syster;la sorella
+barn;il bambino;barn, pojke (ett litet barn)
+barn-2;i bambini;barn (flera barn, ens egna barn heter i figli)
+man;l'uomo (m) {un uomo, due uomini}
+make;il marito
+kvinna;la donna
+fru;la moglie
+kille;il ragazzo;kille, pojke (också: pojkvän)
+pojkvan;il fidanzato;pojkvän (fast sällskap, också: fästman)
+tjej;la ragazza;tjej, flicka (också: flickvän)
+flickvan;la fidanzata;flickvän (fast sällskap, också: fästmö)
+pojke;-
+flicka;la bambina;flicka (liten flicka)
+mormor;la nonna
+morfar;il nonno
+barnbarn;il nipote;barnbarn (också: brorson, systerson)
+morbror;lo zio
+moster;la zia
+kusin;il cugino
+slakting;il parente
+brollop;il matrimonio
+franskild;divorziato
+leksak;il giocattolo
+
+# --- jobb ---
+arbete;il lavoro
+yrke;la professione
+kollega;il collega
+chef;il capo
+kontor;l'ufficio (m)
+foretag;l'azienda (f)
+lon;lo stipendio
+arbetslos;disoccupato
+pension;la pensione
+erfarenhet;l'esperienza (f)
+tjana;guadagnare
+larare;l'insegnante (m)
+ingenjor;l'ingegnere (m)
+programmerare;il programmatore
+byggnadsarbetare;il muratore;byggnadsarbetare, murare
+jurist;l'avvocato (m);advokat, jurist
+journalist;il giornalista
+konstnar;l'artista (m)
+militar;il militare
+
+# --- skola ---
+skola;la scuola
+universitet;l'università (f)
+forskola;l'asilo (m) {un asilo, due asili}
+lektion;la lezione
+klass;la classe
+elev;l'alunno (m)
+student;lo studente
+studera;studiare
+studera-v;-
+prov;l'esame (m)
+betyg;il voto
+laxa;i compiti
+skrivhafte;il quaderno
+penna;la penna
+blyertspenna;la matita
+larobok;il libro di testo
+ordbok;il dizionario
+sida;la pagina
+rast;la pausa
+fel;l'errore (m)
+exempel;l'esempio (m)
+ovning;l'esercizio (m)
+bokstav;la lettera;bokstav (också: brev)
+mening;la frase
+oversatta;tradurre
+upprepa;ripetere
+rakna;contare
+
+# --- fraser ---
+f-har-du-barn;Hai figli?
+f-jag-har-tva-barn;Ho due figli.
+f-det-har-ar-min-man;Questo è mio marito.
+f-det-har-ar-min-fru;Questa è mia moglie.
+f-var-jobbar-du;Dove lavori?
+f-jag-studerar;Studio italiano.;Jag studerar italienska.
+f-har-du-syskon;Hai fratelli o sorelle?
+f-jag-ar-gift;Sono sposato.;Jag är gift. (en kvinna säger sposata)
+f-jag-ar-ingenjor;Sono ingegnere.
+f-jag-ar-student;Sono studente.;Jag är student. (en kvinna säger studentessa)
+f-jag-ar-pensionar;Sono in pensione.
+f-hur-stavas-det;Come si scrive?
+f-jag-har-gjort-ett-fel;Ho fatto un errore.
+f-halsa-dina-foraldrar;Salutami i tuoi genitori!
+f-vilken-klass-gar-du-i;Che classe fai?
+
+# --- lokalt: familj, jobb och skola i Italien ---
++;la madre;mor;2;s
++;il suocero, la suocera;svärfar, svärmor;3;s
++;il cognato, la cognata;svåger, svägerska;3;s
++;il figlio unico;ensambarn;3;f
++;il liceo;gymnasium (teoretisk linje, 14–19 år);2;s
++;la maturità;studentexamen;3;s
++;la laurea;universitetsexamen;2;s
++;il dottore;titel för alla med universitetsexamen (också: läkare);2;s
++;il posto fisso;fast anställning (mångas dröm);3;f
++;il tirocinio;praktik, praktikplats;3;s

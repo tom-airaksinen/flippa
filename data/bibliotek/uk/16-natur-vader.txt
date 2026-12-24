@@ -10,6 +10,7 @@
 # --- väder ---
 vader;погода
 sol;сонце
+mane;-
 himmel;небо
 moln;хмара
 regn;дощ
@@ -28,7 +29,7 @@ solig;сонячний
 molnig;хмарний
 regnig;дощовий
 fuktig;вологий
-klar;ясний
+klar;ясний;klar (också: begriplig)
 varmt;тепло
 kallt;холодно
 hett;жарко
@@ -52,7 +53,7 @@ vattenfall;водоспад
 grotta;печера
 dal;долина
 stig;стежка
-jord;земля
+jord;земля;jord, mark (också: land)
 sten;камінь
 eld;вогонь
 stjarna;зірка

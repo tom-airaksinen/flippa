@@ -10,18 +10,21 @@ slakt;släkt, familj;family|kin|relatives;2;s
 foraldrar;föräldrar;parents;1;s
 mamma;mamma;mum|mom|mother;1;s
 pappa;pappa;dad|father;1;s
-far;far (formellt);father;2;s
+far;far;father;2;s
 son;son;son;1;s
 dotter;dotter;daughter;1;s
 bror;bror;brother;1;s
 syster;syster;sister;1;s
 barn;barn (ett barn);child;1;s
 barn-2;barn (flera barn);children;1;s
-man;man (också: make);man|husband;1;s
+man;man;man|husband;1;s
+make;make, äkta man;husband;1;s
 kvinna;kvinna;woman;1;s
 fru;fru, hustru;wife;1;s
-kille;kille (också: pojkvän);boy|boyfriend|guy|lad;2;s
-tjej;tjej (också: flickvän);girl|girlfriend|young woman;2;s
+kille;kille;boy|boyfriend|guy|lad;2;s
+pojkvan;pojkvän;boyfriend;2;s
+tjej;tjej;girl|girlfriend|young woman;2;s
+flickvan;flickvän;girlfriend;2;s
 pojke;pojke;boy;2;s
 flicka;flicka;girl;2;s
 mormor;mormor, farmor;grandmother|grandma;1;s
@@ -41,7 +44,7 @@ yrke;yrke;profession|occupation;2;s
 kollega;kollega;colleague;2;s
 chef;chef;boss|chief|head;2;s
 kontor;kontor;office;2;s
-foretag;företag (också: sällskap);company;2;s
+foretag;företag;company;2;s
 lon;lön;salary|wage;2;s
 arbetslos;arbetslös;unemployed|jobless;3;a
 pension;pension;pension;3;s
@@ -67,7 +70,7 @@ student;student;student;1;s
 studera;att studera, gå i skolan;study|learn;1;v
 studera-v;att studera (ett ämne), lära sig;study|learn;2;v
 prov;prov, tenta;exam|examination|test;2;s
-betyg;betyg (också: bedömning);grade|mark|assessment|evaluation|estimate;3;s
+betyg;betyg;grade|mark|assessment|evaluation|estimate;3;s
 laxa;läxa;;2;f
 skrivhafte;skrivhäfte;notebook|exercise book|copybook;3;s
 penna;penna (bläck);pen|handle;2;s
@@ -91,7 +94,7 @@ f-jag-har-tva-barn;Jag har två barn.;;1;f
 f-det-har-ar-min-man;Det här är min man.;;1;f
 f-det-har-ar-min-fru;Det här är min fru.;;1;f
 f-var-jobbar-du;Var jobbar du?;;1;f
-f-jag-studerar-ukrainska;Jag studerar ukrainska.;;1;f
+f-jag-studerar;§ Jag studerar (språket).;;1;f
 f-har-du-syskon;Har du syskon?;;2;f
 f-jag-ar-gift;Jag är gift.;;2;f
 f-jag-ar-ingenjor;Jag är ingenjör.;;2;f

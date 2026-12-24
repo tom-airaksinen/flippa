@@ -42,7 +42,7 @@ tvahundra;двісті
 femhundra;п'ятсот
 tusen;тисяча
 miljon;мільйон
-tal;число
+tal;число;tal, siffra (också: datum i månaden)
 forsta;перший
 andra;другий
 tredje;третій
@@ -54,7 +54,7 @@ en-och-en-halv;півтора
 # --- dagar ---
 dag;день
 vecka;тиждень
-manad;місяць
+manad;місяць;månad (också: måne)
 ar;рік
 mandag;понеділок
 tisdag;вівторок
@@ -82,7 +82,7 @@ ofta;часто
 ibland;іноді
 sallan;рідко
 redan;вже
-annu;ще
+annu;ще;ännu, fortfarande (också: mer, till)
 lange;довго
 varje-dag;щодня
 
@@ -95,7 +95,7 @@ pa-morgonen;вранці
 pa-dagen;вдень
 pa-kvallen;ввечері
 pa-natten;вночі
-tid;час
+tid;час;tid (också: timme i klockslag)
 timme;година
 minut;хвилина
 sekund;секунда

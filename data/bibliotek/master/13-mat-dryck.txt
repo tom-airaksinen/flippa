@@ -8,33 +8,33 @@
 mat;mat;food;1;s
 livsmedel;livsmedel, matvaror;product|foodstuffs|groceries;2;s
 brod;bröd;bread;1;s
-smor;smör;butter|oil;1;s
+smor;smör;butter|oil;1;m
 matolja;matolja;oil;2;s
-ost;ost (också: kvarg);cheese;1;s
-mjolk;mjölk;milk;1;s
+ost;ost;cheese;1;s
+mjolk;mjölk;milk;1;m
 agg;ägg;egg;1;s
-graddfil;gräddfil, smetana;sour cream;2;s
+graddfil;gräddfil, smetana;sour cream;2;m
 yoghurt;yoghurt;yogurt|yoghurt;3;s
-ris;ris;rice;2;s
+ris;ris;rice;2;m
 pasta;pasta;pasta|macaroni;2;s
-grot;gröt;porridge|kasha;2;s
-mjol;mjöl;flour;3;s
-socker;socker;sugar;1;s
-salt;salt;salt;1;s
-peppar;peppar (också: paprika);pepper;2;s
-honung;honung;honey;2;s
+grot;gröt;porridge|kasha;2;m
+mjol;mjöl;flour;3;m
+socker;socker;sugar;1;m
+salt;salt;salt;1;m
+peppar;peppar;pepper;2;m
+honung;honung;honey;2;m
 sylt;sylt;jam|preserve|varenye;3;s
 sas;sås;sauce;2;s
 smorgas;smörgås;sandwich;2;s
 bit;bit, stycke;piece|slice|bit;2;s
 
 # --- kött och fisk ---
-kott;kött;meat;1;s
+kott;kött;meat;1;m
 kyckling;kyckling, höna;chicken|hen;1;s
-flaskkott;fläskkött;pork;2;s
-notkott;nötkött;beef;2;s
+flaskkott;fläskkött;pork;2;m
+notkott;nötkött;beef;2;m
 fisk;fisk;fish;1;s
-korv;korv (kall, i skivor);sausage;2;s
+korv;korv;sausage;2;s
 varmkorv;varmkorv, wienerkorv;sausage|frankfurter|wiener|hot dog;3;s
 skinka;skinka;ham;3;s
 
@@ -50,7 +50,7 @@ kal;kål;cabbage;2;s
 rodbeta;rödbeta;beet|beetroot;2;s
 svamp;svamp;mushroom|fungus;2;s
 bonor;bönor;bean;3;s
-majs;majs;maize|corn;3;s
+majs;majs;maize|corn;3;m
 pumpa;pumpa;pumpkin|squash;3;s
 
 # --- frukt och bär ---
@@ -73,19 +73,19 @@ not;nöt;nut;2;s
 
 # --- dryck och sött ---
 dryck;dryck;drink|beverage;2;s
-vatten;vatten;water;1;s
+vatten;vatten;water;1;m
 mineralvatten;mineralvatten;;2;f
 kolsyrat-vatten;kolsyrat vatten;;2;f
 vatten-utan-kolsyra;vatten utan kolsyra;;2;f
-juice;juice (också: saft);juice;1;s
+juice;juice;juice;1;s
 te;te;tea;1;s
 kaffe;kaffe;coffee;1;s
 ol;öl;beer;1;s
 vin;vin;wine;1;s
 rodvin;rödvin;;2;f
 vitt-vin;vitt vin;;2;f
-alkohol;alkohol;alcohol;3;s
-is;is;ice;2;s
+alkohol;alkohol;alcohol;3;m
+is;is;ice;2;m
 glass;glass;ice cream;1;s
 tarta;tårta;cake|torte;2;s
 bakelse;bakelse;pastry|cake|fancy cake;3;s

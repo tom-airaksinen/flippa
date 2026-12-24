@@ -1,0 +1,138 @@
+# Spanska (Spanien) till master/03-smaord.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- binda ihop ---
+och;y
+f-och-men;-
+men;pero
+eller;o
+f-eller;-
+darfor-att;porque
+darfor;por eso
+om;si
+ocksa;también
+ocksa-2;-
+inte;-
+bara;solo;bara (också adjektiv: ensam, själv)
+mer-an;más que
+aven;incluso
+da;entonces
+till-exempel;por ejemplo
+
+# --- hur mycket ---
+mycket;muy
+lite;un poco
+mer;más
+mindre;menos
+manga;mucho {mucho, mucha, muchos, muchas};mycket, många
+fa;poco {poco, poca, pocos, pocas};lite, få
+nagra;algunos {algunos, algunas}
+alla;todos {todos, todas}
+allt;todo
+ingenting;nada
+nagonting;algo
+nagon;alguien
+ingen;nadie
+varje;cada
+annan;otro {otro, otra, otros, otras}
+samma;mismo {mismo, misma, mismos, mismas}
+ungefar;más o menos
+nastan;casi
+tillrackligt;bastante
+for;demasiado
+tillsammans;juntos {juntos, juntas}
+ensam;-
+
+# --- prepositioner ---
+i;en;i, på
+hos;en casa de;hos, hemma hos
+pa;a;till (en plats), vid (ett klockslag: a las tres)
+med;con
+till;hasta;till, fram till, ända till
+fran;desde;från, sedan (en startpunkt)
+utan;sin
+for-2;para
+om-2;sobre;om, angående (också: på, ovanpå)
+efter;después de
+fore;antes de;före (i tid)
+under;debajo de
+over;encima de;över, ovanför, ovanpå
+bakom;detrás de
+mellan;entre
+bredvid;al lado de
+genom;por;genom, via (också: på grund av, per)
+langs;a lo largo de
+runt;alrededor de
+mittemot;enfrente de
+
+# --- riktning och läge ---
+hit;-
+dit;-
+till-hoger;a la derecha
+till-vanster;a la izquierda
+rakt-fram;todo recto
+tillbaka;atrás;bakåt, tillbaka
+framat;adelante
+nara;cerca
+langt-bort;lejos
+uppe;arriba
+nere;abajo
+inne;dentro
+ute;fuera
+hemma;en casa
+hem;a casa
+overallt;en todas partes
+ingenstans;en ninguna parte
+nagonstans;en alguna parte
+
+# --- min, din, den här ---
+min;mi {mi, mis}
+din;tu {tu, tus}
+hans;su {su, sus};hans, hennes, deras (också: er, artigt)
+hennes;-
+var;nuestro {nuestro, nuestra, nuestros, nuestras}
+er;vuestro {vuestro, vuestra, vuestros, vuestras};er (till flera man duar)
+deras;-
+sin;propio;egen (su propio coche = sin egen bil)
+den-har;este {este, esta, estos, estas}
+den-dar;ese {ese, esa, esos, esas}
+sadan;así;så, sådan (una cosa así = en sådan sak)
+
+# --- sätt ---
+daligt;mal
+snabbt;deprisa
+langsamt;despacio
+igen;otra vez
+precis;exactamente
+verkligen;de verdad;verkligen, på riktigt
+sarskilt;sobre todo;särskilt, framför allt
+vanligtvis;normalmente
+plotsligt;de repente
+antligen;por fin
+tyvarr;por desgracia
+behovs;hace falta
+
+# --- fraser ---
+f-jag-ocksa;Yo también.
+f-allt-ar-bra;Todo bien.
+f-inte-an;Todavía no.
+f-lite-till-tack;Un poco más, por favor.
+f-det-ar-allt;Eso es todo.
+f-det-ar-nara;Está cerca.
+f-ar-det-langt-harifran;¿Está lejos?;Är det långt dit?
+f-jag-har-inte-tid;No tengo tiempo.
+f-jag-ar-hemma;Estoy en casa.
+f-ar-det-har-ditt;¿Esto es tuyo?
+
+# --- lokalt: småord och utfyllnad i talspråket ---
++;de;av, från (ursprung och ägande: soy de Suecia, el coche de Ana);1;o
++;tampoco;inte heller;2;o
++;ahí;där (nära den man talar med);2;o
++;delante de;framför;2;f
++;pues;tja, alltså, nå (utfyllnad i början av ett svar);2;o
++;venga;kom igen, okej då, hej då (allt-i-ett-ord i Spanien);2;o
++;o sea;alltså, det vill säga (utfyllnad i talspråk);3;f
++;es que;det är så att (inleder en förklaring eller ursäkt);3;f
++;¿verdad?;eller hur?, inte sant?;2;f
++;ya está;så där, nu är det klart;3;f

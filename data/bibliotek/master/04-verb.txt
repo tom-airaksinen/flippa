@@ -7,15 +7,15 @@
 # --- vara, göra, röra sig ---
 vara;att vara;be;1;v
 gora;att göra;do|make;1;v
-ga;att gå (till fots, åt ett håll);go|walk;1;v
+ga;att gå;go|walk;1;v
 ga-v;att gå (ofta eller fram och tillbaka);go|walk;2;v
 aka;att åka (ofta eller fram och tillbaka);ride|drive|go|travel;2;v
-komma;att komma (till fots);come|arrive;1;v
+komma;att komma;come|arrive;1;v
 ga-in;att gå in, titta in;enter|go in|come in|drop in|call;2;v
 komma-tillbaka;att komma tillbaka;return|come back;2;v
 stanna-kvar;att stanna kvar, bli kvar;stay|remain;2;v
 lamna-kvar;att lämna kvar;leave;3;v
-stanna;att stanna, stoppa upp (också: ta in på hotell);stop|stay;2;v
+stanna;att stanna, stoppa upp;stop|stay;2;v
 springa;att springa;run;2;v
 sta;att stå;stand;2;v
 sitta;att sitta;sit;2;v
@@ -89,18 +89,19 @@ tvatta;att tvätta, diska;wash;3;v
 kla-pa-sig;att klä på sig;dress|get dressed;3;v
 alska;att älska, tycka om;love|like;1;v
 alska-v;att älska (romantiskt);love;2;v
-falla-i-smaken;att falla i smaken (мені подобається = jag gillar);like|please|appeal;1;v
+falla-i-smaken;att falla i smaken;like|please|appeal;1;v
 kunna;att kunna, orka, ha möjlighet;can|be able;1;v
 kunna-v;att kunna (ha lärt sig);know how|be able|can|alternative form;2;v
 vara-tvungen;att vara tvungen, måste;must|have to|obliged;2;v
 kanna;att känna (en känsla, en doft);feel|sense;2;v
+kanna-nagon;att känna (någon), känna till;know|acquainted|familiar;1;v
 skratta;att skratta;laugh;3;v
 grata;att gråta;cry|weep;3;v
 le;att le;smile;3;v
 traffa;att träffa, möta;meet;2;v
 hoppas;att hoppas;hope;3;v
 vara-radd;att vara rädd;fear|be afraid;3;v
-bli;att bli (också: ställa sig);become|stand;3;v
+bli;att bli;become|stand;3;v
 handa;att hända;happen|occur;3;v
 roka;att röka;smoke;3;v
 

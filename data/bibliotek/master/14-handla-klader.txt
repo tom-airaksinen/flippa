@@ -9,12 +9,12 @@ affar;affär, butik;shop|store;1;s
 stormarknad;stormarknad;supermarket;1;s
 marknad;marknad;market;1;s
 kopcentrum;köpcentrum;;2;f
-pengar;pengar;money;1;s
+pengar;pengar;money;1;m
 pris;pris;price;1;s
 rabatt;rabatt;discount|reduction;2;s
 rea;rea;sale|clearance;2;s
-kvitto;kvitto (också: check);receipt|cheque|check;1;s
-pase;påse, kasse (också: paket);bag|package|packet;1;s
+kvitto;kvitto;receipt|cheque|check;1;s
+pase;påse, kasse;bag|package|packet;1;s
 korg;korg;basket;3;s
 forsaljare;försäljare, expedit;seller|salesman|vendor|shop assistant;2;s
 kund;kund, köpare;buyer|customer|purchaser;3;s
@@ -25,15 +25,15 @@ provrum;provrum;fitting room|changing room;2;s
 prova;att prova (kläder);try on;1;v
 byte;byte, växling;exchange;2;s
 valutavaxling;valutaväxling;;2;f
-aterkop;återköp, retur (också: återkomst);return;3;s
+aterkop;återköp, retur;return;3;s
 spendera;att spendera, göra av med;spend|waste|expend;3;v
-passa;att passa (också: komma fram till);suit|fit|approach|come up;2;v
+passa;att passa (om kläder);suit|fit|approach|come up;2;v
 
 # --- kläder ---
 klader;kläder;clothes|clothing|garment;1;s
-ha-pa-sig;att ha på sig, bära (ofta);wear|carry;2;v
+ha-pa-sig;att ha på sig, bära;wear|carry;2;v
 ta-pa;att ta på (ett plagg);put on|dress;2;v
-ta-av;att ta av (också: filma, hyra);take off|remove|shoot|rent;3;v
+ta-av;att ta av (ett plagg);take off|remove|shoot|rent;3;v
 skjorta;skjorta;shirt;1;s
 t-shirt;t-shirt;T-shirt|tee|jersey;1;s
 byxor;byxor;trousers|pants;1;s
@@ -46,7 +46,7 @@ jacka;jacka;jacket;1;s
 kappa;kappa, rock;coat|overcoat;2;s
 kostym;kostym, dräkt;suit|costume;3;s
 strumpor;strumpor;sock;2;s
-underklader;underkläder (också: tvätt, sängkläder);underwear|linen|laundry;3;s
+underklader;underkläder;underwear|linen|laundry;3;s
 mossa;mössa;hat|cap;2;s
 hatt;hatt;hat;3;s
 halsduk;halsduk;scarf;2;s
@@ -54,7 +54,7 @@ handskar;handskar, vantar;glove|mitten;2;s
 balte;bälte, rem;belt|strap;3;s
 ficka;ficka;pocket;2;s
 knapp;knapp (på plagg);button;3;s
-blixtlas;blixtlås (också: blixt);zipper|lightning|zip;3;s
+blixtlas;blixtlås;zipper|lightning|zip;3;s
 
 # --- skor och accessoarer ---
 skor;skor, skodon;footwear|shoes;1;s
@@ -66,10 +66,10 @@ sandaler;sandaler;sandal;3;s
 glasogon;glasögon;glasses|spectacles|eyeglasses;2;s
 paraply;paraply;umbrella;2;s
 smycke;smycke, prydnad;jewel|jewelry|decoration|adornment|ornament;3;s
-ring;ring (med sten);ring;3;s
-bomull;bomull;cotton;3;s
-ull;ull;wool;3;s
-lader;läder (också: hud);leather|skin;2;s
+ring;ring;ring;3;s
+bomull;bomull;cotton;3;m
+ull;ull;wool;3;m
+lader;läder;leather|skin;2;m
 
 # --- fraser ---
 f-jag-tittar-bara;Jag tittar bara.;;1;f

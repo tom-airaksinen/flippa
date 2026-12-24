@@ -1,0 +1,93 @@
+# Tyska till master/16-natur-vader.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- väder ---
+vader;das Wetter {das Wetter, kein Plural}
+sol;die Sonne
+mane;der Mond
+himmel;der Himmel
+moln;die Wolke
+regn;der Regen {der Regen, kein Plural}
+sno;der Schnee
+vind;der Wind
+dimma;der Nebel
+askvader;das Gewitter
+aska;der Donner
+frost;der Frost
+hetta;die Hitze
+grad;der Grad
+vaderprognos;die Wettervorhersage
+klimat;das Klima
+luft;die Luft
+solig;sonnig
+molnig;bewölkt
+regnig;regnerisch
+fuktig;feucht
+klar;klar
+varmt;-
+kallt;-
+hett;-
+lysa;scheinen
+blasa;wehen;att blåsa (om vinden)
+frysa;frieren {haben};att frysa (om person, också: vara minusgrader)
+
+# --- landskap ---
+natur;die Natur {die Natur, kein Plural}
+berg;der Berg
+kulle;der Hügel
+skog;der Wald
+trad;der Baum
+blomma;die Blume
+gras;das Gras
+lov;das Blatt
+aker;das Feld
+flod;der Fluss
+sjo;der See
+vattenfall;der Wasserfall
+grotta;die Höhle
+dal;das Tal
+stig;der Pfad
+jord;die Erde
+sten;der Stein
+eld;das Feuer
+stjarna;der Stern
+varld;die Welt
+vaxa;wachsen
+
+# --- ute i naturen ---
+vandring;die Wanderung
+talt;das Zelt
+sovsack;der Schlafsack
+lagereld;das Lagerfeuer
+camping;der Campingplatz;campingplats
+naturreservat;das Naturschutzgebiet;naturreservat
+
+# --- fraser ---
+f-vad-ar-det-for-vader;Wie ist das Wetter heute?
+f-det-ar-varmt-idag;Heute ist es warm.
+f-det-ar-kallt-idag;Heute ist es kalt.
+f-det-regnar;Es regnet.
+f-det-snoar;Es schneit.
+f-jag-fryser;Mir ist kalt.
+f-jag-ar-varm-jag-svettas;Mir ist heiß, ich schwitze.
+f-solen-skiner;Die Sonne scheint.
+f-hur-blir-vadret-i-morgon;Wie wird das Wetter morgen?
+f-hur-manga-grader-ar-det;Wie viel Grad sind es?
+f-minus-fem;Minus fünf.
+f-det-blaser-hart;Es ist sehr windig.
+f-det-blir-aska;Es gibt ein Gewitter.
+f-sa-vackert;Wie schön!
+f-vadret-ar-underbart;Das Wetter ist herrlich.
+
+# --- lokalt ---
++;wandern {sein};att vandra;2;v
++;der Wanderweg;vandringsled;2;s
++;die Hütte;stuga, fjällstuga (ofta med servering för vandrare);2;s
++;die Alpen (pl.);Alperna;2;s
++;der Rhein;Rhen;2;s
++;der Schwarzwald;Schwarzwald (skogsbergen i sydväst);3;s
++;der Bodensee;Bodensjön;3;s
++;die Zugspitze;Zugspitze (Tysklands högsta berg, 2 962 m);3;s
++;die Eiche;ek (tyskarnas symbolträd);3;s
++;schwül;kvav, tryckande varm;3;a

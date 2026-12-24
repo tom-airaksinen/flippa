@@ -8,7 +8,7 @@
 strand;strand (badstrand);beach;1;s
 hav;hav;sea;1;s
 strand-2;strand, kust (kanten mot vattnet);shore|coast|bank;2;s
-sand;sand;sand;1;s
+sand;sand;sand;1;m
 vag;våg;wave;2;s
 skugga;skugga;shade|shadow;2;s
 o;ö;island;2;s
@@ -27,7 +27,7 @@ bada;att bada;bathe|swim;1;v
 sola;att sola;sunbathe|tan;1;v
 dyka;att dyka;dive;2;v
 drunkna;att drunkna, sjunka;drown|sink;3;v
-solbranna;solbränna;tan|suntan;3;s
+solbranna;solbränna;tan|suntan;3;m
 baddrakt;baddräkt;swimsuit|bathing suit;1;s
 badbyxor;badbyxor;swimming trunks|trunks;2;s
 badtofflor;badtofflor;;3;s
@@ -43,7 +43,7 @@ livboj;livboj;;3;f
 luftmadrass;luftmadrass;;3;f
 gummibat;gummibåt;;3;f
 cyklop;cyklop, mask;mask;3;s
-dykning;dykning (med tuber);diving;3;s
+dykning;dykning (med tuber);diving;3;m
 manet;manet;jellyfish|medusa;3;s
 snacka;snäcka, mussla;shell|seashell;3;s
 vattentemperatur;vattentemperatur;;3;f

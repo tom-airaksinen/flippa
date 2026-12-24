@@ -1,0 +1,122 @@
+# Franska till master/01-halsningar-grunderna.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- hälsa och ta farväl ---
+hej;salut;hej (till vänner, också när man går)
+hej-2;bonjour;hej, god dag (hela dagen fram till kvällen)
+god-morgon;-
+god-kvall;bonsoir
+god-natt;bonne nuit
+hej-da;au revoir
+hej-da-2;à plus;hej då, vi hörs (till vänner)
+vi-ses;à bientôt;vi ses snart
+vi-ses-i-morgon;à demain
+valkommen;bienvenue
+ha-det-bra;bonne continuation;ha det bra, lycka till framöver
+lycka-till;bonne chance
+
+# --- artighet ---
+tack;merci
+tack-sa-mycket;merci beaucoup
+varsagod;s'il vous plaît;snälla, tack (när man ber någon man niar om något)
+ursakta;excusez-moi
+forlat;excuse-moi
+ursakta-mig;pardon;ursäkta (för att komma förbi, eller när man stött till någon)
+ingen-orsak;de rien
+det-gor-inget;ce n'est pas grave
+ja;oui
+nej;non
+kanske;peut-être
+bra;bien;bra, väl
+sjalvklart;bien sûr
+garna;avec plaisir
+
+# --- presentera sig ---
+namn;le prénom;förnamn
+efternamn;le nom;namn, efternamn
+f-vad-heter-du;Comment tu t'appelles?
+f-vad-heter-ni;Comment vous appelez-vous?
+f-jag-heter;Je m'appelle Anna.;Jag heter Anna.
+f-trevligt-att-traffas;Enchanté.;Trevligt att träffas. (en kvinna skriver Enchantée)
+f-hur-ar-laget;Ça va?
+f-bra-tack;Ça va bien, merci.
+f-och-du;Et toi?
+f-och-ni;Et vous?
+f-sadar;Comme ci, comme ça.
+f-varifran-kommer-du;Tu viens d'où?
+f-jag-kommer-fran-sverige;Je viens de Suède.
+sverige;la Suède
+landet;la France;Frankrike
+svensk;le Suédois, la Suédoise;svensk, svenska (person)
+landsman;le Français, la Française;fransman, fransyska
+spraket;le français;franska (språket)
+svenska;le suédois
+engelska;l'anglais (m)
+
+# --- pronomen och frågeord ---
+jag;je
+du;tu
+han;il
+hon;elle
+det;c'est;det är
+vi;nous
+ni;vous;ni (flera, eller artigt till en)
+de;ils;de (elles om alla är kvinnor)
+det-har;ça;det här, det där, det
+vem;qui
+f-vad;quoi;vad (ensamt och efter verbet: Tu fais quoi?)
+var;où;var, vart
+vart;-
+varifran;d'où
+nar;quand
+varfor;pourquoi
+hur;comment
+hur-mycket;combien
+vilken;quel;vilken (femininum: quelle)
+vems;à qui
+
+# --- förstå varandra ---
+tala;parler
+forsta;comprendre
+veta;savoir;att veta, kunna (ha lärt sig: je sais nager = jag kan simma)
+vilja;vouloir
+ha;avoir
+sprak;la langue
+ord;le mot
+fraga;la question
+svar;la réponse
+finns;il y a;det finns
+finns-inte;il n'y a pas;det finns inte
+har;ici
+dar;là
+man-kan;on peut;man kan, man får, det går
+man-far-inte;on ne peut pas;man kan inte, man får inte
+man-maste;il faut;man måste, det behövs
+
+# --- fraser ---
+f-jag-forstar-inte;Je ne comprends pas.
+f-jag-vet-inte;Je ne sais pas.
+f-talar-ni-engelska;Vous parlez anglais?
+f-jag-talar-lite;Je parle un peu français.;Jag talar lite franska.
+f-langsammare-tack;Plus lentement, s'il vous plaît.
+f-vad-ar-det-har;Qu'est-ce que c'est?
+f-var-ar-toaletten;Où sont les toilettes?
+f-jag-har-en-fraga;J'ai une question.
+f-kan-ni-saga-det-en;Vous pouvez répéter, s'il vous plaît?
+f-vad-betyder-det;Qu'est-ce que ça veut dire?
+f-hur-sager-man;Comment dit-on ça en français?;Hur säger man det på franska?
+f-jag-lar-mig;J'apprends le français.;Jag lär mig franska.
+f-kan-ni-skriva-det;Vous pouvez l'écrire?
+
+# --- lokalt: tilltal och småord man hör första dagen ---
++;monsieur;herrn (artigt tilltal: Bonjour, monsieur!);1;o
++;madame;frun, damen (artigt tilltal: Merci, madame!);1;o
++;s'il te plaît;snälla, tack (när man ber någon man duar om något);1;f
++;je vous en prie;varsågod, ingen orsak (artigt svar på tack);2;f
++;volontiers;gärna (svar på ett erbjudande);2;o
++;d'accord;okej, överens;1;o
++;on;man (i talspråk också: vi);1;o
++;qu'est-ce que;vad (inleder frågan: Qu'est-ce que tu fais?);1;f
++;désolé;förlåt, jag är ledsen (en kvinna skriver désolée);1;o
++;bonne soirée;ha en trevlig kväll (när man skiljs åt);2;f

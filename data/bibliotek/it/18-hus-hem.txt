@@ -1,0 +1,93 @@
+# Italienska till master/18-hus-hem.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- huset ---
+hus;la casa;hus, hem (samma ord)
+hem;-
+lagenhet;l'appartamento (m)
+rum;la stanza
+kok;la cucina
+sovrum;la camera da letto
+vardagsrum;il soggiorno
+badrum;il bagno
+dorr;la porta
+fonster;la finestra
+vagg;la parete
+golv;il pavimento
+tak;il soffitto
+tak-2;il tetto
+gard;il cortile
+tradgard;il giardino
+staket;la recinzione
+garage;il garage
+kallare;la cantina
+granne;il vicino
+vard;il padrone di casa
+hyra;l'affitto (m)
+renovering;la ristrutturazione
+mysig;accogliente
+
+# --- möbler och saker ---
+mobler;i mobili
+bord;la tavola;bord (matbordet, det dukade bordet)
+stol;la sedia
+fatolj;la poltrona
+soffa;il divano
+skap;l'armadio (m)
+hylla;lo scaffale
+spegel;lo specchio
+lampa;la lampada
+matta;il tappeto
+gardin;le tende;gardiner
+tv-apparat;il televisore
+dator;il computer
+barbar-dator;il portatile
+internet;Internet
+
+# --- kök och hushåll ---
+kylskap;il frigorifero
+spis;i fornelli;spis (kokplattorna)
+ugn;il forno
+mikrovagsugn;il microonde
+tvattmaskin;la lavatrice
+vattenkokare;il bollitore
+kastrull;la pentola
+stekpanna;la padella
+porslin;i piatti;disk, porslin (tallrikarna)
+kran;il rubinetto
+sopor;la spazzatura
+dammsugare;l'aspirapolvere (m)
+strykjarn;il ferro da stiro
+gas;il gas
+sla-pa;accendere
+stanga-av;spegnere
+tvatta;fare il bucato {faccio il bucato, facciamo il bucato · ho fatto il bucato}
+bygga;costruire
+flytta;traslocare
+
+# --- fraser ---
+f-var-bor-du;Dove abiti?
+f-jag-bor-i-lagenhet;Abito in un appartamento.
+f-kom-in;Entra pure!;Kom in! (till någon man duar)
+f-varsagod-och-sitt;Prego, si accomodi.
+f-kann-er-som-hemma;Faccia come a casa sua.
+f-tand-lampan;Accendi la luce.
+f-slack-lampan;Spegni la luce.
+f-stang-dorren-tack;Chiudi la porta, per favore.
+f-oppna-fonstret;Apri la finestra.
+f-vad-mysigt-ni-har-det;Che bella casa avete!;Vad fint ni har det! (vilket fint hem)
+f-jag-hyr-en-lagenhet;Vivo in affitto.;Jag hyr min bostad.
+f-hur-manga-rum-har-lagenheten;Quante stanze ha l'appartamento?
+f-var-kan-jag-tvatta-klader;Dove posso lavare i vestiti?
+
+# --- lokalt: bo i Italien ---
++;il condominio;flerfamiljshus (och husets samfällighet);2;s
++;il monolocale;etta (ett rum med kokvrå);3;s
++;il citofono;porttelefon;2;s
++;le persiane;fönsterluckor;2;s
++;il terrazzo;terrass, stor balkong;3;s
++;il portone;port (husets stora ytterdörr mot gatan);2;s
++;la moka;espressobryggare för spisen;2;s
++;la raccolta differenziata;källsortering;3;f
++;la bolletta;räkning för el, gas eller vatten;3;s

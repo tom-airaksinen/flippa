@@ -1,0 +1,98 @@
+# Franska till master/12-restaurang.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- på restaurangen ---
+restaurang;le restaurant
+kafe;le café;kafé (också: kaffe)
+bar;le bar
+lunchrestaurang;la cantine;matsal (på skola och jobb)
+bord;la table;bord
+meny;la carte;meny, matsedel
+servitor;le serveur
+servitris;la serveuse
+kock;le cuisinier
+bestalla;commander
+bestallning;la commande
+nota;l'addition (f)
+dricks;le pourboire
+kontanter;les espèces (f pl.)
+betalkort;la carte bancaire
+vaxel;la monnaie;växel (pengar tillbaka), småpengar
+portion;la portion
+lunch;le déjeuner
+middag;le dîner
+ata-frukost;prendre le petit déjeuner {je prends, nous prenons · j'ai pris}
+ata-lunch;déjeuner
+ata-middag;dîner
+
+# --- rätter och tillagning ---
+ratt;le plat
+forratt;les entrées (f pl.);förrätter (rubrik på menyn, l'entrée betyder också ingång)
+varmratt;le plat principal
+efterratt;le dessert
+soppa;la soupe
+sallad;la salade
+stekt;poêlé;stekt (i stekpanna)
+kokt;cuit;kokt, tillagad
+ugnsbakad;au four;ugnsbakad, i ugn
+grillad;grillé {grillé, grillée, grillés, grillées}
+ra;cru
+farsk;frais
+
+# --- smak ---
+smak;le goût
+god;délicieux;jättegod, utsökt
+salt;salé
+sot;sucré;söt (om smak)
+sur;acide
+bitter;amer
+stark;épicé;stark, kryddstark (om mat)
+hungrig;avoir faim;att vara hungrig
+matt;rassasié;mätt (i tal hellre: je n'ai plus faim)
+vegetarisk;végétarien
+allergi;l'allergie (f)
+
+# --- på bordet ---
+tallrik;l'assiette (f)
+gaffel;la fourchette
+kniv;le couteau
+sked;la cuillère
+glas;le verre
+kopp;la tasse
+vinglas;le verre à vin
+flaska;la bouteille
+servett;la serviette de table
+
+# --- fraser ---
+f-ett-bord-for-tva-tack;Une table pour deux, s'il vous plaît.
+f-kan-jag-fa-menyn;Je peux avoir la carte, s'il vous plaît?
+f-jag-tar;Je vais prendre le plat du jour.;Jag tar dagens rätt.
+f-notan-tack;L'addition, s'il vous plaît.
+f-kan-jag-betala-med-kort;Je peux payer par carte?
+f-smaklig-maltid;Bon appétit!
+f-det-var-jattegott;C'était très bon.
+f-vad-rekommenderar-ni;Qu'est-ce que vous me conseillez?
+f-ar-det-ledigt-har;C'est libre, ici?
+f-jag-ar-vegetarian;Je suis végétarien.;Jag är vegetarian. (en kvinna säger végétarienne)
+f-jag-ar-allergisk-mot;Je suis allergique aux fruits à coque.;Jag är allergisk mot nötter.
+f-utan-kott-tack;Sans viande, s'il vous plaît.
+f-en-ol-till-tack;Une autre bière, s'il vous plaît.
+f-ata-har-eller-ta-med;Sur place ou à emporter?
+f-jag-tar-med-det;À emporter, s'il vous plaît.;Jag tar med det, tack.
+f-vi-vill-betala-var-for;On voudrait payer séparément.
+f-det-har-har-jag-inte;Je n'ai pas commandé ça.
+f-behall-vaxeln;Gardez la monnaie.
+f-har-ni-en-meny-pa;Vous avez une carte en anglais?
+
+# --- lokalt: franskt restaurangliv ---
++;le menu;meny till fast pris (två eller tre rätter);1;s
++;le plat du jour;dagens rätt;1;s
++;la carafe d'eau;karaff kranvatten (gratis på restaurang);2;s
++;la terrasse;uteservering;2;s
++;l'apéritif (m);fördrink (ofta med tilltugg);2;s
++;Santé!;Skål!;1;f
++;saignant;blodig (om kött);2;a
++;à point;medium (om kött);2;f
++;bien cuit;genomstekt;2;f
++;la brasserie;brasserie (enklare restaurang med servering hela dagen);3;s

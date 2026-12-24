@@ -35,7 +35,7 @@ fa;мало
 nagra;кілька
 alla;всі
 allt;все
-ingenting;нічого
+ingenting;нічого;ingenting (också: det gör inget)
 nagonting;щось
 nagon;хтось
 ingen;ніхто
@@ -50,12 +50,12 @@ tillsammans;разом
 ensam;сам
 
 # --- prepositioner ---
-i;в
-hos;у
+i;в;i, in i (skrivs у mellan konsonanter)
+hos;у;hos (у мене є = jag har), variant av в
 pa;на
-med;з
+med;з;med (också: från, ur)
 till;до
-fran;від
+fran;від;från (en person eller en punkt)
 utan;без
 for-2;для
 om-2;про
@@ -63,10 +63,10 @@ efter;після
 fore;перед
 under;під
 over;над
-bakom;за
+bakom;за;bakom (också: betala för, om en timme)
 mellan;між
 bredvid;біля
-genom;через
+genom;через;genom, tvärs över (också: om en stund)
 langs;вздовж
 runt;навколо
 mittemot;навпроти
@@ -94,8 +94,8 @@ nagonstans;десь
 # --- min, din, den här ---
 min;мій
 din;твій
-hans;його
-hennes;її
+hans;його;hans (också: honom, den)
+hennes;її;hennes (också: henne)
 var;наш
 er;ваш
 deras;їхній
@@ -109,14 +109,14 @@ daligt;погано
 snabbt;швидко
 langsamt;повільно
 igen;знову
-precis;точно
+precis;точно;precis, exakt (också: säkert)
 verkligen;справді
 sarskilt;особливо
 vanligtvis;зазвичай
 plotsligt;раптом
 antligen;нарешті
 tyvarr;на жаль
-behovs;потрібно
+behovs;потрібно;behövs (мені потрібно = jag behöver)
 
 # --- fraser ---
 f-jag-ocksa;Я теж.

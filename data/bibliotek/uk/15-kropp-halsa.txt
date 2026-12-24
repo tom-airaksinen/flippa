@@ -30,6 +30,7 @@ brost;груди
 hjarta;серце
 magsack;шлунок
 blod;кров
+hud;-
 skelettben;кістка
 har;волосся
 
@@ -45,7 +46,8 @@ vara-sjuk;хворіти
 behandla;лікувати
 andas;дихати
 hosta;кашляти
-temperatur;температура
+temperatur;температура;temperatur (också: feber)
+feber;-
 hosta-2;кашель
 snuva;нежить
 forkylning;застуда
@@ -53,9 +55,10 @@ influensa;грип
 sar;рана
 brannskada;опік
 bett;укус
-blodtryck;тиск
+blodtryck;тиск;blodtryck (också: tryck)
 gravid;вагітна
-somn;сон
+somn;сон;sömn (också: dröm)
+drom;-
 stress;стрес
 
 # --- vård och apotek ---

@@ -17,7 +17,7 @@ bokning;bokning;booking|reservation;2;s
 plats;plats, sittplats;place|seat;1;s
 ledig;ledig;free|vacant;1;a
 upptagen;upptagen;busy|occupied;2;a
-bagage;bagage;luggage|baggage;1;s
+bagage;bagage;luggage|baggage;1;m
 resvaska;resväska;suitcase;1;s
 vaska;väska;bag;1;s
 ryggsack;ryggsäck;backpack|rucksack;2;s
@@ -31,7 +31,7 @@ bli-forsenad;att bli försenad, komma för sent;late;2;v
 installd;inställd;cancel;2;a
 vanta;att vänta;wait;1;v
 aka;att åka (med fordon);go|ride|drive;1;v
-komma-fram;att komma fram (med fordon);arrive|come;1;v
+komma-fram;att komma fram;arrive|come;1;v
 avga;att avgå, ge sig av;depart|set off|leave;2;v
 byta;att byta (tåg, buss);change|transfer;2;v
 byte;byte;transfer|change;2;s

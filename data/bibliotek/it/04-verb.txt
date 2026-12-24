@@ -1,0 +1,131 @@
+# Italienska till master/04-verb.txt
+
+# --- vara, göra, röra sig ---
+vara;essere
+gora;fare
+ga;andare;att gå, åka (till en plats)
+ga-v;camminare;att gå (till fots)
+aka;-
+komma;venire
+ga-in;entrare
+komma-tillbaka;tornare {essere}
+stanna-kvar;restare
+lamna-kvar;lasciare;att lämna, lämna kvar (också: låta)
+stanna;fermarsi
+springa;correre {avere}
+sta;stare in piedi {sto in piedi}
+sitta;sedersi;att sätta sig (att sitta: essere seduto)
+ligga;sdraiarsi;att lägga sig ner (att ligga: essere sdraiato)
+bara;portare;att bära, ta med (också: ha på sig)
+ta-med;-
+falla;cadere
+
+# --- se, säga, tänka ---
+se;vedere
+titta;guardare
+hora;sentire;att höra, känna (en doft, en smak)
+lyssna;ascoltare
+saga;dire
+fraga;domandare
+svara;rispondere
+beratta;raccontare
+tanka;pensare;att tänka, tycka
+tro;credere
+minnas;ricordarsi
+glomma;dimenticare
+lasa;leggere
+skriva;scrivere
+lara-sig;imparare
+forklara;spiegare
+visa;mostrare
+ringa;chiamare;att ringa (någon), kalla på, ropa
+betyda;significare {significa · ha significato};att betyda (i tal ofta voler dire)
+tycka;-
+halla-med;essere d'accordo {sono d'accordo}
+
+# --- ta, ge, börja ---
+ta;prendere {avere}
+ge;dare
+fa;ricevere
+lagga;mettere;att lägga, ställa, sätta
+stalla;-
+halla;tenere
+oppna;aprire
+stanga;chiudere
+leta;cercare
+hitta;trovare
+tappa-bort;perdere
+betala;pagare
+kosta;costare {costa, costano · è costato}
+salja;vendere
+anvanda;usare {avere}
+hjalpa;aiutare
+be;chiedere;att be om, fråga efter
+forsoka;provare
+borja;cominciare {avere}
+sluta;finire {avere}
+fortsatta;continuare {avere}
+byta;cambiare {avere}
+valja;scegliere
+skicka;mandare
+bjuda-in;invitare
+tacka;ringraziare
+
+# --- leva och må ---
+leva;vivere {avere}
+arbeta;lavorare
+vila;riposarsi
+sova;dormire
+vakna;svegliarsi
+stiga-upp;alzarsi
+ata;mangiare
+dricka;bere
+laga-mat;cucinare
+tvatta;lavare
+kla-pa-sig;vestirsi
+alska;voler bene {voglio bene · ho voluto bene};att tycka mycket om, älska (familj och vänner: ti voglio bene)
+alska-v;amare;att älska (romantiskt, eller en sak: amo il mare)
+falla-i-smaken;piacere {mi piace, mi piacciono · mi è piaciuto};att tycka om, falla i smaken (mi piace: jag tycker om)
+kunna;potere {avere}
+kunna-v;-
+vara-tvungen;dovere {avere}
+kanna;sentirsi;att känna sig, må (mi sento bene)
+kanna-nagon;conoscere
+skratta;ridere
+grata;piangere
+le;sorridere
+traffa;incontrare {avere}
+hoppas;sperare
+vara-radd;avere paura {ho paura · ho avuto paura}
+bli;diventare
+handa;succedere {succede · è successo}
+roka;fumare
+
+# --- fraser ---
+f-vad-gor-du;Che cosa fai?
+f-jag-kan-inte;Non posso.
+f-jag-gillar-det;Mi piace.
+f-nu-gar-vi;Andiamo!
+f-vanta-lite;Aspetta un attimo!
+f-kan-ni-hjalpa-mig;Mi può aiutare?
+f-jag-bor-i-stockholm;Abito a Stoccolma.
+f-ursakta-kan-ni-saga-mig;Scusi, mi sa dire dov'è la stazione?;Ursäkta, kan ni säga mig var stationen ligger?
+f-vart-gar-du;Dove vai?
+f-kom-hit;Vieni qui!
+f-titta;Guarda!
+f-jag-vill-sova;Voglio dormire.
+f-jag-minns-inte;Non mi ricordo.
+f-jag-har-glomt;L'ho dimenticato.;Jag har glömt det.
+f-jag-alskar-dig;Ti amo.
+
+# --- lokalt: verb och uttryck utan rak svensk motsvarighet ---
++;stare;att må, befinna sig, stanna (Come stai?, Sto bene.);1;v
++;abitare;att bo;1;v
++;mi dispiace;jag är ledsen, jag beklagar, tyvärr;1;f
++;avere bisogno di;att behöva (ho bisogno di aiuto);1;f
++;avere voglia di;att ha lust med, vara sugen på;2;f
++;secondo me;enligt mig, jag tycker;2;f
++;andare via;att gå sin väg, ge sig av;2;f
++;Dimmi.;Ja, vad är det? (ordagrant: säg mig, svaret när någon vill en något);2;f
++;Ce la faccio.;Jag klarar det. (av farcela: att klara, orka);3;f
++;Figurati!;Äsch, ingen orsak!, Det var så lite! (artigt: Si figuri!);3;f

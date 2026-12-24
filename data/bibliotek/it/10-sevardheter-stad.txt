@@ -1,0 +1,101 @@
+# Italienska till master/10-sevardheter-stad.txt
+
+# --- i staden ---
+stad;la città
+centrum;il centro
+gata;la via;gata (i adresser: Via Roma)
+torg;la piazza
+aveny;il viale;aveny, bred gata med träd
+grand;il vicolo
+stadsdel;il quartiere
+adress;l'indirizzo (m)
+karta;la cartina;karta (över en stad, också: la mappa)
+byggnad;l'edificio (m)
+park;il parco
+bank;la banca
+bankomat;il bancomat;bankomat (också: bankkort)
+post;la posta;post, postkontor (också: l'ufficio postale)
+bibliotek;la biblioteca
+gathorn;l'angolo (m);hörn, gathörn
+by;il paesino;by, liten ort
+huvudstad;la capitale
+invanare;l'abitante (m)
+manniska;la persona
+manniskor;la gente {tanta gente};människor, folk (böjs i singular: la gente è simpatica)
+
+# --- sevärdheter ---
+sevardhet;l'attrazione turistica (f);sevärdhet, turistattraktion
+museum;il museo
+kyrka;la chiesa
+katedral;la cattedrale
+kloster;il monastero;kloster (inne i städer oftast: il convento)
+slott;il castello
+fastning;la fortezza
+palats;il palazzo;palats (också: större hus, hyreshus)
+monument;il monumento;monument, minnesmärke
+torn;la torre
+teater;il teatro
+utstallning;la mostra
+galleri;la galleria;galleri (också: tunnel, täckt passage med butiker)
+tavla;il quadro
+konst;l'arte (f)
+historia;la storia;historia (också: berättelse)
+kultur;la cultura
+arkitektur;l'architettura (f)
+arhundrade;il secolo
+krig;la guerra
+fred;la pace {in pace}
+gamla-stan;il centro storico;gamla stan, den historiska stadskärnan
+guidad-tur;la visita guidata;guidad tur, visning
+guide;la guida;guide (person och guidebok, alltid la)
+intradesbiljett;il biglietto d'ingresso
+fritt-intrade;ingresso gratuito;fritt inträde (på skylt också: ingresso libero)
+oppettider;l'orario di apertura (m)
+stangt;-
+oppet;-
+foto;la foto
+fotografera;fare una foto {faccio una foto · ho fatto una foto};att fotografera, ta en bild
+souvenir;il souvenir
+vykort;la cartolina
+fontan;la fontana
+kyrkogard;il cimitero
+utsiktsplats;il belvedere;utsiktsplats (också: il punto panoramico)
+besoka;visitare
+promenera;passeggiare
+promenad;la passeggiata
+
+# --- väderstreck ---
+norr;il nord {a nord di Roma}
+soder;il sud {a sud di Roma}
+oster;l'est (m) {a est di Roma}
+vaster;l'ovest (m) {a ovest di Roma}
+
+# --- fraser ---
+f-var-ligger;Scusi, dov'è la Fontana di Trevi?;Ursäkta, var ligger Fontana di Trevi?
+f-hur-kommer-jag-till-centrum;Come faccio ad andare in centro?
+f-jag-letar-efter;Sto cercando via Garibaldi.;Jag letar efter Via Garibaldi.
+f-tva-biljetter-tack;Due biglietti, per favore.
+f-kan-ni-visa-pa-kartan;Me lo può mostrare sulla cartina?
+f-svang-till-hoger;Giri a destra.
+f-ga-rakt-fram;Vada sempre dritto.
+f-nar-oppnar-museet;A che ora apre il museo?
+f-nar-stanger-ni;A che ora chiudete?
+f-far-man-fotografera-har;Si possono fare foto qui?
+f-kan-ni-ta-en-bild;Ci può fare una foto?
+f-vad-ar-vart-att-se;Che cosa c'è da vedere qui?
+f-det-ligger-runt-hornet;È dietro l'angolo.
+f-finns-det-en-guidad-tur;C'è una visita guidata in inglese?
+f-vad-ar-det-dar-for;Che edificio è quello?
+f-finns-det-studentrabatt;C'è uno sconto per studenti?
+
+# --- lokalt: italienska städer ---
++;il duomo;domkyrka, stadens huvudkyrka;1;s
++;il borgo;liten gammal stad eller by, ofta medeltida och på en höjd;2;s
++;il campanile;klocktorn (står ofta fritt bredvid kyrkan);2;s
++;le rovine;ruiner;2;s
++;fare due passi {faccio due passi · ho fatto due passi};att ta en liten promenad;2;f
++;il municipio;stadshus, kommunhus;3;s
++;la basilica;basilika (stor och viktig kyrka);3;s
++;l'affresco (m);fresk, väggmålning;3;s
++;gli scavi;utgrävningar (till exempel i Pompeji);3;s
++;il Rinascimento;renässansen;3;s

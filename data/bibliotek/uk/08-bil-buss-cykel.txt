@@ -57,7 +57,7 @@ taxi;таксі
 hallplats;зупинка
 busstation;автовокзал
 linje;маршрут
-resa;проїзд
+resa;проїзд;resa, färd (i lokaltrafik: betala resan)
 kontrollant;контролер
 nasta-hallplats;наступна зупинка
 andhallplats;кінцева зупинка
@@ -74,7 +74,7 @@ overgangsstalle;пішохідний перехід
 gangtunnel;підземний перехід
 trottoar;тротуар
 till-fots;пішки
-ga-over;переходити
+ga-over;переходити;att gå över (gatan), gå vidare till
 
 # --- fraser ---
 f-var-ar-busshallplatsen;Де автобусна зупинка?

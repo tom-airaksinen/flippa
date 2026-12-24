@@ -10,7 +10,7 @@
 # --- boka och checka in ---
 hotell;готель
 vandrarhem;хостел
-rum;номер
+rum;номер;rum (på hotell, också: nummer)
 enkelrum;одномісний номер
 dubbelrum;двомісний номер
 reception;рецепція
@@ -47,11 +47,11 @@ luftkonditionering;кондиціонер
 uppvarmning;опалення
 balkong;балкон
 utsikt;вид
-ljus;світло
+ljus;світло;ljus, belysning (också: elström i vardagstal)
 wifi;вай-фай
 losenord;пароль
 eluttag;розетка
-laddare;зарядка
+laddare;зарядка;laddare (vardagligt)
 kassaskap;сейф
 stadning;прибирання
 stada;прибирати

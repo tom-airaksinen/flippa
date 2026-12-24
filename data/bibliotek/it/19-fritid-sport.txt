@@ -1,0 +1,91 @@
+# Italienska till master/19-fritid-sport.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- fritid ---
+fritid;il tempo libero
+hobby;l'hobby (m)
+vila;il riposo
+fest;-
+traff;l'appuntamento (m)
+inbjudan;l'invito (m)
+klubb;il club
+samla;raccogliere
+traffas;vedersi {ci vediamo · ci siamo visti};att ses, träffas
+
+# --- sport ---
+sport;lo sport
+spel;il gioco
+spela;giocare
+boll;la palla
+fotboll;il calcio
+basket;il basket
+volleyboll;la pallavolo
+tennis;il tennis
+ishockey;l'hockey su ghiaccio (m)
+simning;il nuoto
+lopning;la corsa {una corsa, due corse}
+springa;andare a correre {vado a correre, andiamo a correre · sono andato a correre};att springa, jogga (som motion)
+skidor;gli sci
+skridskor;i pattini
+gym;la palestra
+traning;l'allenamento (m)
+trana;allenarsi
+lag;la squadra
+spelare;il giocatore
+match;la partita
+seger;la vittoria
+vinna;vincere
+forlora;-
+supporter;il tifoso
+stadion;lo stadio
+schack;gli scacchi
+spelkort;le carte
+yoga;lo yoga
+fiske;-
+
+# --- musik, film och böcker ---
+musik;la musica
+sang;la canzone
+sjunga;cantare
+dans;il ballo
+dansa;ballare
+gitarr;la chitarra
+konsert;il concerto
+bio;il cinema
+film;il film
+tv-serie;la serie tv
+bok;il libro
+tidning;il giornale
+tidskrift;la rivista
+rita;disegnare;att rita
+
+# --- fraser ---
+f-vad-gor-du-pa-fritiden;Che cosa fai nel tempo libero?
+f-jag-tycker-om-att-lasa;Mi piace leggere.
+f-vi-gar-pa-bio;Andiamo al cinema!
+f-garna;Sì, volentieri!;Ja, gärna!
+f-tyvarr-jag-kan-inte;Mi dispiace, non posso.
+f-haller-du-pa-med-nagon;Fai qualche sport?
+f-jag-spelar-fotboll;Gioco a calcio.
+f-jag-spelar-gitarr;Suono la chitarra.
+f-vill-du-folja-med-mig;Vuoi venire con me?
+f-vilken-musik-lyssnar-du-pa;Che musica ascolti?
+f-jag-gillar-den-har-filmen;Mi piace questo film.
+f-ska-vi-ses-klockan-sju;Ci vediamo alle sette?
+f-det-var-jattekul;È stato molto divertente.
+f-vad-star-det;Quanto stanno?
+f-vem-vann;Chi ha vinto?
+f-vilket-lag-haller-du-pa;Per che squadra tifi?
+
+# --- lokalt: fritid i Italien ---
++;suonare {avere};att spela (ett instrument);1;v
++;tifare;att heja på, hålla på (ett lag);2;v
++;Forza!;Heja!, Kom igen!;1;f
++;la Serie A;högsta fotbollsligan;2;f
++;la Nazionale;landslaget;2;s
++;il calcetto;femmannafotboll (med kompisar efter jobbet);3;s
++;il ciclismo;cykelsport;3;s
++;le bocce;boule (det italienska klotspelet);3;s
++;la briscola;klassiskt italienskt kortspel;3;s
++;la sagra;byfest kring en lokal råvara eller rätt;2;s

@@ -1,0 +1,92 @@
+# Spanska till master/19-fritid-sport.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+# forlora: perder står i lektion 04 (tappa bort, förlora)
+
+# --- fritid ---
+fritid;el tiempo libre
+hobby;la afición;hobby, intresse
+vila;el descanso
+fest;la fiesta
+traff;la cita;träff, avtalat möte (också: dejt, läkartid)
+inbjudan;la invitación
+klubb;el club
+samla;coleccionar;att samla (på något)
+traffas;quedar;att träffas, stämma träff (quedamos a las siete = vi ses klockan sju)
+
+# --- sport ---
+sport;el deporte
+spel;el juego;spel, lek
+spela;jugar
+boll;la pelota
+fotboll;el fútbol
+basket;el baloncesto
+volleyboll;el voleibol
+tennis;el tenis
+ishockey;el hockey sobre hielo
+simning;la natación
+lopning;la carrera {una carrera, dos carreras};löpning, lopp
+springa;salir a correr;att springa, jogga (som motion)
+skidor;los esquís
+skridskor;los patines;skridskor, rullskridskor
+gym;el gimnasio
+traning;el entrenamiento
+trana;entrenar
+lag;el equipo
+spelare;el jugador
+match;el partido
+seger;la victoria
+vinna;ganar;att vinna (också: tjäna pengar)
+forlora;-
+supporter;el aficionado;supporter, fan
+stadion;el estadio
+schack;el ajedrez
+spelkort;las cartas
+yoga;el yoga
+fiske;la pesca
+
+# --- musik, film och böcker ---
+musik;la música
+sang;la canción
+sjunga;cantar
+dans;el baile
+dansa;bailar
+gitarr;la guitarra
+konsert;el concierto
+bio;el cine
+film;la película
+tv-serie;la serie
+bok;el libro
+tidning;el periódico
+tidskrift;la revista
+rita;dibujar;att rita, teckna
+
+# --- fraser ---
+f-vad-gor-du-pa-fritiden;¿Qué haces en tu tiempo libre?
+f-jag-tycker-om-att-lasa;Me gusta leer.
+f-vi-gar-pa-bio;¡Vamos al cine!
+f-garna;¡Me apunto!;Gärna, jag är med!
+f-tyvarr-jag-kan-inte;Lo siento, no puedo.
+f-haller-du-pa-med-nagon;¿Haces algún deporte?
+f-jag-spelar-fotboll;Juego al fútbol.
+f-jag-spelar-gitarr;Toco la guitarra.
+f-vill-du-folja-med-mig;¿Te vienes conmigo?
+f-vilken-musik-lyssnar-du-pa;¿Qué música escuchas?
+f-jag-gillar-den-har-filmen;Me gusta esta película.
+f-ska-vi-ses-klockan-sju;¿Quedamos a las siete?
+f-det-var-jattekul;Me lo he pasado genial.;Det var jättekul. (ordagrant: jag hade jättekul)
+f-vad-star-det;¿Cómo van?
+f-vem-vann;¿Quién ha ganado?
+f-vilket-lag-haller-du-pa;¿De qué equipo eres?
+
+# --- lokalt ---
++;tocar;att spela (ett instrument), också: att röra vid;2;v
++;pintar;att måla;3;v
++;el balón;boll (stor: fotboll, basketboll);2;s
++;el gol;mål (i fotboll);2;s
++;el empate;oavgjort;3;s
++;el pádel;padel (Spaniens stora motionssport);3;s
++;el flamenco;flamenco (sång, gitarr och dans från Andalusien);2;s
++;la feria;stadsfest med tivoli och dans (mest känd: Feria de Abril i Sevilla);3;s
++;ir de copas;att gå ut och ta ett glas;3;f
++;dar una vuelta;att ta en sväng, gå en runda;2;f

@@ -1,0 +1,88 @@
+# Franska till master/09-hotell.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- boka och checka in ---
+hotell;l'hôtel (m)
+vandrarhem;l'auberge de jeunesse (f)
+rum;la chambre;rum (på hotell), sovrum
+enkelrum;la chambre simple
+dubbelrum;la chambre double
+reception;la réception
+receptionist;le réceptionniste;receptionist
+nyckel;la clé
+vaning;l'étage (m)
+hiss;l'ascenseur (m)
+trappa;l'escalier (m)
+korridor;le couloir
+incheckning;-
+utcheckning;-
+dygn;la nuitée;hotellnatt, övernattning (så räknas priset)
+overnatta;passer la nuit
+pris-per-natt;le prix par nuit
+frukost;le petit-déjeuner
+betalning;le paiement
+deposition;la caution
+
+# --- i rummet ---
+sang;le lit
+dubbelsang;le lit double
+kudde;l'oreiller (m)
+tacke;la couverture;filt, täcke
+lakan;le drap
+handduk;la serviette;handduk (också: servett)
+dusch;la douche
+toalett;les toilettes (f pl.)
+toalettpapper;le papier toilette
+tval;le savon
+schampo;le shampooing
+hartork;le sèche-cheveux
+varmvatten;l'eau chaude (f)
+luftkonditionering;la climatisation;luftkonditionering (i tal: la clim)
+uppvarmning;le chauffage
+balkong;le balcon
+utsikt;la vue
+ljus;la lumière
+wifi;le wifi
+losenord;le mot de passe
+eluttag;la prise;eluttag (också: stickkontakt)
+laddare;le chargeur
+kassaskap;le coffre-fort
+stadning;le ménage
+stada;nettoyer;att städa, göra rent
+ovasen;le bruit
+bagageforvaring;la consigne
+tvattinrattning;la laverie;tvättinrättning, tvättomat
+pool;la piscine
+
+# --- fraser ---
+f-jag-har-bokat-ett-rum;J'ai réservé une chambre.
+f-har-ni-lediga-rum;Vous avez des chambres libres?
+f-for-tva-natter;Pour deux nuits.
+f-hur-mycket-kostar-rummet-per;Combien coûte la chambre par nuit?
+f-ingar-frukost;Le petit-déjeuner est compris?
+f-vad-ar-losenordet-till-wifi;Quel est le mot de passe du wifi?
+f-nar-ar-det-frukost;Le petit-déjeuner est à quelle heure?
+f-nar-ska-man-checka-ut;Il faut libérer la chambre à quelle heure?
+f-jag-checkar-ut-idag;Je pars aujourd'hui.
+f-kan-jag-fa-nyckeln;Je peux avoir la clé, s'il vous plaît?
+f-kan-jag-lamna-bagaget-har;Je peux laisser mes bagages ici?
+f-pa-vilken-vaning;À quel étage?
+f-fungerar-inte;La climatisation ne marche pas.;Luftkonditioneringen fungerar inte.
+f-det-finns-inget-varmvatten;Il n'y a pas d'eau chaude.
+f-kan-jag-fa-en-handduk;Je peux avoir une autre serviette?
+f-kan-jag-byta-rum;Je peux changer de chambre?
+f-det-ar-mycket-ovasen-i;Il y a beaucoup de bruit dans la chambre.
+f-vack-mig-klockan-sju-tack;Vous pouvez me réveiller à sept heures, s'il vous plaît?
+
+# --- lokalt: franska boendeformer och sådant man möter på hotellet ---
++;la chambre d'hôtes;rum med frukost hemma hos någon (franskt bed and breakfast);2;f
++;le gîte;stuga eller lägenhet att hyra på landet;2;s
++;le traversin;lång rullkudde (ligger ofta i franska hotellsängar);3;s
++;le rez-de-chaussée;bottenvåning (le premier étage ligger en trappa upp);1;s
++;la demi-pension;halvpension (frukost och middag ingår);3;s
++;la taxe de séjour;turistskatt per natt (läggs på rumspriset);2;f
++;complet;fullbelagt (på skylt);2;o
++;la couette;duntäcke;2;s
++;le volet;fönsterlucka (finns på de flesta franska fönster);3;s
++;Ne pas déranger;Stör ej (skylt på dörren);3;f

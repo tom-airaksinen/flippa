@@ -1,0 +1,112 @@
+# Spanska till master/12-restaurang.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- på restaurangen ---
+restaurang;el restaurante
+kafe;la cafetería
+bar;el bar
+lunchrestaurang;el comedor;matsal
+bord;la mesa;bord
+meny;la carta;meny, matsedel
+servitor;el camarero
+servitris;la camarera
+kock;el cocinero
+bestalla;-
+bestallning;el pedido
+nota;la cuenta
+dricks;la propina
+kontanter;el efectivo
+betalkort;la tarjeta;kort (betalkort)
+vaxel;el cambio;växel (pengar tillbaka), växling
+portion;la ración;portion (på bar: stor tallrik att dela)
+lunch;el almuerzo;lunch (i vardagen säger man oftast la comida)
+middag;la cena
+ata-frukost;desayunar
+ata-lunch;almorzar
+ata-middag;cenar
+
+# --- rätter och tillagning ---
+ratt;el plato;rätt, maträtt (också: tallrik)
+forratt;el entrante;förrätt
+varmratt;el plato principal
+efterratt;el postre
+soppa;la sopa
+sallad;la ensalada
+stekt;frito;stekt, friterad
+kokt;cocido
+ugnsbakad;al horno
+grillad;a la plancha;grillad (på stekhäll)
+ra;crudo
+farsk;fresco
+
+# --- smak ---
+smak;el sabor
+god;rico;god, välsmakande (också: rik)
+salt;salado
+sot;dulce
+sur;agrio
+bitter;amargo
+stark;picante;stark (kryddstark)
+hungrig;tener hambre;att vara hungrig
+matt;estar lleno;att vara mätt
+vegetarisk;vegetariano
+allergi;la alergia
+
+# --- på bordet ---
+tallrik;-
+gaffel;el tenedor
+kniv;el cuchillo
+sked;la cuchara
+glas;el vaso
+kopp;la taza
+vinglas;la copa;vinglas, glas på fot
+flaska;la botella
+servett;la servilleta
+
+# --- fraser ---
+f-ett-bord-for-tva-tack;Una mesa para cuatro, por favor.;Ett bord för fyra, tack.
+f-kan-jag-fa-menyn;¿Me trae la carta?
+f-jag-tar;Para mí, la paella.;Jag tar paellan.
+f-notan-tack;La cuenta, por favor.
+f-kan-jag-betala-med-kort;¿Puedo pagar con tarjeta?
+f-smaklig-maltid;¡Buen provecho!
+f-det-var-jattegott;Estaba muy rico.
+f-vad-rekommenderar-ni;¿Qué me recomienda?
+f-ar-det-ledigt-har;¿Está libre esta mesa?;Är det här bordet ledigt?
+f-jag-ar-vegetarian;Soy vegetariano.;Jag är vegetarian. (en kvinna säger vegetariana)
+f-jag-ar-allergisk-mot;Soy alérgico a los frutos secos.;Jag är allergisk mot nötter. (en kvinna säger alérgica)
+f-utan-kott-tack;Sin carne, por favor.
+f-en-ol-till-tack;Otra cerveza, por favor.
+f-ata-har-eller-ta-med;¿Para tomar aquí o para llevar?
+f-jag-tar-med-det;Para llevar.;Jag tar med det. (ordagrant: för att ta med)
+f-vi-vill-betala-var-for;Pagamos por separado.;Vi betalar var för sig.
+f-det-har-har-jag-inte;Yo no he pedido esto.
+f-behall-vaxeln;Quédese con el cambio.
+f-har-ni-en-meny-pa;¿Tienen la carta en inglés?
+
+# --- ur det gamla paketet ---
++;la terraza;uteservering;2;s
++;la pastelería;konditori (kaffe och bakverk);3;s
++;la tapa;tapa, smårätt till drycken;1;s
++;la caña;liten fatöl (ett glas, ca 20 cl);2;s
++;el gazpacho;kall tomatsoppa;1;s
++;la tortilla de patatas;potatisomelett;1;s
++;la paella;paella (risrätt);2;s
++;los churros;churros (friterade degstänger, doppas i choklad);2;s
++;el flan;karamellpudding;2;s
++;recomendar;att rekommendera;2;v
++;servir;att servera;3;v
++;Tenemos una reserva.;Vi har en bokning.;1;f
++;¿Desea algo más?;Önskas det något mer? (det servitören frågar);2;f
+
+# --- lokalt ---
++;el menú del día;dagens lunch (flera rätter till fast pris);1;f
++;el primer plato;första rätten (i en meny med två rätter);2;f
++;el pincho;liten tapa på en brödbit;2;s
++;ir de tapas;att gå tapasrunda (från bar till bar);2;f
++;la sobremesa;pratstunden vid bordet efter maten;3;s
++;¡Que aproveche!;Smaklig måltid! (vardagligt, också till andra gäster);2;f
++;¿Nos cobra, por favor?;Kan vi få betala?;2;f
++;a la parrilla;grillad (på galler);3;f
++;la vuelta;växel (vardagligt: pengarna man får tillbaka);3;s

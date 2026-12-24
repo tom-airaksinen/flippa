@@ -1,0 +1,107 @@
+# Spanska (Spanien) till master/06-smaprat-nodlage.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- småprat ---
+van;el amigo
+vaninna;la amiga
+bekant;el conocido
+gast;el invitado
+turist;el turista
+utlanning;el extranjero
+land;el país
+alder;la edad
+problem;el problema
+sak;la cosa
+f-sanning;la verdad
+skamt;la broma
+nyhet;la noticia
+glad;contento;glad, nöjd
+lycklig;feliz
+ledsen;triste
+arg;enfadado;arg
+trott;cansado
+nojd;satisfecho;nöjd, belåten
+gift;casado
+saker;-
+skamta;bromear
+halsa;saludar;att hälsa
+
+# --- nödläge ---
+hjalp;la ayuda
+polis;la policía
+polis-2;el policía
+ambulans;la ambulancia
+brandman;el bombero
+brand;el incendio
+olycka;el accidente
+trafikolycka;el accidente de tráfico;trafikolycka
+fara;el peligro
+tjuv;el ladrón
+stold;el robo
+stjala;robar
+planbok;la cartera
+telefon;el teléfono
+dokument;el documento
+ambassad;la embajada
+konsulat;el consulado
+forsakring;el seguro
+nodutgang;la salida de emergencia
+forbjudet;prohibido
+trasig;roto
+ga-sonder;romperse {se rompe · se rompió · roto}
+forsvinna;desaparecer
+
+# --- fraser: småprat ---
+f-jag-ar-har-pa-semester;Estoy de vacaciones.;Jag är på semester.
+f-jag-ar-turist;Soy turista.
+f-jag-trivs-valdigt-bra-har;Estoy muy a gusto aquí.
+f-ha-en-bra-dag;¡Que tenga un buen día!;Ha en bra dag! (till någon man niar)
+f-inga-problem;No hay problema.
+f-hur-gammal-ar-du;¿Cuántos años tienes?
+f-jag-ar-ar;Tengo cuarenta años.;Jag är fyrtio år.
+f-vad-jobbar-du-med;¿A qué te dedicas?
+f-ar-du-har-for-forsta;¿Es tu primera vez aquí?
+f-tycker-du-om;¿Te gusta España?;Tycker du om Spanien?
+f-tack-detsamma;¡Igualmente!
+f-vad-synd;¡Qué pena!
+f-jag-ar-trott;Estoy cansado.;Jag är trött. (en kvinna säger cansada)
+f-jag-haller-med;Estoy de acuerdo.
+f-det-spelar-ingen-roll;Da igual.
+f-det-var-trevligt-att-prata;Ha sido un placer hablar contigo.;Det var trevligt att prata med dig.
+
+# --- fraser: nödläge ---
+f-hjalp;¡Socorro!
+f-jag-behover-hjalp;Necesito ayuda.
+f-ring-polisen;¡Llame a la policía!
+f-ring-efter-ambulans;¡Llame a una ambulancia!
+f-jag-behover-en-lakare;Necesito un médico.
+f-jag-har-gatt-vilse;Me he perdido.
+f-jag-har-tappat-mitt-pass;He perdido el pasaporte.
+f-se-upp-forsiktigt;¡Cuidado!
+f-min-planbok-har-blivit-stulen;Me han robado la cartera.
+f-var-ligger-narmaste-sjukhus;¿Dónde está el hospital más cercano?
+f-vad-har-hant;¿Qué ha pasado?
+f-allt-ar-i-sin-ordning;Todo está en orden.
+f-det-ar-brattom;Es urgente.
+f-lamna-mig-i-fred;¡Déjeme en paz!
+f-far-jag-lana-er-telefon;¿Puedo usar su teléfono?
+
+# --- lokalt: nödnummer, polis och det man hör i vardagen ---
++;Llame al 112.;Ring 112. (nödnumret i hela Spanien, uttalas uno uno dos);1;f
++;la comisaría;polisstation;1;s
++;la denuncia;polisanmälan (behövs för försäkringen);2;s
++;Quiero poner una denuncia.;Jag vill göra en polisanmälan.;2;f
++;la Guardia Civil;Guardia Civil (polisen på landsbygden och längs vägarna);3;s
++;el carterista;ficktjuv (vanlig i turistkvarter och tunnelbana);2;s
++;el móvil;mobil, mobiltelefon;1;s
++;¡Fuego!;Det brinner!, Eld!;2;f
++;¡Felicidades!;Grattis!;2;f
++;¡Hombre!;Men hallå!, Nämen! (glad överraskning, sägs till alla);3;f
+# ur det gamla paketet
++;la emergencia;nödfall, akutfall;1;s
++;Es una emergencia.;Det är ett nödfall.;2;f
++;Me han robado.;Jag har blivit bestulen.;2;f
++;¿Dónde vive usted?;Var bor ni?;2;f
++;Me gusta España.;Jag gillar Spanien.;2;f
++;¡Salud!;Skål!;1;f

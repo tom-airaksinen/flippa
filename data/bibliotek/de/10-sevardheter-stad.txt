@@ -1,0 +1,103 @@
+# Tyska till master/10-sevardheter-stad.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- i staden ---
+stad;die Stadt
+centrum;das Zentrum
+gata;die Straße;gata, väg
+torg;der Platz;torg, plats
+aveny;die Allee;allé, aveny
+grand;die Gasse
+stadsdel;der Stadtteil
+adress;die Adresse
+karta;die Karte;karta (också: kort, biljett)
+byggnad;das Gebäude
+park;der Park
+bank;die Bank {die Bank, die Banken}
+bankomat;der Geldautomat
+post;die Post
+bibliotek;die Bibliothek
+gathorn;die Ecke;hörn, gathörn
+by;das Dorf
+huvudstad;die Hauptstadt
+invanare;der Einwohner
+manniska;der Mensch
+manniskor;die Leute (pl.)
+
+# --- sevärdheter ---
+sevardhet;die Sehenswürdigkeit;sevärdhet
+museum;das Museum
+kyrka;die Kirche
+katedral;der Dom
+kloster;das Kloster
+slott;das Schloss;slott (också: lås)
+fastning;die Festung
+palats;der Palast
+monument;das Denkmal {das Denkmal, die Denkmäler};monument, minnesmärke
+torn;der Turm
+teater;das Theater
+utstallning;die Ausstellung
+galleri;die Galerie
+tavla;das Gemälde;målning, tavla
+konst;die Kunst
+historia;die Geschichte
+kultur;die Kultur
+arkitektur;die Architektur
+arhundrade;das Jahrhundert
+krig;der Krieg
+fred;der Frieden
+gamla-stan;die Altstadt
+guidad-tur;die Führung;guidad tur, visning
+guide;der Stadtführer;guide (i en stad)
+intradesbiljett;die Eintrittskarte
+fritt-intrade;Eintritt frei
+oppettider;die Öffnungszeiten (pl.)
+stangt;Heute geschlossen;Stängt idag (på skylt)
+oppet;geöffnet
+foto;das Foto
+fotografera;fotografieren
+souvenir;das Souvenir
+vykort;die Postkarte
+fontan;der Brunnen;fontän, brunn
+kyrkogard;der Friedhof
+utsiktsplats;der Aussichtspunkt
+besoka;besuchen
+promenera;spazieren gehen
+promenad;der Spaziergang
+
+# --- väderstreck ---
+norr;der Norden
+soder;der Süden
+oster;der Osten
+vaster;der Westen
+
+# --- fraser ---
+f-var-ligger;Wo ist das Brandenburger Tor?;Var ligger Brandenburger Tor?
+f-hur-kommer-jag-till-centrum;Wie komme ich ins Zentrum?
+f-jag-letar-efter;Ich suche den Kölner Dom.;Jag letar efter Kölnerdomen.
+f-tva-biljetter-tack;Zwei Karten, bitte.
+f-kan-ni-visa-pa-kartan;Können Sie mir das auf der Karte zeigen?
+f-svang-till-hoger;Biegen Sie rechts ab.
+f-ga-rakt-fram;Gehen Sie geradeaus.
+f-nar-oppnar-museet;Wann öffnet das Museum?
+f-nar-stanger-ni;Wann schließen Sie?
+f-far-man-fotografera-har;Darf man hier fotografieren?
+f-kan-ni-ta-en-bild;Können Sie ein Foto von uns machen?
+f-vad-ar-vart-att-se;Was gibt es hier zu sehen?
+f-det-ligger-runt-hornet;Das ist gleich um die Ecke.
+f-finns-det-en-guidad-tur;Gibt es eine Führung auf Englisch?
+f-vad-ar-det-dar-for;Was ist das für ein Gebäude?
+f-finns-det-studentrabatt;Gibt es eine Ermäßigung für Studenten?
+
+# --- lokalt: det man ser i en tysk stad, ord ur historien ---
++;die Innenstadt;innerstad, centrum;1;s
++;das Rathaus;rådhus (ofta stadens finaste byggnad, vid torget);2;s
++;der Marktplatz;salutorg, stortorget;2;s
++;die Fußgängerzone;gågata, bilfritt centrum;2;s
++;die Burg;borg (medeltida);2;s
++;der Weihnachtsmarkt;julmarknad;2;s
++;die Ermäßigung;rabatt (för studenter, barn, pensionärer);2;s
++;das Fachwerkhaus;korsvirkeshus;3;s
++;die Berliner Mauer;Berlinmuren;3;f
++;die Wiedervereinigung {die Wiedervereinigung, kein Plural};återföreningen (Öst- och Västtyskland 1990);3;s

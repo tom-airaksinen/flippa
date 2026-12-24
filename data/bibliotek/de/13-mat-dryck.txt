@@ -1,0 +1,120 @@
+# Tyska till master/13-mat-dryck.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- baslivsmedel ---
+mat;das Essen
+livsmedel;die Lebensmittel (pl.)
+brod;das Brot
+smor;die Butter
+matolja;das Öl;olja, matolja
+ost;der Käse
+mjolk;die Milch {die Milch, kein Plural}
+agg;das Ei
+graddfil;die saure Sahne;gräddfil
+yoghurt;der Joghurt
+ris;der Reis {der Reis, kein Plural}
+pasta;die Nudeln (pl.);pasta, nudlar
+grot;der Brei;gröt, mos
+mjol;das Mehl {das Mehl, kein Plural}
+socker;der Zucker {der Zucker, kein Plural}
+salt;das Salz {das Salz, kein Plural}
+peppar;der Pfeffer {der Pfeffer, kein Plural}
+honung;der Honig {der Honig, kein Plural}
+sylt;die Marmelade;sylt, marmelad
+sas;die Soße
+smorgas;das belegte Brot;smörgås (med pålägg)
+bit;das Stück
+
+# --- kött och fisk ---
+kott;das Fleisch
+kyckling;das Hähnchen;kyckling
+flaskkott;das Schweinefleisch
+notkott;das Rindfleisch
+fisk;der Fisch
+korv;die Wurst;korv (också: charkpålägg)
+varmkorv;das Würstchen
+skinka;der Schinken
+
+# --- grönsaker ---
+gronsaker;das Gemüse
+potatis;die Kartoffel
+tomat;die Tomate
+gurka;die Gurke
+lok;die Zwiebel
+vitlok;der Knoblauch
+morot;die Möhre;morot (i söder: die Karotte)
+kal;der Kohl {der Kohl, kein Plural}
+rodbeta;die Rote Bete {die Rote Bete, die Roten Beten}
+svamp;der Pilz
+bonor;die Bohne;böna
+majs;der Mais
+pumpa;der Kürbis
+
+# --- frukt och bär ---
+frukt;das Obst
+apple;der Apfel
+paron;die Birne
+banan;die Banane
+apelsin;die Orange
+citron;die Zitrone
+vindruvor;die Weintraube;vindruva
+jordgubbar;die Erdbeere;jordgubbe
+korsbar;die Kirsche
+hallon;die Himbeere
+plommon;die Pflaume
+vattenmelon;die Wassermelone
+honungsmelon;die Honigmelone
+persika;der Pfirsich
+bar;die Beere
+not;die Nuss
+
+# --- dryck och sött ---
+dryck;das Getränk
+vatten;das Wasser
+mineralvatten;das Mineralwasser
+kolsyrat-vatten;Wasser mit Kohlensäure
+vatten-utan-kolsyra;stilles Wasser
+juice;der Saft
+te;der Tee
+kaffe;der Kaffee
+ol;das Bier
+vin;der Wein
+rodvin;der Rotwein
+vitt-vin;der Weißwein
+alkohol;der Alkohol {der Alkohol, kein Plural}
+is;der Eiswürfel {der Eiswürfel, die Eiswürfel};isbit, is (i drycken)
+glass;das Eis {das Eis, kein Plural};glass (också: is)
+tarta;die Torte
+bakelse;das Gebäck {das Gebäck, kein Plural};bakverk, bakelser
+choklad;die Schokolade
+godis;die Süßigkeiten (pl.);godis
+kakor;der Keks;kaka, småkaka
+bulle;das Brötchen;fralla, småfranska
+paj;der Kuchen;kaka, paj (mjuk kaka, Apfelkuchen är äppelpaj)
+pizza;die Pizza
+
+# --- fraser ---
+f-jag-ar-hungrig;Ich habe Hunger.
+f-jag-ar-torstig;Ich habe Durst.
+f-kaffe-med-mjolk-tack;Einen Kaffee mit Milch, bitte.
+f-ett-glas-vatten-tack;Ein Glas Wasser, bitte.
+f-te-utan-socker;Tee ohne Zucker.
+f-vad-ar-det-har-for;Was ist das denn?
+f-jag-ater-inte-kott;Ich esse kein Fleisch.
+f-ar-det-starkt;Ist das scharf?
+f-vill-du-ha-mer;Möchtest du noch etwas?
+f-tack-jag-ar-matt;Danke, ich bin satt.
+f-ett-halvt-kilo-tomater-tack;Ein halbes Kilo Tomaten, bitte.
+
+# --- lokalt ---
++;die Brezel;kringla (saltkringla);2;s
++;die Bratwurst;bratwurst (stekt eller grillad korv);2;s
++;das Sauerkraut;surkål;3;s
++;der Quark;kvarg;3;s
++;die Sahne;grädde;2;s
++;der Senf {der Senf, kein Plural};senap;3;s
++;der Spargel;sparris (säsong april till juni, en nationalrätt);3;s
++;die Apfelschorle;äppeljuice blandad med kolsyrat vatten;2;s
++;das Pfund;ett halvt kilo (så säger man på torget);3;s
++;Kaffee und Kuchen;eftermiddagsfika med kaffe och kaka;3;f

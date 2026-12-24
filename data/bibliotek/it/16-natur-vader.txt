@@ -1,0 +1,93 @@
+# Italienska till master/16-natur-vader.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- väder ---
+vader;il meteo;väder, väderrapport (annars il tempo, som också betyder tid)
+sol;il sole
+mane;la luna
+himmel;il cielo
+moln;la nuvola
+regn;la pioggia
+sno;la neve
+vind;il vento
+dimma;la nebbia
+askvader;il temporale
+aska;il tuono
+frost;il gelo
+hetta;il caldo;hetta, värme
+grad;il grado
+vaderprognos;le previsioni del tempo
+klimat;il clima
+luft;l'aria (f)
+solig;soleggiato
+molnig;nuvoloso
+regnig;piovoso
+fuktig;umido
+klar;sereno
+varmt;fa caldo;det är varmt
+kallt;fa freddo;det är kallt
+hett;fa molto caldo;det är hett, mycket varmt
+lysa;brillare
+blasa;soffiare
+frysa;gelare {gela · è gelato};att frysa (till is)
+
+# --- landskap ---
+natur;la natura
+berg;la montagna
+kulle;la collina
+skog;il bosco
+trad;l'albero (m)
+blomma;il fiore
+gras;l'erba (f)
+lov;la foglia
+aker;il campo
+flod;il fiume
+sjo;il lago
+vattenfall;la cascata
+grotta;la grotta
+dal;la valle
+stig;il sentiero
+jord;la terra
+sten;la pietra
+eld;il fuoco
+stjarna;la stella
+varld;il mondo
+vaxa;crescere {essere}
+
+# --- ute i naturen ---
+vandring;l'escursione (f)
+talt;la tenda;tält (också: gardin)
+sovsack;il sacco a pelo
+lagereld;il falò
+camping;il campeggio
+naturreservat;il parco nazionale;nationalpark, naturreservat
+
+# --- fraser ---
+f-vad-ar-det-for-vader;Che tempo fa oggi?
+f-det-ar-varmt-idag;Oggi fa caldo.
+f-det-ar-kallt-idag;Oggi fa freddo.
+f-det-regnar;Piove.
+f-det-snoar;Nevica.
+f-jag-fryser;Ho freddo.
+f-jag-ar-varm-jag-svettas;Ho caldo, sto sudando.
+f-solen-skiner;C'è il sole.
+f-hur-blir-vadret-i-morgon;Che tempo farà domani?
+f-hur-manga-grader-ar-det;Quanti gradi ci sono?
+f-minus-fem;Meno cinque.
+f-det-blaser-hart;C'è molto vento.
+f-det-blir-aska;Sta arrivando un temporale.
+f-sa-vackert;Che meraviglia!
+f-vadret-ar-underbart;Il tempo è stupendo.
+
+# --- lokalt: italienskt väder och landskap ---
++;piovere {piove · è piovuto};att regna;1;v
++;nevicare {nevica · è nevicato};att snöa;2;v
++;l'afa (f);tryckande, kvav hetta;2;s
++;lo scirocco;het sydvind från Sahara;3;s
++;le Alpi;Alperna;2;s
++;gli Appennini;Apenninerna (bergskedjan längs hela halvön);3;s
++;il vulcano;vulkan (Etna, Vesuvio, Stromboli);3;s
++;l'ulivo (m);olivträd;3;s
++;il cipresso;cypress (hör till det toskanska landskapet);3;s
++;il rifugio;fjällstuga (mat och sovplats för vandrare);3;s

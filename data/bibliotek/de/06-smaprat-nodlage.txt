@@ -1,0 +1,100 @@
+# Tyska till master/06-smaprat-nodlage.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- småprat ---
+van;der Freund;vän (också: pojkvän)
+vaninna;die Freundin {die Freundin, die Freundinnen};väninna (också: flickvän)
+bekant;der Bekannte, die Bekannte
+gast;der Gast
+turist;der Tourist
+utlanning;der Ausländer
+land;das Land
+alder;das Alter
+problem;das Problem
+sak;die Sache
+f-sanning;die Wahrheit
+skamt;der Witz
+nyhet;die Nachricht;nyhet, meddelande
+glad;froh
+lycklig;glücklich
+ledsen;traurig
+arg;böse
+trott;müde
+nojd;zufrieden
+gift;verheiratet
+saker;-
+skamta;scherzen
+halsa;grüßen;att hälsa
+
+# --- nödläge ---
+hjalp;die Hilfe
+polis;die Polizei {die Polizei, kein Plural}
+polis-2;der Polizist
+ambulans;der Krankenwagen
+brandman;der Feuerwehrmann
+brand;der Brand
+olycka;der Unfall
+trafikolycka;der Verkehrsunfall;trafikolycka
+fara;die Gefahr
+tjuv;der Dieb
+stold;der Diebstahl
+stjala;stehlen
+planbok;das Portemonnaie
+telefon;das Telefon
+dokument;das Dokument
+ambassad;die Botschaft
+konsulat;das Konsulat
+forsakring;die Versicherung
+nodutgang;der Notausgang
+forbjudet;verboten
+trasig;kaputt
+ga-sonder;kaputtgehen {sein}
+forsvinna;verschwinden
+
+# --- fraser: småprat ---
+f-jag-ar-har-pa-semester;Ich bin hier im Urlaub.
+f-jag-ar-turist;Ich bin Tourist.;Jag är turist. (en kvinna säger Touristin)
+f-jag-trivs-valdigt-bra-har;Mir gefällt es hier sehr gut.
+f-ha-en-bra-dag;Schönen Tag noch!
+f-inga-problem;Kein Problem.
+f-hur-gammal-ar-du;Wie alt bist du?
+f-jag-ar-ar;Ich bin dreißig Jahre alt.;Jag är trettio år.
+f-vad-jobbar-du-med;Was machst du beruflich?
+f-ar-du-har-for-forsta;Bist du zum ersten Mal hier?
+f-tycker-du-om;Gefällt dir Berlin?;Tycker du om Berlin?
+f-tack-detsamma;Danke, gleichfalls!
+f-vad-synd;Wie schade!
+f-jag-ar-trott;Ich bin müde.
+f-jag-haller-med;Das finde ich auch.
+f-det-spelar-ingen-roll;Das ist egal.
+f-det-var-trevligt-att-prata;Es war schön, mit dir zu reden.;Det var trevligt att prata med dig.
+
+# --- fraser: nödläge ---
+f-hjalp;Hilfe!
+f-jag-behover-hjalp;Ich brauche Hilfe.
+f-ring-polisen;Rufen Sie die Polizei!
+f-ring-efter-ambulans;Rufen Sie einen Krankenwagen!
+f-jag-behover-en-lakare;Ich brauche einen Arzt.
+f-jag-har-gatt-vilse;Ich habe mich verlaufen.
+f-jag-har-tappat-mitt-pass;Ich habe meinen Pass verloren.
+f-se-upp-forsiktigt;Vorsicht!
+f-min-planbok-har-blivit-stulen;Mein Portemonnaie wurde gestohlen.
+f-var-ligger-narmaste-sjukhus;Wo ist das nächste Krankenhaus?
+f-vad-har-hant;Was ist passiert?
+f-allt-ar-i-sin-ordning;Alles in Ordnung.
+f-det-ar-brattom;Es ist dringend.
+f-lamna-mig-i-fred;Lassen Sie mich in Ruhe!
+f-far-jag-lana-er-telefon;Darf ich Ihr Handy benutzen?
+
+# --- lokalt: nödnummer och det man möter i en kris ---
++;Notruf 112;nödnumret till ambulans och brandkår (gäller i hela EU);1;f
++;Polizei 110;polisens nödnummer;1;f
++;Achtung!;Se upp!, Varning! (också i högtalarutrop);1;f
++;das Handy;mobiltelefon;1;s
++;die Feuerwehr;brandkår;2;s
++;Feuer!;Det brinner!;2;f
++;der Notarzt;akutläkare (kommer med ambulansen);3;s
++;das Fundbüro;hittegodsavdelning;3;s
++;der Geldbeutel;plånbok (vanligt i södra Tyskland);3;s
++;gratulieren;att gratulera;3;v

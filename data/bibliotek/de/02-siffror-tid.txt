@@ -1,0 +1,149 @@
+# Tyska till master/02-siffror-tid.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- siffror ---
+noll;null
+ett;eins
+tva;zwei
+tre;drei
+fyra;vier
+fem;fünf
+sex;sechs
+sju;sieben
+atta;acht
+nio;neun
+tio;zehn
+elva;elf
+tolv;zwölf
+tretton;dreizehn
+fjorton;vierzehn
+femton;fünfzehn
+sexton;sechzehn
+sjutton;siebzehn
+arton;achtzehn
+nitton;neunzehn
+tjugo;zwanzig
+tjugoen;einundzwanzig
+trettio;dreißig
+fyrtio;vierzig
+femtio;fünfzig
+sextio;sechzig
+sjuttio;siebzig
+attio;achtzig
+nittio;neunzig
+hundra;hundert
+tvahundra;zweihundert
+femhundra;fünfhundert
+tusen;tausend
+miljon;die Million
+tal;die Zahl
+forsta;erste
+andra;zweite
+tredje;dritte
+sista;letzte
+nasta;nächste
+halft;die Hälfte
+en-och-en-halv;anderthalb
+
+# --- dagar ---
+dag;der Tag
+vecka;die Woche
+manad;der Monat
+ar;das Jahr
+mandag;der Montag
+tisdag;der Dienstag
+onsdag;der Mittwoch
+torsdag;der Donnerstag
+fredag;der Freitag
+lordag;der Samstag
+sondag;der Sonntag
+helg;das Wochenende;helg, veckoslut
+arbetsdag;der Werktag
+helgdag;der Feiertag;helgdag
+idag;heute
+i-morgon;morgen
+i-gar;gestern
+i-overmorgon;übermorgen
+i-forrgar;vorgestern
+nu;jetzt
+sedan;danach
+tidigt;früh
+sent;spät
+snart;bald
+alltid;immer
+aldrig;nie
+ofta;oft
+ibland;manchmal
+sallan;selten
+redan;schon
+annu;noch
+lange;lange
+varje-dag;jeden Tag
+
+# --- dygnet och klockan ---
+morgon;der Morgen
+kvall;der Abend
+natt;die Nacht
+klockan-tolv-pa-dagen;der Mittag
+pa-morgonen;am Morgen
+pa-dagen;tagsüber
+pa-kvallen;am Abend
+pa-natten;in der Nacht
+tid;die Zeit
+timme;die Stunde;timme (klockslag heter Uhr)
+minut;die Minute
+sekund;die Sekunde
+klocka;die Uhr
+kvart;das Viertel
+en-halvtimme;eine halbe Stunde
+
+# --- månader och årstider ---
+januari;der Januar {im Januar}
+februari;der Februar {im Februar}
+mars;der März {im März}
+april;der April {im April}
+maj;der Mai {im Mai}
+juni;der Juni {im Juni}
+juli;der Juli {im Juli}
+augusti;der August {im August}
+september;der September {im September}
+oktober;der Oktober {im Oktober}
+november;der November {im November}
+december;der Dezember {im Dezember}
+var;der Frühling
+sommar;der Sommer
+host;der Herbst
+vinter;der Winter
+datum;das Datum
+fodelsedag;der Geburtstag
+semester;der Urlaub
+lov;die Ferien (pl.);lov, skollov
+
+# --- fraser ---
+f-vad-ar-klockan;Wie spät ist es?
+f-klockan-ar-tre;Es ist drei Uhr.
+f-klockan-fem;Um fünf Uhr.
+f-halv-fyra;Halb vier.
+f-vilken-dag-ar-det-idag;Welcher Tag ist heute?
+f-idag-ar-det-mandag;Heute ist Montag.
+f-vilket-datum-ar-det-idag;Welches Datum haben wir heute?
+f-pa-mandag;Am Montag.
+f-om-en-timme;In einer Stunde.
+f-for-en-vecka-sedan;Vor einer Woche.
+f-hur-lange;Wie lange?
+nasta-vecka;nächste Woche
+i-ar;dieses Jahr
+forra-aret;letztes Jahr
+
+# --- lokalt: dygnets delar, klockslag i tal, helgdagar ---
++;heute Abend;i kväll;1;f
++;der Vormittag;förmiddag;2;s
++;der Nachmittag;eftermiddag;2;s
++;Viertel nach drei;kvart över tre;2;f
++;Viertel vor drei;kvart i tre;2;f
++;der Sonnabend;lördag (i norra och östra Tyskland);3;s
++;Weihnachten;jul;2;s
++;Ostern;påsk;3;s
++;Silvester;nyårsafton;3;s
++;der Tag der Deutschen Einheit;Tyska enhetens dag (nationaldagen, 3 oktober);3;f

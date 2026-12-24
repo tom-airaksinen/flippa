@@ -24,13 +24,13 @@ lycka-till;хай щастить
 # --- artighet ---
 tack;дякую
 tack-sa-mycket;дуже дякую
-varsagod;будь ласка
+varsagod;будь ласка;varsågod, snälla, tack (när man ber om något)
 ursakta;вибачте
 forlat;вибач
 ursakta-mig;перепрошую
 ingen-orsak;нема за що
 det-gor-inget;нічого страшного
-ja;так
+ja;так;ja (också: så, på det viset)
 nej;ні
 kanske;можливо
 bra;добре
@@ -52,10 +52,10 @@ f-sadar;Так собі.
 f-varifran-kommer-du;Звідки ти?
 f-jag-kommer-fran-sverige;Я зі Швеції.
 sverige;Швеція
-ukraina;Україна
+landet;Україна;Ukraina
 svensk;швед
-ukrainare;українець
-ukrainska;українська мова
+landsman;українець;ukrainare
+spraket;українська мова;ukrainska (språket)
 svenska;шведська мова
 engelska;англійська мова
 
@@ -64,19 +64,19 @@ jag;я
 du;ти
 han;він
 hon;вона
-det;воно
+det;воно;det, den (om neutrumord)
 vi;ми
-ni;ви
+ni;ви;ni (flera, eller artigt till en)
 de;вони
 det-har;це
 vem;хто
-f-vad;що
+f-vad;що;vad (också bisatsens att: jag vet att …)
 var;де
 vart;куди
 varifran;звідки
 nar;коли
 varfor;чому
-hur;як
+hur;як;hur (också: som, liksom)
 hur-mycket;скільки
 vilken;який
 vems;чий
@@ -84,7 +84,7 @@ vems;чий
 # --- förstå varandra ---
 tala;говорити
 forsta;розуміти
-veta;знати {знаю, знаєш, знають}
+veta;знати {знаю, знаєш, знають};att veta, kunna, känna (någon)
 vilja;хотіти
 ha;мати
 sprak;мова
@@ -103,15 +103,15 @@ man-maste;треба
 f-jag-forstar-inte;Я не розумію.
 f-jag-vet-inte;Я не знаю.
 f-talar-ni-engelska;Ви говорите англійською?
-f-jag-talar-lite-ukrainska;Я трохи говорю українською.
+f-jag-talar-lite;Я трохи говорю українською.;Jag talar lite ukrainska.
 f-langsammare-tack;Повільніше, будь ласка.
 f-vad-ar-det-har;Що це?
 f-var-ar-toaletten;Де туалет?
 f-jag-har-en-fraga;У мене є питання.
 f-kan-ni-saga-det-en;Повторіть, будь ласка.
 f-vad-betyder-det;Що це означає?
-f-hur-sager-man-pa-ukrainska;Як це сказати українською?;Hur säger man det på ukrainska?
-f-jag-lar-mig-ukrainska;Я вчу українську.
+f-hur-sager-man;Як це сказати українською?;Hur säger man det på ukrainska?
+f-jag-lar-mig;Я вчу українську.;Jag lär mig ukrainska.
 f-kan-ni-skriva-det;Напишіть, будь ласка.
 
 # --- lokalt: ukrainska hälsningar och tilltal ---

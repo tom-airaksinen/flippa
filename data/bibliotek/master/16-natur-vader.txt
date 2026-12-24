@@ -5,27 +5,28 @@
 # lokalt per språk: landets berg, landskap och växter med symbolvärde
 
 # --- väder ---
-vader;väder;weather;1;s
-sol;sol;sun;1;s
+vader;väder;weather;1;m
+sol;sol;sun;1;m
+mane;måne;moon;2;m
 himmel;himmel;sky|heaven;1;s
 moln;moln;cloud;2;s
 regn;regn;rain;1;s
-sno;snö;snow;1;s
+sno;snö;snow;1;m
 vind;vind;wind;1;s
 dimma;dimma;fog|mist;3;s
 askvader;åskväder;thunderstorm|storm;2;s
 aska;åska, åskknall;thunder;3;s
-frost;frost, köld;frost|freezing;2;s
-hetta;hetta, värmebölja;heat;2;s
+frost;frost, köld;frost|freezing;2;m
+hetta;hetta, värmebölja;heat;2;m
 grad;grad;degree;2;s
 vaderprognos;väderprognos;;2;f
 klimat;klimat;climate;3;s
-luft;luft;air;2;s
+luft;luft;air;2;m
 solig;solig;sunny|solar;2;a
 molnig;molnig;cloudy;2;a
 regnig;regnig;rainy;3;a
 fuktig;fuktig;humid|moist|damp|wet;3;a
-klar;klar (också: begriplig);clear;3;a
+klar;klar (om väder);clear;3;a
 varmt;varmt (det är varmt);warm|warmly|warmth;1;o
 kallt;kallt (det är kallt);cold|coldly;1;o
 hett;hett (det är hett);hot;2;o
@@ -34,13 +35,13 @@ blasa;att blåsa;blow;3;v
 frysa;att frysa (till is), bli genomfrusen;freeze;3;v
 
 # --- landskap ---
-natur;natur;nature;1;s
+natur;natur;nature;1;m
 berg;berg;mountain;1;s
 kulle;kulle;hill|hillock;3;s
 skog;skog;forest|wood;1;s
 trad;träd;tree;1;s
 blomma;blomma;flower;1;s
-gras;gräs;grass;2;s
+gras;gräs;grass;2;m
 lov;löv, blad;leaf;3;s
 aker;åker, fält;field;2;s
 flod;flod, å;river;1;s
@@ -49,7 +50,7 @@ vattenfall;vattenfall;waterfall;3;s
 grotta;grotta;cave|cavern;3;s
 dal;dal;valley|dale;3;s
 stig;stig;path|trail|track;2;s
-jord;jord, mark (också: land);earth|land|soil|ground;2;s
+jord;jord, mark;earth|land|soil|ground;2;s
 sten;sten;stone|rock;2;s
 eld;eld;fire;2;s
 stjarna;stjärna;star;2;s

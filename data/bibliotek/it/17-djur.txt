@@ -1,0 +1,92 @@
+# Italienska till master/17-djur.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- husdjur och gårdens djur ---
+djur;l'animale (m)
+husdjur;l'animale domestico (m) {un animale domestico, due animali domestici}
+hund;il cane
+katt;il gatto
+katt-2;la gatta
+hast;il cavallo
+ko;la mucca
+gris;il maiale
+far;la pecora
+get;la capra
+tupp;il gallo
+anka;l'anatra (f)
+gas;l'oca (f)
+kanin;il coniglio
+bondgard;la fattoria
+veterinar;il veterinario
+
+# --- vilda djur ---
+bjorn;l'orso (m)
+varg;il lupo
+rav;la volpe
+hare;la lepre
+hjort;il cervo;hjort
+alg;l'alce (m)
+ekorre;lo scoiattolo
+igelkott;il riccio
+mus;il topo
+orm;il serpente
+groda;la rana
+skoldpadda;la tartaruga
+lejon;il leone
+tiger;la tigre
+elefant;l'elefante (m)
+apa;la scimmia
+delfin;il delfino
+haj;lo squalo
+djurpark;lo zoo
+vild;selvatico
+
+# --- fåglar och småkryp ---
+fagel;l'uccello (m)
+duva;il piccione
+orn;l'aquila (f)
+svan;il cigno
+mas;il gabbiano
+uggla;il gufo
+insekt;l'insetto (m)
+mygga;la zanzara
+fluga;la mosca
+bi;l'ape (f)
+geting;la vespa
+fjaril;la farfalla
+spindel;il ragno
+myra;la formica
+fasting;la zecca
+svans;la coda
+vinge;l'ala (f) {un'ala, due ali}
+tass;la zampa
+
+# --- vad djur gör ---
+mata;dare da mangiare {do da mangiare, diamo da mangiare · ho dato da mangiare}
+bita;mordere
+flyga;-
+fanga;catturare
+
+# --- fraser ---
+f-har-du-husdjur;Hai animali domestici?
+f-jag-har-en-hund;Ho un cane.
+f-bits-hunden;Il cane morde?
+f-var-inte-radd-den-bits;Non avere paura, non morde.
+f-far-jag-klappa;Posso accarezzarlo?
+f-vad-heter-den;E lui come si chiama?;Vad heter den? (om ett djur)
+f-jag-har-blivit-myggbiten;Mi hanno punto le zanzare.
+f-jag-ar-radd-for-hundar;Ho paura dei cani.
+f-varning-for-hunden;Attenti al cane!
+f-jag-tycker-om-djur;Mi piacciono gli animali.
+
+# --- lokalt: djur i Italien ---
++;il cucciolo;valp, djurunge;2;s
++;il cinghiale;vildsvin (vanligt i skogarna och på menyn);2;s
++;la lucertola;ödla;3;s
++;la cicala;cikada (sommarens ljud i söder);3;s
++;la vipera;huggorm;3;s
++;lo stambecco;stenbock (i Alperna);3;s
++;la bufala;buffelko (ger mjölken till mozzarellan);3;s
++;la lupa;varghona (Roms symbol, som diade Romulus och Remus);3;s
++;Micio!;Kisse! (lockrop på katt);3;f

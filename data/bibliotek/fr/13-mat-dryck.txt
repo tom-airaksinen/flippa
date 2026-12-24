@@ -1,0 +1,120 @@
+# Franska till master/13-mat-dryck.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- baslivsmedel ---
+mat;la nourriture
+livsmedel;l'alimentation (f);livsmedel (också skylt på småbutiker)
+brod;le pain
+smor;le beurre
+matolja;l'huile (f);matolja, olja
+ost;le fromage
+mjolk;le lait
+agg;l'œuf (m)
+graddfil;la crème fraîche;crème fraiche (syrad grädde)
+yoghurt;le yaourt
+ris;le riz
+pasta;les pâtes (f pl.)
+grot;le porridge;gröt (havregrynsgröt)
+mjol;la farine
+socker;le sucre
+salt;le sel
+peppar;le poivre
+honung;le miel
+sylt;la confiture
+sas;la sauce
+smorgas;le sandwich;smörgås (dubbel, i baguette)
+bit;le morceau
+
+# --- kött och fisk ---
+kott;la viande
+kyckling;le poulet
+flaskkott;le porc
+notkott;le bœuf
+fisk;le poisson
+korv;la saucisse
+varmkorv;le hot-dog;varmkorv (i bröd)
+skinka;le jambon
+
+# --- grönsaker ---
+gronsaker;les légumes (m pl.)
+potatis;la pomme de terre
+tomat;la tomate
+gurka;le concombre
+lok;l'oignon (m)
+vitlok;l'ail (m)
+morot;la carotte
+kal;le chou
+rodbeta;la betterave
+svamp;le champignon
+bonor;les haricots (m pl.)
+majs;le maïs
+pumpa;la citrouille
+
+# --- frukt och bär ---
+frukt;le fruit
+apple;la pomme
+paron;la poire
+banan;la banane
+apelsin;l'orange (f)
+citron;le citron
+vindruvor;le raisin;vindruvor (på franska i singular)
+jordgubbar;la fraise;jordgubbe
+korsbar;la cerise
+hallon;la framboise
+plommon;la prune
+vattenmelon;la pastèque
+honungsmelon;le melon
+persika;la pêche;persika (också: fiske)
+bar;les fruits rouges (m pl.);bär (röda bär)
+not;la noix;nöt, valnöt
+
+# --- dryck och sött ---
+dryck;la boisson
+vatten;l'eau (f)
+mineralvatten;l'eau minérale (f)
+kolsyrat-vatten;l'eau gazeuse (f)
+vatten-utan-kolsyra;l'eau plate (f)
+juice;le jus
+te;le thé
+kaffe;-
+ol;la bière
+vin;le vin
+rodvin;le vin rouge
+vitt-vin;le vin blanc
+alkohol;l'alcool (m)
+is;le glaçon {un glaçon, des glaçons};isbit
+glass;la glace;glass (också: is)
+tarta;le gâteau;tårta, kaka
+bakelse;la pâtisserie;bakelse (också: konditori)
+choklad;le chocolat
+godis;le bonbon
+kakor;le biscuit;kaka, småkaka
+bulle;la brioche;brioche, söt bulle
+paj;la tarte
+pizza;la pizza
+
+# --- fraser ---
+f-jag-ar-hungrig;J'ai faim.
+f-jag-ar-torstig;J'ai soif.
+f-kaffe-med-mjolk-tack;Un café crème, s'il vous plaît.;En kaffe med mjölk, tack.
+f-ett-glas-vatten-tack;Un verre d'eau, s'il vous plaît.
+f-te-utan-socker;Un thé sans sucre.;Ett te utan socker.
+f-vad-ar-det-har-for;C'est quoi, ça?;Vad är det här för något? (vardagligt)
+f-jag-ater-inte-kott;Je ne mange pas de viande.
+f-ar-det-starkt;C'est épicé?
+f-vill-du-ha-mer;Tu en veux encore?
+f-tack-jag-ar-matt;Merci, je n'ai plus faim.
+f-ett-halvt-kilo-tomater-tack;Une livre de tomates, s'il vous plaît.;Ett halvt kilo tomater, tack. (une livre = 500 g)
+
+# --- lokalt: franskt vardagskök ---
++;la baguette;baguette;1;s
++;le croissant;croissant;1;s
++;le pain au chocolat;chokladfylld smördegsbulle;2;s
++;la tartine;smörgås (brödskiva med smör och sylt, till frukost);2;s
++;la crêpe;crêpe, tunn pannkaka;2;s
++;le croque-monsieur;varm macka med skinka och ost;3;s
++;la quiche;quiche (ägg- och ostpaj);3;s
++;le saucisson;lufttorkad korv (äts i skivor);3;s
++;le cidre;cider (från Normandie och Bretagne);3;s
++;l'expresso (m);espresso (det man får när man beställer un café);2;s

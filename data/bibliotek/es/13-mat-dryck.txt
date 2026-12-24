@@ -1,0 +1,129 @@
+# Spanska till master/13-mat-dryck.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- baslivsmedel ---
+mat;la comida;mat, måltid (i vardagen också: lunch)
+livsmedel;los alimentos
+brod;el pan
+smor;la mantequilla
+matolja;el aceite;olja, matolja
+ost;el queso
+mjolk;la leche
+agg;el huevo
+graddfil;la nata;grädde
+yoghurt;el yogur
+ris;el arroz
+pasta;la pasta
+grot;las gachas de avena;havregrynsgröt
+mjol;la harina
+socker;el azúcar
+salt;la sal
+peppar;la pimienta
+honung;la miel
+sylt;la mermelada
+sas;la salsa
+smorgas;el bocadillo;smörgås, baguettemacka
+bit;el trozo
+
+# --- kött och fisk ---
+kott;la carne
+kyckling;el pollo;kyckling
+flaskkott;la carne de cerdo
+notkott;la ternera;nötkött (av kalv och ungnöt)
+fisk;el pescado;fisk (som mat)
+korv;la salchicha
+varmkorv;el perrito caliente;varmkorv (i bröd)
+skinka;el jamón
+
+# --- grönsaker ---
+gronsaker;las verduras
+potatis;la patata
+tomat;el tomate
+gurka;el pepino
+lok;la cebolla
+vitlok;el ajo
+morot;la zanahoria
+kal;la col
+rodbeta;la remolacha
+svamp;la seta;svamp (matsvamp)
+bonor;las judías
+majs;el maíz
+pumpa;la calabaza
+
+# --- frukt och bär ---
+frukt;la fruta
+apple;la manzana
+paron;la pera
+banan;el plátano
+apelsin;la naranja
+citron;el limón
+vindruvor;las uvas
+jordgubbar;las fresas
+korsbar;la cereza
+hallon;la frambuesa
+plommon;la ciruela
+vattenmelon;la sandía
+honungsmelon;el melón;melon (honungsmelon)
+persika;el melocotón
+bar;los frutos rojos;bär (röda bär, skogsbär)
+not;los frutos secos;nötter
+
+# --- dryck och sött ---
+dryck;la bebida
+vatten;el agua (f)
+mineralvatten;el agua mineral
+kolsyrat-vatten;el agua con gas
+vatten-utan-kolsyra;el agua sin gas;vatten utan kolsyra, stilla vatten
+juice;el zumo
+te;el té
+kaffe;el café
+ol;la cerveza
+vin;el vino
+rodvin;el vino tinto
+vitt-vin;el vino blanco
+alkohol;el alcohol
+is;el hielo
+glass;el helado
+tarta;la tarta
+bakelse;el pastel
+choklad;el chocolate
+godis;el caramelo;karamell, godis
+kakor;las galletas
+bulle;el bollo
+paj;la empanada;pirog, fylld paj
+pizza;la pizza
+
+# --- fraser ---
+f-jag-ar-hungrig;Tengo hambre.
+f-jag-ar-torstig;Tengo sed.
+f-kaffe-med-mjolk-tack;Un café con leche, por favor.
+f-ett-glas-vatten-tack;Un vaso de agua, por favor.
+f-te-utan-socker;Un té sin azúcar.
+f-vad-ar-det-har-for;¿Qué lleva este plato?;Vad är det i den här rätten?
+f-jag-ater-inte-kott;No como carne.
+f-ar-det-starkt;¿Es picante?
+f-vill-du-ha-mer;¿Quieres más?
+f-tack-jag-ar-matt;Gracias, estoy lleno.;Tack, jag är mätt. (en kvinna säger llena)
+f-ett-halvt-kilo-tomater-tack;Medio kilo de tomates, por favor.
+
+# --- ur det gamla paketet ---
++;el queso manchego;manchego (spansk hårdost av fårmjölk);2;f
++;el queso fresco;färskost;3;f
++;la tortilla francesa;omelett;2;f
++;el huevo cocido;kokt ägg;2;f
++;el jamón ibérico;iberisk skinka;2;f
++;el chorizo;kryddig korv;2;s
++;los cereales;flingor (frukostflingor, alltid plural);3;s
+
+# --- lokalt ---
++;el aceite de oliva;olivolja;1;f
++;el café solo;espresso, svart kaffe;1;f
++;el cortado;espresso med en skvätt mjölk;2;s
++;el zumo de naranja;apelsinjuice;2;f
++;la tostada con tomate;rostat bröd med tomat och olivolja (klassisk frukost);2;f
++;las aceitunas;oliver;2;s
++;el marisco;skaldjur;2;s
++;las gambas;räkor;2;s
++;el tinto de verano;rödvin med läsk och is (sommardryck);2;f
++;las chuches;godis (vardagligt);3;s

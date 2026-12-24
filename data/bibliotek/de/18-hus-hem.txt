@@ -1,0 +1,93 @@
+# Tyska till master/18-hus-hem.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- huset ---
+hus;das Haus
+hem;das Zuhause;hem
+lagenhet;die Wohnung
+rum;der Raum;rum, utrymme
+kok;die Küche
+sovrum;das Schlafzimmer
+vardagsrum;das Wohnzimmer
+badrum;das Badezimmer
+dorr;die Tür
+fonster;das Fenster
+vagg;die Wand
+golv;der Fußboden
+tak;die Decke;tak (inomhus)
+tak-2;das Dach
+gard;der Hof
+tradgard;der Garten
+staket;der Zaun
+garage;die Garage
+kallare;der Keller
+granne;der Nachbar
+vard;der Vermieter;hyresvärd
+hyra;die Miete
+renovering;die Renovierung;renovering
+mysig;gemütlich
+
+# --- möbler och saker ---
+mobler;die Möbel (pl.)
+bord;der Esstisch;matbord
+stol;der Stuhl
+fatolj;der Sessel
+soffa;das Sofa
+skap;der Schrank
+hylla;das Regal
+spegel;der Spiegel
+lampa;die Lampe
+matta;der Teppich
+gardin;der Vorhang
+tv-apparat;der Fernseher
+dator;der Computer
+barbar-dator;der Laptop
+internet;das Internet
+
+# --- kök och hushåll ---
+kylskap;der Kühlschrank
+spis;der Herd
+ugn;der Backofen
+mikrovagsugn;die Mikrowelle
+tvattmaskin;die Waschmaschine
+vattenkokare;der Wasserkocher;vattenkokare
+kastrull;der Topf;kastrull, gryta
+stekpanna;die Pfanne
+porslin;das Geschirr {das Geschirr, kein Plural}
+kran;der Wasserhahn
+sopor;der Müll
+dammsugare;der Staubsauger
+strykjarn;das Bügeleisen
+gas;das Gas
+sla-pa;einschalten;att slå på, sätta på (vardagligt: anmachen)
+stanga-av;ausschalten;att stänga av, släcka (vardagligt: ausmachen)
+tvatta;Wäsche waschen {wäscht Wäsche · wusch Wäsche · hat Wäsche gewaschen}
+bygga;bauen
+flytta;umziehen {sein}
+
+# --- fraser ---
+f-var-bor-du;Wo wohnst du?
+f-jag-bor-i-lagenhet;Ich wohne in einer Wohnung.
+f-kom-in;Komm rein!
+f-varsagod-och-sitt;Setzen Sie sich doch.;Varsågod och sitt. (artigt)
+f-kann-er-som-hemma;Fühlen Sie sich wie zu Hause.
+f-tand-lampan;Mach das Licht an.
+f-slack-lampan;Mach das Licht aus.
+f-stang-dorren-tack;Mach bitte die Tür zu.
+f-oppna-fonstret;Mach das Fenster auf.
+f-vad-mysigt-ni-har-det;Schön haben Sie es hier!;Vad fint ni har det här!
+f-jag-hyr-en-lagenhet;Ich miete eine Wohnung.
+f-hur-manga-rum-har-lagenheten;Wie viele Zimmer hat die Wohnung?
+f-var-kan-jag-tvatta-klader;Wo kann ich Wäsche waschen?
+
+# --- lokalt ---
++;die WG;kollektiv, delad lägenhet (kort för Wohngemeinschaft);2;s
++;die Hausschuhe (pl.);tofflor, inneskor (gäster får ofta ett par);2;s
++;lüften;att vädra (görs flera gånger om dagen, också på vintern);2;v
++;die Mülltrennung;sopsortering;2;s
++;die Nebenkosten (pl.);driftskostnader utöver hyran (värme, vatten, sopor);3;s
++;die Kaltmiete;kallhyra (hyra utan värme och driftskostnader);3;s
++;der Altbau;äldre hus (ofta sekelskifte, högt i tak);3;s
++;die Klingel;dörrklocka, ringklocka;3;s
++;der Schrebergarten;kolonilott;3;s

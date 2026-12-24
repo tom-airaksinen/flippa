@@ -1,0 +1,131 @@
+# Franska till master/07-flyg-tag-bat.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- resa i allmänhet ---
+resa;le voyage
+tur;le tour;tur, runda (faire un tour = ta en sväng)
+resa-v;voyager
+biljett;le billet;biljett (tåg, flyg, inträde)
+enkelbiljett;l'aller simple (m)
+tur-retur;l'aller-retour (m) {un aller-retour, des allers-retours}
+kopa;acheter
+boka;réserver
+bokning;la réservation
+plats;la place;plats, sittplats (också: torg)
+ledig;libre
+upptagen;occupé
+bagage;les bagages (m pl.)
+resvaska;la valise
+vaska;le sac
+ryggsack;le sac à dos
+pass;le passeport
+passagerare;le passager
+tidtabell;les horaires (m pl.);tidtabell, tider
+avgang;le départ;avgång (också: avresa från hotell)
+ankomst;l'arrivée (f);ankomst (också: ankomst till hotell)
+forsening;le retard
+bli-forsenad;être en retard;att vara försenad, komma för sent
+installd;annulé
+vanta;attendre
+aka;-
+komma-fram;arriver
+avga;partir {être}
+byta;changer de train;att byta tåg
+byte;la correspondance;byte, anslutning
+stiga-pa;monter {être};att stiga på (också: gå upp)
+stiga-av;descendre {être};att stiga av (också: gå ner)
+ingang;l'entrée (f);ingång, entré (också: förrätt)
+utgang;la sortie
+kassa;le guichet
+ko;la queue;kö (faire la queue = stå i kö), också: svans
+upplysning;les renseignements (m pl.)
+grans;la frontière
+tull;la douane
+passkontroll;le contrôle des passeports
+
+# --- tåg ---
+tag;le train
+jarnvagsstation;la gare
+station;la station;station (tunnelbana, spårvagn)
+perrong;le quai;perrong (också: kaj)
+spar;la voie;spår (voie 5 = spår 5)
+vagn;le wagon;vagn (på biljetten står det voiture)
+kupe;le compartiment
+sovvagn;le wagon-lit
+restaurangvagn;le wagon-restaurant
+tagvard;le contrôleur;tågvärd, konduktör, kontrollant
+nattag;le train de nuit
+snabbtag;le TGV;snabbtåg (train à grande vitesse)
+tunnelbana;le métro
+jarnvag;le chemin de fer
+nasta-station;la prochaine station;nästa station (i tunnelbanan)
+slutstation;le terminus;slutstation, ändhållplats
+
+# --- flyg ---
+flygplan;l'avion (m)
+flygplats;l'aéroport (m)
+flyg;le vol;flyg, flygning (också: stöld)
+flyga;prendre l'avion;att flyga (som passagerare)
+flygbolag;la compagnie aérienne
+terminal;le terminal
+gate;la porte d'embarquement
+incheckning;l'enregistrement (m);incheckning (på flygplats)
+boardingkort;la carte d'embarquement
+ombordstigning;l'embarquement (m)
+sakerhetskontroll;le contrôle de sécurité
+handbagage;le bagage à main
+bagageutlamning;la livraison des bagages
+direktflyg;le vol direct
+fonsterplats;côté fenêtre;fönsterplats (une place côté fenêtre)
+gangplats;côté couloir;gångplats (une place côté couloir)
+sakerhetsbalte;la ceinture de sécurité
+start;le décollage
+landning;l'atterrissage (m)
+pilot;le pilote
+flygvardinna;l'hôtesse de l'air (f)
+
+# --- båt & färja ---
+bat;le bateau
+fartyg;le navire
+farja;le ferry
+hamn;le port
+kaj;-
+hytt;la cabine
+dack;-
+aka-bat;naviguer;att segla, färdas till sjöss
+ombord;à bord
+flytvast;le gilet de sauvetage
+overfart;la traversée
+kapten;le capitaine
+sjosjuka;le mal de mer
+kryssning;la croisière
+segelbat;le voilier
+
+# --- fraser ---
+f-en-biljett;Un billet pour Lyon, s'il vous plaît.;En biljett till Lyon, tack.
+f-nar-gar-taget;À quelle heure part le train?
+f-var-kopa;Où est-ce que je peux acheter un billet?
+f-vad-kostar;Combien coûte un billet?
+f-ledig-plats;Cette place est libre?
+f-var-utgang;Où est la sortie?
+f-trevlig-resa;Bon voyage!
+f-vilken-perrong;De quelle voie?;Från vilket spår?
+f-gar-taget-till;Ce train va bien à Marseille?;Går det här tåget till Marseille?
+f-var-byta;Où est-ce que je dois changer?
+f-taget-forsenat;Le train est en retard.
+f-missat-taget;J'ai raté mon train.
+f-har-bokning;J'ai une réservation.
+f-hur-lang-tid;Combien de temps dure le trajet?
+
+# --- lokalt: franska tåg och det man möter på stationen ---
++;la SNCF;franska statens järnvägar;1;f
++;le TER;regionaltåg (train express régional);2;f
++;le RER;pendeltåg i Parisregionen;2;f
++;la couchette;liggplats på nattåg;3;s
++;composter;att stämpla pappersbiljetten före påstigning;3;v
++;la borne;biljettautomat, självbetjäningsautomat;2;s
++;l'accueil (m);information, kundtjänst (disken där man frågar);2;s
++;la navette;flygbuss, matarbuss;2;s
++;la grève;strejk (vanlig orsak till inställda tåg);2;s
++;Attention à la marche!;Se upp för trappsteget! (utrop på perrongen);3;f

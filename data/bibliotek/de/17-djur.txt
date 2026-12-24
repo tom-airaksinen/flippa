@@ -1,0 +1,92 @@
+# Tyska till master/17-djur.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- husdjur och gårdens djur ---
+djur;das Tier
+husdjur;das Haustier
+hund;der Hund
+katt;die Katze
+katt-2;der Kater;hankatt
+hast;das Pferd
+ko;die Kuh
+gris;das Schwein
+far;das Schaf
+get;die Ziege
+tupp;der Hahn
+anka;die Ente
+gas;die Gans
+kanin;das Kaninchen
+bondgard;der Bauernhof
+veterinar;der Tierarzt
+
+# --- vilda djur ---
+bjorn;der Bär
+varg;der Wolf
+rav;der Fuchs
+hare;der Hase
+hjort;der Hirsch;hjort
+alg;der Elch
+ekorre;das Eichhörnchen
+igelkott;der Igel
+mus;die Maus
+orm;die Schlange
+groda;der Frosch
+skoldpadda;die Schildkröte
+lejon;der Löwe
+tiger;der Tiger
+elefant;der Elefant
+apa;der Affe
+delfin;der Delfin
+haj;der Hai
+djurpark;der Zoo
+vild;wild
+
+# --- fåglar och småkryp ---
+fagel;der Vogel
+duva;die Taube
+orn;der Adler
+svan;der Schwan
+mas;die Möwe
+uggla;die Eule
+insekt;das Insekt
+mygga;die Mücke
+fluga;die Fliege
+bi;die Biene
+geting;die Wespe
+fjaril;der Schmetterling
+spindel;die Spinne
+myra;die Ameise
+fasting;die Zecke
+svans;der Schwanz
+vinge;der Flügel
+tass;die Pfote
+
+# --- vad djur gör ---
+mata;füttern
+bita;beißen
+flyga;-
+fanga;fangen
+
+# --- fraser ---
+f-har-du-husdjur;Hast du Haustiere?
+f-jag-har-en-hund;Ich habe einen Hund.
+f-bits-hunden;Beißt der Hund?
+f-var-inte-radd-den-bits;Keine Angst, der beißt nicht.
+f-far-jag-klappa;Darf ich ihn streicheln?;Får jag klappa honom?
+f-vad-heter-den;Wie heißt er?;Vad heter han? (om ett djur)
+f-jag-har-blivit-myggbiten;Die Mücken haben mich gestochen.
+f-jag-ar-radd-for-hundar;Ich habe Angst vor Hunden.
+f-varning-for-hunden;Vorsicht, bissiger Hund!
+f-jag-tycker-om-djur;Ich mag Tiere.
+
+# --- lokalt ---
++;das Reh;rådjur;2;s
++;das Wildschwein;vildsvin;3;s
++;das Huhn;höna;2;s
++;der Storch;stork;3;s
++;der Dackel;tax;3;s
++;der Schäferhund;schäfer;3;s
++;der Marienkäfer;nyckelpiga;3;s
++;der Spatz;gråsparv (också smeknamn: mein Spatz = min lilla vän);3;s
++;Der tut nichts.;Han gör inget. (säger hundägaren);3;f

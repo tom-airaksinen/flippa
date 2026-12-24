@@ -15,10 +15,10 @@ gast;гість
 turist;турист
 utlanning;іноземець
 land;країна
-alder;вік
+alder;вік;ålder (också: århundrade)
 problem;проблема
 sak;річ
-f-sanning;правда
+f-sanning;правда;sanning (också: det stämmer, eller hur?)
 skamt;жарт
 nyhet;новина
 glad;радий
@@ -27,7 +27,7 @@ ledsen;сумний
 arg;злий
 trott;втомлений
 nojd;задоволений
-gift;одружений
+gift;одружений;gift (om en man)
 saker;впевнений
 skamta;жартувати
 halsa;вітати

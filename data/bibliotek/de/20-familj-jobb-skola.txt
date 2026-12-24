@@ -1,0 +1,116 @@
+# Tyska till master/20-familj-jobb-skola.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- familj ---
+familj;die Familie
+slakt;die Verwandtschaft;släkt
+foraldrar;die Eltern (pl.)
+mamma;die Mama
+pappa;der Papa
+far;der Vater
+son;der Sohn
+dotter;die Tochter
+bror;der Bruder
+syster;die Schwester
+barn;das Kind;barn
+barn-2;-
+man;der Mann;man (också: make)
+make;der Ehemann
+kvinna;die Frau;kvinna (också: fru)
+fru;die Ehefrau
+kille;der Typ;kille (vardagligt)
+pojkvan;der feste Freund;pojkvän (oftast bara mein Freund)
+tjej;das Mädel {das Mädel, die Mädels};tjej (vardagligt)
+flickvan;die feste Freundin;flickvän (oftast bara meine Freundin)
+pojke;der Junge
+flicka;das Mädchen
+mormor;die Oma
+morfar;der Opa
+barnbarn;der Enkel;barnbarn (pojke, flicka: die Enkelin)
+morbror;der Onkel
+moster;die Tante
+kusin;der Cousin;kusin (pojke, flicka: die Cousine)
+slakting;der Verwandte {der Verwandte, die Verwandten · ein Verwandter}
+brollop;die Hochzeit
+franskild;geschieden
+leksak;das Spielzeug
+
+# --- jobb ---
+arbete;die Arbeit
+yrke;der Beruf
+kollega;der Kollege
+chef;der Chef
+kontor;das Büro
+foretag;die Firma
+lon;das Gehalt
+arbetslos;arbeitslos
+pension;die Rente
+erfarenhet;die Erfahrung
+tjana;verdienen
+larare;der Lehrer {der Lehrer, die Lehrer}
+ingenjor;der Ingenieur
+programmerare;der Programmierer
+byggnadsarbetare;der Bauarbeiter
+jurist;der Jurist
+journalist;der Journalist
+konstnar;der Künstler
+militar;der Soldat;soldat
+
+# --- skola ---
+skola;die Schule
+universitet;die Universität
+forskola;der Kindergarten
+lektion;der Unterricht {der Unterricht, kein Plural};lektion, undervisning
+klass;die Klasse
+elev;der Schüler
+student;der Student
+studera;studieren;att studera (på universitet eller högskola)
+studera-v;-
+prov;die Prüfung
+betyg;die Note
+laxa;die Hausaufgabe
+skrivhafte;das Heft
+penna;der Kugelschreiber;kulspetspenna (vardagligt: der Kuli)
+blyertspenna;der Bleistift
+larobok;das Lehrbuch
+ordbok;das Wörterbuch
+sida;die Seite
+rast;die Pause
+fel;der Fehler
+exempel;das Beispiel
+ovning;die Übung
+bokstav;der Buchstabe
+mening;der Satz
+oversatta;übersetzen
+upprepa;wiederholen
+rakna;rechnen;att räkna (räkna ut)
+
+# --- fraser ---
+f-har-du-barn;Hast du Kinder?
+f-jag-har-tva-barn;Ich habe zwei Kinder.
+f-det-har-ar-min-man;Das ist mein Mann.
+f-det-har-ar-min-fru;Das ist meine Frau.
+f-var-jobbar-du;Wo arbeitest du?
+f-jag-studerar;Ich mache einen Deutschkurs.;Jag går en tyskkurs.
+f-har-du-syskon;Hast du Geschwister?
+f-jag-ar-gift;Ich bin verheiratet.
+f-jag-ar-ingenjor;Ich bin Ingenieur.;Jag är ingenjör. (en kvinna säger Ingenieurin)
+f-jag-ar-student;Ich bin Student.;Jag är student. (en kvinna säger Studentin)
+f-jag-ar-pensionar;Ich bin Rentner.;Jag är pensionär. (en kvinna säger Rentnerin)
+f-hur-stavas-det;Wie schreibt man das?
+f-jag-har-gjort-ett-fel;Ich habe einen Fehler gemacht.
+f-halsa-dina-foraldrar;Grüß deine Eltern von mir!
+f-vilken-klass-gar-du-i;In welche Klasse gehst du?
+
+# --- lokalt ---
++;die Mutter;mor;1;s
++;die Geschwister (pl.);syskon;1;s
++;die Großeltern (pl.);mor- och farföräldrar;2;s
++;die Schwiegereltern (pl.);svärföräldrar;3;s
++;zählen;att räkna (ett, två, tre);2;v
++;das Gymnasium;gymnasium (teoretisk skola från årskurs 5 fram till studenten);2;s
++;das Abitur {das Abitur, kein Plural};studentexamen (kort: das Abi);2;s
++;die Ausbildung;yrkesutbildning (lärlingstid på företag och yrkesskola);2;s
++;der Azubi;lärling (kort för Auszubildender);3;s
++;die Kita;förskola, dagis (kort för Kindertagesstätte);3;s

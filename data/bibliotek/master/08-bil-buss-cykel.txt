@@ -26,8 +26,8 @@ bilko;bilkö, trafikstockning;traffic jam|jam|congestion;2;s
 parkering;parkering;parking|car park;1;s
 parkera;att parkera;park;2;v
 bensinmack;bensinmack;gas station|filling station|petrol station|refuel|dressing;1;s
-bensin;bensin;petrol|gasoline;1;s
-diesel;diesel;diesel;2;s
+bensin;bensin;petrol|gasoline;1;m
+diesel;diesel;diesel;2;m
 hjul;hjul;wheel;2;s
 dack;däck (på hjul);tire|tyre;3;s
 motor;motor;engine|motor;2;s
@@ -54,7 +54,7 @@ taxi;taxi;taxi|cab;1;s
 hallplats;hållplats;stop;1;s
 busstation;busstation;bus station|bus terminal;2;s
 linje;linje, rutt;route|itinerary;2;s
-resa;resa, färd (i lokaltrafik: betala resan);passage|fare|travel|thoroughfare;2;s
+resa;resa, färd (i lokaltrafik);passage|fare|travel|thoroughfare;2;s
 kontrollant;kontrollant;controller|inspector;3;s
 nasta-hallplats;nästa hållplats;;1;f
 andhallplats;ändhållplats;;2;f
@@ -71,7 +71,7 @@ overgangsstalle;övergångsställe;;2;f
 gangtunnel;gångtunnel;;3;f
 trottoar;trottoar;pavement|sidewalk;2;s
 till-fots;till fots;on foot;1;o
-ga-over;att gå över (gatan), gå vidare till;cross|pass|go over;2;v
+ga-over;att gå över (gatan);cross|pass|go over;2;v
 
 # --- fraser ---
 f-var-ar-busshallplatsen;Var är busshållplatsen?;;1;f

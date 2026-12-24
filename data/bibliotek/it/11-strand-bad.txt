@@ -1,0 +1,74 @@
+# Italienska till master/11-strand-bad.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- vid vattnet ---
+strand;la spiaggia
+hav;il mare
+strand-2;la costa;kust, strand (kanten mot vattnet)
+sand;la sabbia
+vag;l'onda (f)
+skugga;l'ombra (f)
+o;l'isola (f)
+vik;la baia
+klippa;lo scoglio;klippa (i eller vid vattnet)
+strandpromenad;il lungomare;strandpromenad
+badort;la località balneare;badort
+strom;la corrente
+storm;la tempesta;storm
+djup;profondo
+grund;poco profondo
+
+# --- bada och sola ---
+simma;nuotare
+bada;fare il bagno {faccio il bagno, facciamo il bagno · ho fatto il bagno}
+sola;prendere il sole {prendo il sole, prendiamo il sole · ho preso il sole}
+dyka;tuffarsi;att dyka (hoppa i vattnet)
+drunkna;annegare {essere};att drunkna
+solbranna;l'abbronzatura (f)
+baddrakt;il costume da bagno;baddräkt, badbyxor (samma ord för båda)
+badbyxor;-
+badtofflor;le ciabatte;badtofflor, tofflor
+solstol;il lettino;solstol (solsäng på stranden)
+parasoll;l'ombrellone (m) {un ombrellone, due ombrelloni}
+badhandduk;il telo mare
+solkram;la crema solare
+solglasogon;gli occhiali da sole
+uthyrning;il noleggio
+omkladningsrum;lo spogliatoio
+badvakt;il bagnino
+livboj;il salvagente
+luftmadrass;il materassino
+gummibat;il canotto
+cyklop;la maschera
+dykning;l'immersione (f)
+manet;la medusa
+snacka;la conchiglia
+vattentemperatur;la temperatura dell'acqua
+bastu;la sauna
+badhus;il bagno turco;ångbad, turkiskt bad
+aventyrsbad;il parco acquatico
+
+# --- fraser ---
+f-var-ligger-narmaste-strand;Dov'è la spiaggia più vicina?
+f-kan-man-bada-har;Si può fare il bagno qui?
+f-ar-vattnet-varmt;L'acqua è calda?
+f-vattnet-ar-kallt;L'acqua è fredda.
+f-vad-kostar-en-solstol;Quanto costa un lettino?
+f-ar-det-djupt-har;Qui l'acqua è profonda?
+f-jag-kan-inte-simma;Non so nuotare.
+f-vi-gar-och-badar;Andiamo a fare il bagno!
+bad-forbjudet;Divieto di balneazione
+f-kan-ni-halla-ett-oga;Può dare un'occhiata alle mie cose?
+f-jag-har-brant-mig-i;Mi sono scottato al sole.;Jag har bränt mig i solen. (en kvinna säger scottata)
+
+# --- lokalt: italienskt strandliv ---
++;lo stabilimento balneare;strandanläggning med solstolar och parasoll mot avgift;2;s
++;la spiaggia libera;fri strand (utan avgift och utan service);2;f
++;la sdraio;solstol (fällstol i tyg);3;s
++;il pedalò;trampbåt;3;s
++;le infradito;flipflops;3;s
++;il bagnasciuga;strandkanten där vågorna slår upp;3;s
++;la bandiera rossa;röd flagg (badförbud på grund av sjögång);2;f
++;le terme;termalbad, varma källor;2;s
++;Cocco bello!;Fin kokos! (strandförsäljarnas rop);3;f

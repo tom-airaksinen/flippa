@@ -1,0 +1,94 @@
+# Franska till master/18-hus-hem.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- huset ---
+hus;la maison;hus, hem
+hem;le logement;bostad, boende
+lagenhet;l'appartement (m)
+rum;la pièce;rum (i en bostad)
+kok;la cuisine
+sovrum;la chambre à coucher
+vardagsrum;le salon
+badrum;la salle de bain
+dorr;la porte
+fonster;la fenêtre
+vagg;le mur
+golv;le sol;golv, mark
+tak;le plafond
+tak-2;le toit
+gard;la cour
+tradgard;le jardin
+staket;la clôture
+garage;-
+kallare;la cave
+granne;le voisin
+vard;le propriétaire;hyresvärd, ägare
+hyra;le loyer
+renovering;les travaux (m pl.);renovering, byggarbeten
+mysig;chaleureux;mysig, varm och välkomnande
+
+# --- möbler och saker ---
+mobler;les meubles (m pl.)
+bord;-
+stol;la chaise
+fatolj;le fauteuil
+soffa;le canapé
+skap;l'armoire (f)
+hylla;l'étagère (f)
+spegel;le miroir
+lampa;la lampe
+matta;le tapis
+gardin;le rideau
+tv-apparat;la télévision
+dator;l'ordinateur (m)
+barbar-dator;l'ordinateur portable (m)
+internet;Internet
+
+# --- kök och hushåll ---
+kylskap;le frigo
+spis;la cuisinière
+ugn;le four
+mikrovagsugn;le micro-ondes
+tvattmaskin;la machine à laver
+vattenkokare;la bouilloire;vattenkokare
+kastrull;la casserole
+stekpanna;la poêle
+porslin;la vaisselle
+kran;le robinet
+sopor;la poubelle;soptunna, sopor
+dammsugare;l'aspirateur (m)
+strykjarn;le fer à repasser
+gas;le gaz
+sla-pa;allumer {avoir};att slå på, sätta på, tända
+stanga-av;éteindre
+tvatta;faire la lessive {je fais, nous faisons · j'ai fait}
+bygga;construire
+flytta;déménager
+
+# --- fraser ---
+f-var-bor-du;Tu habites où?
+f-jag-bor-i-lagenhet;J'habite dans un appartement.
+f-kom-in;Entrez!
+f-varsagod-och-sitt;Asseyez-vous, je vous en prie.
+f-kann-er-som-hemma;Faites comme chez vous.
+f-tand-lampan;Allume la lumière.
+f-slack-lampan;Éteins la lumière.
+f-stang-dorren-tack;Ferme la porte, s'il te plaît.
+f-oppna-fonstret;Ouvre la fenêtre.
+f-vad-mysigt-ni-har-det;C'est très sympa chez vous!
+f-jag-hyr-en-lagenhet;Je loue un appartement.
+f-hur-manga-rum-har-lagenheten;L'appartement a combien de pièces?
+f-var-kan-jag-tvatta-klader;Où est-ce que je peux laver mon linge?
+
+# --- lokalt: franskt boende ---
++;l'immeuble (m);flerfamiljshus, hyreshus;2;s
++;le studio;etta (ett rum med kokvrå);2;s
++;le digicode;portkod, kodlås vid porten;2;s
++;l'interphone (m);porttelefon;3;s
++;les volets (m pl.);fönsterluckor;3;s
++;le gardien;portvakt, fastighetsskötare;3;s
++;la colocation;delat boende, kollektiv;3;s
++;le placard;inbyggt skåp, garderob;3;s
++;les chaussons (m pl.);tofflor, innetofflor;3;s
++;pendre la crémaillère;att ha inflyttningsfest;3;f

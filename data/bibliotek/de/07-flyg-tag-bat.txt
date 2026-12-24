@@ -1,0 +1,131 @@
+# Tyska till master/07-flyg-tag-bat.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- resa i allmänhet ---
+resa;die Reise
+tur;der Ausflug;utflykt, kortare resa
+resa-v;reisen {sein}
+biljett;die Fahrkarte;biljett (tåg, buss)
+enkelbiljett;die einfache Fahrt;enkel resa, enkelbiljett
+tur-retur;hin und zurück
+kopa;kaufen
+boka;buchen
+bokning;die Buchung
+plats;der Sitzplatz;sittplats, plats
+ledig;frei
+upptagen;besetzt
+bagage;das Gepäck {das Gepäck, kein Plural}
+resvaska;der Koffer
+vaska;die Tasche
+ryggsack;der Rucksack
+pass;der Reisepass;pass (kort: der Pass)
+passagerare;der Passagier
+tidtabell;der Fahrplan
+avgang;die Abfahrt
+ankomst;die Ankunft
+forsening;die Verspätung
+bli-forsenad;sich verspäten
+installd;ausgefallen;inställd (der Zug fällt aus = tåget är inställt)
+vanta;warten
+aka;mit dem Zug fahren;att åka tåg
+komma-fram;ankommen
+avga;abfahren {sein}
+byta;umsteigen
+byte;der Umstieg
+stiga-pa;einsteigen
+stiga-av;aussteigen
+ingang;der Eingang
+utgang;der Ausgang
+kassa;der Schalter;biljettlucka, disk
+ko;die Warteschlange;kö (i tal oftast bara die Schlange)
+upplysning;die Auskunft
+grans;die Grenze
+tull;der Zoll
+passkontroll;die Passkontrolle
+
+# --- tåg ---
+tag;der Zug
+jarnvagsstation;der Bahnhof
+station;die Station;station (tunnelbana, spårvagn)
+perrong;der Bahnsteig
+spar;das Gleis
+vagn;der Wagen;vagn (också: bil)
+kupe;das Abteil
+sovvagn;der Schlafwagen
+restaurangvagn;der Speisewagen
+tagvard;der Schaffner
+nattag;der Nachtzug
+snabbtag;der ICE;snabbtåg (Intercity-Express hos Deutsche Bahn)
+tunnelbana;die U-Bahn
+jarnvag;die Eisenbahn
+nasta-station;nächster Halt;nästa station (i utrop ombord)
+slutstation;die Endstation
+
+# --- flyg ---
+flygplan;das Flugzeug
+flygplats;der Flughafen
+flyg;der Flug
+flyga;fliegen {sein}
+flygbolag;die Fluggesellschaft
+terminal;das Terminal
+gate;das Gate
+incheckning;der Check-in
+boardingkort;die Bordkarte
+ombordstigning;das Boarding
+sakerhetskontroll;die Sicherheitskontrolle
+handbagage;das Handgepäck
+bagageutlamning;die Gepäckausgabe
+direktflyg;der Direktflug
+fonsterplats;der Fensterplatz
+gangplats;der Gangplatz
+sakerhetsbalte;der Sicherheitsgurt
+start;der Start
+landning;die Landung
+pilot;der Pilot
+flygvardinna;die Flugbegleiterin
+
+# --- båt & färja ---
+bat;das Boot
+fartyg;das Schiff
+farja;die Fähre
+hamn;der Hafen
+kaj;der Kai;kaj
+hytt;die Kabine
+dack;das Deck
+aka-bat;segeln {sein};att segla
+ombord;an Bord
+flytvast;die Schwimmweste
+overfart;die Überfahrt
+kapten;der Kapitän
+sjosjuka;seekrank;sjösjuk
+kryssning;die Kreuzfahrt
+segelbat;das Segelboot
+
+# --- fraser ---
+f-en-biljett;Eine Fahrkarte nach München, bitte.;En biljett till München, tack.
+f-nar-gar-taget;Wann fährt der Zug?
+f-var-kopa;Wo kann ich eine Fahrkarte kaufen?
+f-vad-kostar;Was kostet eine Fahrkarte?
+f-ledig-plats;Ist dieser Platz frei?
+f-var-utgang;Wo ist der Ausgang?
+f-trevlig-resa;Gute Reise!
+f-vilken-perrong;Von welchem Gleis?;Från vilket spår?
+f-gar-taget-till;Fährt dieser Zug nach Hamburg?;Går det här tåget till Hamburg?
+f-var-byta;Wo muss ich umsteigen?
+f-taget-forsenat;Der Zug hat Verspätung.
+f-missat-taget;Ich habe den Zug verpasst.
+f-har-bokning;Ich habe eine Reservierung.
+f-hur-lang-tid;Wie lange dauert die Fahrt?
+
+# --- lokalt: tyska tåg och det man möter på stationen ---
++;der Hauptbahnhof;centralstation (förkortas Hbf);1;s
++;das Ticket;biljett (flyg, också tåg och evenemang);1;s
++;die S-Bahn;pendeltåg (i och runt storstäderna);1;s
++;die Bahn;tåget, järnvägen (vardagligt, också bolaget Deutsche Bahn);2;s
++;der Regionalexpress;regionaltåg (RE);2;s
++;das Deutschlandticket;månadsbiljett för all lokal- och regionaltrafik i Tyskland;2;s
++;zweite Klasse;andra klass;2;f
++;der Anschluss;anslutning (nästa tåg vid byte);2;s
++;der Abflug;avgång (flyg);2;s
++;der Liegewagen;liggvagn;3;s

@@ -1,0 +1,90 @@
+# Tyska till master/19-fritid-sport.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- fritid ---
+fritid;die Freizeit
+hobby;das Hobby
+vila;die Erholung {die Erholung, kein Plural};vila, avkoppling
+fest;die Party
+traff;das Treffen
+inbjudan;die Einladung
+klubb;der Verein;förening, klubb (idrott, hobby)
+samla;sammeln
+traffas;sich treffen
+
+# --- sport ---
+sport;der Sport
+spel;das Spiel
+spela;spielen
+boll;der Ball
+fotboll;der Fußball
+basket;der Basketball
+volleyboll;der Volleyball
+tennis;das Tennis
+ishockey;das Eishockey
+simning;das Schwimmen
+lopning;das Laufen
+springa;joggen {sein};att jogga
+skidor;der Ski;skida
+skridskor;der Schlittschuh;skridsko
+gym;das Fitnessstudio;gym
+traning;das Training
+trana;trainieren
+lag;die Mannschaft
+spelare;der Spieler {der Spieler, die Spieler}
+match;das Fußballspiel;fotbollsmatch
+seger;der Sieg
+vinna;gewinnen
+forlora;-
+supporter;der Fan
+stadion;das Stadion
+schack;das Schach {das Schach, kein Plural}
+spelkort;die Spielkarte;spelkort
+yoga;das Yoga
+fiske;das Angeln
+
+# --- musik, film och böcker ---
+musik;die Musik {die Musik, kein Plural}
+sang;das Lied
+sjunga;singen
+dans;der Tanz
+dansa;tanzen {haben}
+gitarr;die Gitarre
+konsert;das Konzert
+bio;das Kino;bio
+film;der Film
+tv-serie;die Serie
+bok;das Buch
+tidning;die Zeitung
+tidskrift;die Zeitschrift
+rita;malen;att måla, rita
+
+# --- fraser ---
+f-vad-gor-du-pa-fritiden;Was machst du in deiner Freizeit?
+f-jag-tycker-om-att-lasa;Ich lese gern.
+f-vi-gar-pa-bio;Lass uns ins Kino gehen!
+f-garna;Ja, gern!;Ja, gärna!
+f-tyvarr-jag-kan-inte;Leider kann ich nicht.
+f-haller-du-pa-med-nagon;Machst du Sport?
+f-jag-spelar-fotboll;Ich spiele Fußball.
+f-jag-spelar-gitarr;Ich spiele Gitarre.
+f-vill-du-folja-med-mig;Kommst du mit?;Följer du med?
+f-vilken-musik-lyssnar-du-pa;Was für Musik hörst du?
+f-jag-gillar-den-har-filmen;Ich mag diesen Film.
+f-ska-vi-ses-klockan-sju;Treffen wir uns um sieben?
+f-det-var-jattekul;Das hat viel Spaß gemacht.
+f-vad-star-det;Wie steht es?
+f-vem-vann;Wer hat gewonnen?
+f-vilket-lag-haller-du-pa;Für welchen Verein bist du?
+
+# --- lokalt ---
++;die Bundesliga;Bundesliga (högsta fotbollsserien);2;s
++;das Tor;mål (i fotboll, också: port);2;s
++;der Feierabend;ledig kväll efter jobbet (Schönen Feierabend! säger man när någon går hem);2;s
++;der Stammtisch;stambord, fast träff på krogen;3;s
++;das Volksfest;folkfest med tivoli och öltält;3;s
++;der Karneval;karneval (i Rhenlandet, i söder heter det Fasching);3;s
++;der Schlager;schlager (tysk populärmusik);3;s
++;der Tatort;Tatort (deckarserien som halva landet ser på söndagskvällen);3;s
++;der Skat {der Skat, kein Plural};skat (kortspel för tre);3;s

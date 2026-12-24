@@ -1,0 +1,149 @@
+# Franska till master/02-siffror-tid.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- siffror ---
+noll;zéro
+ett;un;ett, en (femininum: une)
+tva;deux
+tre;trois
+fyra;quatre
+fem;cinq
+sex;six
+sju;sept
+atta;huit
+nio;neuf
+tio;dix
+elva;onze
+tolv;douze
+tretton;treize
+fjorton;quatorze
+femton;quinze
+sexton;seize
+sjutton;dix-sept
+arton;dix-huit
+nitton;dix-neuf
+tjugo;vingt
+tjugoen;vingt et un
+trettio;trente
+fyrtio;quarante
+femtio;cinquante
+sextio;soixante
+sjuttio;soixante-dix
+attio;quatre-vingts
+nittio;quatre-vingt-dix
+hundra;cent
+tvahundra;deux cents
+femhundra;cinq cents
+tusen;mille
+miljon;le million
+tal;le nombre;tal, antal
+forsta;premier
+andra;deuxième
+tredje;troisième
+sista;dernier
+nasta;prochain
+halft;la moitié
+en-och-en-halv;un et demi
+
+# --- dagar ---
+dag;le jour
+vecka;la semaine
+manad;le mois
+ar;l'année (f)
+mandag;lundi
+tisdag;mardi
+onsdag;mercredi
+torsdag;jeudi
+fredag;vendredi
+lordag;samedi
+sondag;dimanche
+helg;le week-end
+arbetsdag;le jour de semaine;vardag
+helgdag;la fête
+idag;aujourd'hui
+i-morgon;demain
+i-gar;hier
+i-overmorgon;après-demain
+i-forrgar;avant-hier
+nu;maintenant
+sedan;ensuite
+tidigt;tôt
+sent;tard
+snart;bientôt
+alltid;toujours
+aldrig;jamais
+ofta;souvent
+ibland;parfois
+sallan;rarement
+redan;déjà
+annu;encore;ännu, fortfarande (också: en gång till)
+lange;longtemps
+varje-dag;tous les jours
+
+# --- dygnet och klockan ---
+morgon;le matin;morgon (också: på morgonen)
+kvall;le soir;kväll (också: på kvällen)
+natt;la nuit;natt (också: på natten)
+klockan-tolv-pa-dagen;midi
+pa-morgonen;ce matin;i morse, nu på morgonen
+pa-dagen;pendant la journée;på dagen, under dagen
+pa-kvallen;ce soir;i kväll
+pa-natten;cette nuit;i natt
+tid;le temps
+timme;l'heure (f)
+minut;la minute
+sekund;la seconde
+klocka;la montre;klocka, armbandsur
+kvart;le quart
+en-halvtimme;une demi-heure
+
+# --- månader och årstider ---
+januari;janvier
+februari;février
+mars;mars
+april;avril
+maj;mai
+juni;juin
+juli;juillet
+augusti;août
+september;septembre
+oktober;octobre
+november;novembre
+december;décembre
+var;le printemps
+sommar;l'été (m)
+host;l'automne (m)
+vinter;l'hiver (m)
+datum;la date
+fodelsedag;l'anniversaire (m)
+semester;les vacances (f pl.)
+lov;les vacances scolaires;skollov
+
+# --- fraser ---
+f-vad-ar-klockan;Quelle heure est-il?
+f-klockan-ar-tre;Il est trois heures.
+f-klockan-fem;À cinq heures.
+f-halv-fyra;Trois heures et demie.
+f-vilken-dag-ar-det-idag;On est quel jour aujourd'hui?
+f-idag-ar-det-mandag;Aujourd'hui, on est lundi.
+f-vilket-datum-ar-det-idag;On est le combien aujourd'hui?
+f-pa-mandag;Lundi prochain.;På måndag, nästa måndag.
+f-om-en-timme;Dans une heure.
+f-for-en-vecka-sedan;Il y a une semaine.
+f-hur-lange;Combien de temps?
+nasta-vecka;la semaine prochaine
+i-ar;cette année
+forra-aret;l'année dernière
+
+# --- lokalt: klockslag i talspråk, franska helger ---
++;l'après-midi (m);eftermiddag (också: på eftermiddagen);1;s
++;minuit;midnatt, klockan tolv på natten;2;o
++;et quart;kvart över (trois heures et quart = kvart över tre);2;f
++;moins le quart;kvart i (quatre heures moins le quart = kvart i fyra);2;f
++;quinze jours;två veckor (fransmän räknar femton dagar);2;f
++;le jour férié;helgdag, röd dag (mycket är stängt);2;s
++;le 14 Juillet;nationaldagen den 14 juli;2;f
++;faire le pont;att ta ledigt på klämdagen (ordagrant: göra bron);3;f
++;la rentrée;skolstarten i september, när vardagen börjar om efter sommaren;3;s
++;Noël;jul;2;o

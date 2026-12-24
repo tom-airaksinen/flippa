@@ -1,0 +1,91 @@
+# Spanska (Spanien) till master/09-hotell.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- boka och checka in ---
+hotell;el hotel
+vandrarhem;el albergue;vandrarhem (också: härbärge för pilgrimer)
+rum;la habitación
+enkelrum;la habitación individual
+dubbelrum;la habitación doble
+reception;la recepción
+receptionist;el recepcionista;receptionist
+nyckel;la llave
+vaning;la planta;våning, plan (också: växt)
+hiss;el ascensor
+trappa;la escalera
+korridor;el pasillo
+incheckning;el check-in;incheckning (på hotell, på skylt också: entrada)
+utcheckning;el check-out;utcheckning (från hotell, på skylt också: salida)
+dygn;-
+overnatta;pasar la noche
+pris-per-natt;el precio por noche
+frukost;el desayuno
+betalning;el pago
+deposition;la fianza
+
+# --- i rummet ---
+sang;la cama
+dubbelsang;la cama de matrimonio
+kudde;la almohada
+tacke;la manta;filt (täcke heter el edredón)
+lakan;la sábana
+handduk;la toalla
+dusch;la ducha
+toalett;los servicios;toalett (på restaurang och offentliga platser, skyltas också aseos)
+toalettpapper;el papel higiénico
+tval;el jabón
+schampo;el champú {un champú, dos champús}
+hartork;el secador de pelo
+varmvatten;el agua caliente
+luftkonditionering;el aire acondicionado
+uppvarmning;la calefacción
+balkong;el balcón
+utsikt;las vistas;utsikt (con vistas al mar = med havsutsikt)
+ljus;la luz
+wifi;el wifi
+losenord;la contraseña
+eluttag;el enchufe
+laddare;el cargador
+kassaskap;la caja fuerte
+stadning;la limpieza
+stada;limpiar;att städa, göra rent
+ovasen;el ruido
+bagageforvaring;la consigna
+tvattinrattning;la lavandería
+pool;la piscina
+
+# --- fraser ---
+f-jag-har-bokat-ett-rum;Tengo una reserva a nombre de…;Jag har en bokning i namnet …
+f-har-ni-lediga-rum;¿Tienen habitaciones libres?
+f-for-tva-natter;Una habitación doble para dos noches.;Ett dubbelrum för två nätter.
+f-hur-mycket-kostar-rummet-per;¿Cuánto cuesta la habitación por noche?
+f-ingar-frukost;¿El desayuno está incluido?
+f-vad-ar-losenordet-till-wifi;¿Cuál es la contraseña del wifi?
+f-nar-ar-det-frukost;¿A qué hora es el desayuno?
+f-nar-ska-man-checka-ut;¿A qué hora hay que dejar la habitación?
+f-jag-checkar-ut-idag;Dejo la habitación hoy.
+f-kan-jag-fa-nyckeln;¿Me da la llave, por favor?
+f-kan-jag-lamna-bagaget-har;¿Podemos dejar el equipaje aquí?;Kan vi lämna bagaget här?
+f-pa-vilken-vaning;¿En qué planta?
+f-fungerar-inte;El aire acondicionado no funciona.;Luftkonditioneringen fungerar inte.
+f-det-finns-inget-varmvatten;No hay agua caliente.
+f-kan-jag-fa-en-handduk;Necesitamos otra toalla.;Vi behöver en handduk till.
+f-kan-jag-byta-rum;¿Puedo cambiar de habitación?
+f-det-ar-mycket-ovasen-i;Hay mucho ruido en la habitación.
+f-vack-mig-klockan-sju-tack;¿Me puede despertar a las siete, por favor?;Kan ni väcka mig klockan sju, tack?
+
+# --- lokalt: spanska boendeformer och det man frågar efter ---
++;el parador;parador (statligt hotell i slott, kloster eller annan historisk byggnad);2;s
++;la pensión;pensionat (enkelt och billigt);3;s
++;la casa rural;lantligt boende, gårdshotell;3;s
++;el apartamento turístico;semesterlägenhet;2;s
++;alojarse;att bo, ta in (på hotell);2;v
++;media pensión;halvpension;2;f
++;pensión completa;helpension;3;f
++;No molestar;Stör ej (skylt på dörren);3;f
+# ur det gamla paketet
++;el hostal;pensionat, enklare hotell (inte vandrarhem);2;s
++;la tarjeta llave;nyckelkort;2;s
++;la planta baja;bottenvåning (i hissen: 0 eller B);2;s
++;el bufé;buffé;2;s

@@ -10,15 +10,15 @@
 # --- vara, göra, röra sig ---
 vara;бути {є (alla personer) · futurum буду, будеш, будуть}
 gora;робити
-ga;йти
+ga;йти;att gå (till fots, åt ett håll)
 ga-v;ходити
 aka;їздити
-komma;приходити
+komma;приходити;att komma (till fots)
 ga-in;заходити
 komma-tillbaka;повертатися
 stanna-kvar;залишатися
 lamna-kvar;залишати
-stanna;зупинятися
+stanna;зупинятися;att stanna, stoppa upp (också: ta in på hotell)
 springa;бігти
 sta;стояти
 sitta;сидіти
@@ -92,18 +92,19 @@ tvatta;мити
 kla-pa-sig;одягатися
 alska;любити
 alska-v;кохати
-falla-i-smaken;подобатися
+falla-i-smaken;подобатися;att falla i smaken (мені подобається = jag gillar)
 kunna;могти
 kunna-v;вміти
 vara-tvungen;мусити
 kanna;відчувати
+kanna-nagon;-
 skratta;сміятися
 grata;плакати
 le;усміхатися
 traffa;зустрічати
 hoppas;сподіватися
 vara-radd;боятися
-bli;ставати
+bli;ставати;att bli (också: ställa sig)
 handa;траплятися {трапляється, трапляються · perf. трапитися}
 roka;курити
 

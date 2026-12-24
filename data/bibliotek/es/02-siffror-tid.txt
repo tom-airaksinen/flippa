@@ -1,0 +1,152 @@
+# Spanska (Spanien) till master/02-siffror-tid.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- siffror ---
+noll;cero
+ett;uno
+tva;dos
+tre;tres
+fyra;cuatro
+fem;cinco
+sex;seis
+sju;siete
+atta;ocho
+nio;nueve
+tio;diez
+elva;once
+tolv;doce
+tretton;trece
+fjorton;catorce
+femton;quince
+sexton;dieciséis
+sjutton;diecisiete
+arton;dieciocho
+nitton;diecinueve
+tjugo;veinte
+tjugoen;veintiuno
+trettio;treinta
+fyrtio;cuarenta
+femtio;cincuenta
+sextio;sesenta
+sjuttio;setenta
+attio;ochenta
+nittio;noventa
+hundra;cien
+tvahundra;doscientos
+femhundra;quinientos
+tusen;mil
+miljon;el millón
+tal;el número
+forsta;primero
+andra;segundo
+tredje;tercero
+sista;último
+nasta;próximo
+halft;la mitad
+en-och-en-halv;uno y medio
+
+# --- dagar ---
+dag;el día
+vecka;la semana
+manad;el mes
+ar;el año
+mandag;el lunes
+tisdag;el martes
+onsdag;el miércoles
+torsdag;el jueves
+fredag;el viernes
+lordag;el sábado
+sondag;el domingo
+helg;el fin de semana
+arbetsdag;el día laborable
+helgdag;el día festivo;helgdag, röd dag
+idag;hoy
+i-morgon;mañana
+i-gar;ayer
+i-overmorgon;pasado mañana
+i-forrgar;anteayer
+nu;ahora
+sedan;después
+tidigt;temprano
+sent;tarde
+snart;pronto
+alltid;siempre
+aldrig;nunca
+ofta;a menudo
+ibland;a veces
+sallan;pocas veces
+redan;ya
+annu;todavía
+lange;mucho tiempo
+varje-dag;todos los días
+
+# --- dygnet och klockan ---
+morgon;la mañana;morgon, förmiddag
+kvall;la tarde;eftermiddag, tidig kväll (från lunch till mörkret)
+natt;la noche;kväll, natt (efter mörkrets inbrott)
+klockan-tolv-pa-dagen;el mediodía
+pa-morgonen;por la mañana;på morgonen, på förmiddagen
+pa-dagen;de día;på dagen, medan det är ljust
+pa-kvallen;por la tarde;på eftermiddagen, tidigt på kvällen
+pa-natten;por la noche;på kvällen, på natten
+tid;el tiempo;tid (också: väder)
+timme;la hora
+minut;el minuto
+sekund;el segundo
+klocka;el reloj
+kvart;el cuarto de hora;kvart (en kvarts timme)
+en-halvtimme;media hora
+
+# --- månader och årstider ---
+januari;enero
+februari;febrero
+mars;marzo
+april;abril
+maj;mayo
+juni;junio
+juli;julio
+augusti;agosto
+september;septiembre
+oktober;octubre
+november;noviembre
+december;diciembre
+var;la primavera
+sommar;el verano
+host;el otoño
+vinter;el invierno
+datum;la fecha
+fodelsedag;el cumpleaños
+semester;las vacaciones
+lov;las vacaciones escolares;skollov
+
+# --- fraser ---
+f-vad-ar-klockan;¿Qué hora es?
+f-klockan-ar-tre;Son las tres.
+f-klockan-fem;A las cinco.
+f-halv-fyra;Las tres y media.
+f-vilken-dag-ar-det-idag;¿Qué día es hoy?
+f-idag-ar-det-mandag;Hoy es lunes.
+f-vilket-datum-ar-det-idag;¿Qué fecha es hoy?
+f-pa-mandag;Nos vemos el lunes.;Vi ses på måndag.
+f-om-en-timme;dentro de una hora;om en timme
+f-for-en-vecka-sedan;hace una hora;för en timme sedan
+f-hur-lange;¿Cuánto tiempo?
+nasta-vecka;la semana que viene
+i-ar;este año
+forra-aret;el año pasado
+
+# --- lokalt: klockslag i talspråk, spanska helger ---
++;Es la una.;Klockan är ett. (bara ett står i singular: es la una, son las dos);2;f
++;las ocho y cuarto;kvart över åtta;2;f
++;las ocho menos cuarto;kvart i åtta;2;f
++;en punto;prick, på slaget (a las dos en punto);3;f
++;la madrugada;småtimmarna, natten efter midnatt (las tres de la madrugada);2;s
++;la siesta;siesta, middagsvila (många butiker stänger mellan två och fem);2;s
++;quince días;två veckor (spanjoren räknar femton dagar);3;f
++;la Semana Santa;påskveckan, stilla veckan (processioner i hela landet);2;s
++;la Nochebuena;julafton;3;s
++;la Nochevieja;nyårsafton (tolv vindruvor vid tolvslaget);3;s
+# ur det gamla paketet
++;¿A qué hora?;Hur dags?;1;f
++;de … a …;från … till …;2;f

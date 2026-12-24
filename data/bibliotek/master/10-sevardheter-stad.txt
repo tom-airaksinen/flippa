@@ -8,7 +8,7 @@
 stad;stad;city|town;1;s
 centrum;centrum;centre|center;1;s
 gata;gata;street;1;s
-torg;torg (också: yta);square|area;1;s
+torg;torg;square|area;1;s
 aveny;aveny, bred huvudgata;avenue;3;s
 grand;gränd;lane|alley;3;s
 stadsdel;stadsdel, område;district|area|neighbourhood|region;2;s
@@ -20,7 +20,7 @@ bank;bank;bank;2;s
 bankomat;bankomat;ATM|cash machine;1;s
 post;post, postkontor;post office|mail|post;2;s
 bibliotek;bibliotek;library;3;s
-gathorn;gathörn (också: horn);corner|horn;3;s
+gathorn;gathörn;corner|horn;3;s
 by;by;village;2;s
 huvudstad;huvudstad;capital;2;s
 invanare;invånare;inhabitant|resident|dweller;3;s
@@ -33,7 +33,7 @@ museum;museum;museum;1;s
 kyrka;kyrka;church;1;s
 katedral;katedral, domkyrka;cathedral;2;s
 kloster;kloster;monastery|convent;2;s
-slott;slott, borg (också: lås);castle|lock;1;s
+slott;slott, borg;castle|lock;1;s
 fastning;fästning;fortress;2;s
 palats;palats;palace;2;s
 monument;monument, staty;monument|memorial;2;s
@@ -43,12 +43,12 @@ utstallning;utställning;exhibition|exposition|show;2;s
 galleri;galleri;gallery;3;s
 tavla;tavla, målning;painting|picture;2;s
 konst;konst;art;2;s
-historia;historia (också: berättelse);history|story;2;s
+historia;historia;history|story;2;s
 kultur;kultur;culture;3;s
-arkitektur;arkitektur;architecture;3;s
+arkitektur;arkitektur;architecture;3;m
 arhundrade;århundrade;century;3;s
 krig;krig;war;2;s
-fred;fred (också: värld);peace|world;2;s
+fred;fred;peace|world;2;m
 gamla-stan;gamla stan;;1;f
 guidad-tur;guidad tur, utflykt;excursion|tour;1;s
 guide;guide;guide;2;s
@@ -69,10 +69,10 @@ promenera;att promenera, vara ute och gå;walk|stroll;1;v
 promenad;promenad;walk|stroll|outing;2;s
 
 # --- väderstreck ---
-norr;norr (också: midnatt);north|midnight;3;s
-soder;söder;south;3;s
-oster;öster (också: soluppgång);east|sunrise;3;s
-vaster;väster (också: solnedgång);west|sunset;3;s
+norr;norr;north|midnight;3;m
+soder;söder;south;3;m
+oster;öster;east|sunrise;3;m
+vaster;väster;west|sunset;3;m
 
 # --- fraser ---
 f-var-ligger;Var ligger …?;;1;f

@@ -1,0 +1,117 @@
+# Spanska till master/20-familj-jobb-skola.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+# pojke: el niño står på barn. studera-v: aprender står i lektion 04. rakna: contar står i lektion 04.
+
+# --- familj och släkt ---
+familj;la familia
+slakt;los familiares;släkt, anhöriga
+foraldrar;los padres
+mamma;la madre;mamma, mor
+pappa;papá
+far;el padre
+son;el hijo
+dotter;la hija
+bror;el hermano
+syster;la hermana
+barn;el niño;barn, pojke
+barn-2;los niños
+man;el hombre
+make;el marido
+kvinna;la mujer;kvinna (också: fru, mi mujer = min fru)
+fru;la esposa;fru, hustru (något formellare än mi mujer)
+kille;el chico
+pojkvan;el novio;pojkvän (också: brudgum)
+tjej;la chica
+flickvan;la novia;flickvän (också: brud)
+pojke;-
+flicka;la niña
+mormor;la abuela
+morfar;el abuelo
+barnbarn;el nieto
+morbror;el tío;morbror, farbror (vardagligt också: snubbe)
+moster;la tía
+kusin;el primo
+slakting;el pariente
+brollop;la boda
+franskild;divorciado
+leksak;el juguete
+
+# --- arbete ---
+arbete;el trabajo
+yrke;la profesión
+kollega;el compañero;kollega, kamrat (på jobbet eller i skolan)
+chef;el jefe
+kontor;la oficina
+foretag;la empresa
+lon;el sueldo
+arbetslos;en paro;arbetslös (estoy en paro = jag är arbetslös)
+pension;la jubilación;pension (att vara pensionerad)
+erfarenhet;la experiencia
+tjana;cobrar;att få lön, tjäna (också: att ta betalt)
+larare;el profesor
+ingenjor;el ingeniero
+programmerare;el programador
+byggnadsarbetare;el albañil;byggnadsarbetare, murare
+jurist;el abogado;jurist, advokat
+journalist;el periodista
+konstnar;el artista
+militar;el soldado;soldat, militär (person)
+
+# --- skola ---
+skola;el colegio;skola (grundskola)
+universitet;la universidad
+forskola;la guardería;förskola, dagis
+lektion;la clase;lektion (också: klass, klassrum)
+klass;el curso;årskurs, läsår (också: kurs)
+elev;el alumno
+student;el estudiante
+studera;estudiar;att studera, plugga
+studera-v;-
+prov;el examen
+betyg;la nota;betyg (också: anteckning)
+laxa;los deberes
+skrivhafte;el cuaderno
+penna;el bolígrafo;kulspetspenna, bläckpenna
+blyertspenna;el lápiz
+larobok;el libro de texto
+ordbok;el diccionario
+sida;la página
+rast;el recreo;rast (i skolan)
+fel;el error
+exempel;el ejemplo
+ovning;el ejercicio
+bokstav;la letra
+mening;la frase
+oversatta;traducir
+upprepa;repetir
+rakna;-
+
+# --- fraser ---
+f-har-du-barn;¿Tienes hijos?
+f-jag-har-tva-barn;Tengo dos hijos.
+f-det-har-ar-min-man;Este es mi marido.
+f-det-har-ar-min-fru;Esta es mi mujer.
+f-var-jobbar-du;¿Dónde trabajas?
+f-jag-studerar;Estudio español.;Jag studerar spanska.
+f-har-du-syskon;¿Tienes hermanos?
+f-jag-ar-gift;Estoy casado.;Jag är gift. (en kvinna säger casada)
+f-jag-ar-ingenjor;Soy ingeniero.;Jag är ingenjör. (en kvinna säger ingeniera)
+f-jag-ar-student;Soy estudiante.
+f-jag-ar-pensionar;Estoy jubilado.;Jag är pensionär. (en kvinna säger jubilada)
+f-hur-stavas-det;¿Cómo se escribe?
+f-jag-har-gjort-ett-fel;Me he equivocado.
+f-halsa-dina-foraldrar;¡Recuerdos a tus padres!
+f-vilken-klass-gar-du-i;¿En qué curso estás?
+
+# --- lokalt ---
++;los hijos;barn (ens egna, söner och döttrar);1;s
++;mamá;mamma;1;s
++;la pareja;partner, sambo (också: par);2;s
++;los suegros;svärföräldrar;3;s
++;el cuñado;svåger;3;s
++;el instituto;högstadie- och gymnasieskola (12–18 år);2;s
++;el maestro;lärare (i förskola och på lågstadiet);3;s
++;el boli;kulspetspenna (vardagligt);3;s
++;el autónomo;egenföretagare (vanlig anställningsform i Spanien);3;s
++;las oposiciones;uttagningsprov till offentliga tjänster (många pluggar till dem i åratal);3;s

@@ -1,0 +1,102 @@
+# Tyska till master/08-bil-buss-cykel.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- bil och väg ---
+bil;das Auto
+bil-2;der Pkw;personbil (formellt, i text och på skyltar)
+biluthyrning;die Autovermietung
+hyra;mieten
+korkort;der Führerschein
+forare;der Fahrer {der Fahrer, die Fahrer}
+kora;Auto fahren;att köra bil
+vag;der Weg;väg (också: stig, gångväg)
+motorvag;die Autobahn;motorväg
+korsning;die Kreuzung
+trafikljus;die Ampel
+bro;die Brücke
+tunnel;der Tunnel
+vagmarke;das Verkehrsschild;vägmärke, trafikskylt
+hastighet;die Geschwindigkeit
+fartgrans;das Tempolimit
+trafik;der Verkehr
+bilko;der Stau
+parkering;der Parkplatz
+parkera;parken
+bensinmack;die Tankstelle
+bensin;das Benzin {das Benzin, kein Plural}
+diesel;der Diesel
+hjul;das Rad;hjul (också vardagligt: cykel)
+dack;der Reifen
+motor;der Motor
+bromsar;die Bremse;broms
+ratt;das Lenkrad;ratt
+bagagelucka;der Kofferraum;bagagelucka, bagageutrymme
+navigator;das Navi
+boter;das Bußgeld
+bilverkstad;die Autowerkstatt
+lastbil;der Lkw;lastbil (uttalas el-ka-ve)
+motorcykel;das Motorrad
+svanga;abbiegen {sein};att svänga (av)
+riktning;die Richtung
+avstand;die Entfernung
+kilometer;der Kilometer
+vanster;linke;vänster (die linke Seite)
+hoger;rechte;höger (die rechte Seite)
+
+# --- buss och lokaltrafik ---
+buss;der Bus
+sparvagn;die Straßenbahn
+tradbuss;der Oberleitungsbus;trådbuss (kort: O-Bus, ovanlig i Tyskland)
+taxi;das Taxi
+hallplats;die Haltestelle
+busstation;der Busbahnhof
+linje;die Linie
+resa;die Fahrt;resa, färd
+kontrollant;der Kontrolleur
+nasta-hallplats;nächste Haltestelle
+andhallplats;die Endhaltestelle
+rusningstid;der Berufsverkehr;rusningstrafik, rusningstid
+
+# --- cykel och till fots ---
+cykel;das Fahrrad
+cykla;Rad fahren
+cykelbana;der Radweg
+hjalm;der Helm
+elsparkcykel;der E-Scooter
+fotgangare;der Fußgänger
+overgangsstalle;der Zebrastreifen
+gangtunnel;die Unterführung
+trottoar;der Gehweg
+till-fots;zu Fuß
+ga-over;überqueren
+
+# --- fraser ---
+f-var-ar-busshallplatsen;Wo ist die Bushaltestelle?
+f-vilken-buss-gar-till-centrum;Welcher Bus fährt ins Zentrum?
+f-hur-tar-jag-mig-till;Wie komme ich zum Bahnhof?;Hur tar jag mig till stationen?
+f-stanna-har-tack;Halten Sie bitte hier.
+f-till-den-har-adressen-tack;Zu dieser Adresse, bitte.
+f-jag-vill-hyra-en-bil;Ich möchte ein Auto mieten.
+f-vad-kostar-hyran-per-dygn;Was kostet die Miete pro Tag?
+f-var-kan-jag-parkera;Wo kann ich parken?
+f-var-ligger-narmaste-mack;Wo ist die nächste Tankstelle?
+f-full-tank-tack;Einmal volltanken, bitte.
+f-ska-ni-av-vid-nasta;Steigen Sie an der nächsten Haltestelle aus?
+f-kan-ni-ringa-efter-en;Können Sie mir ein Taxi rufen?
+f-ar-det-langt-att-ga;Ist es weit zu Fuß?
+f-bilen-har-gatt-sonder;Ich habe eine Panne.;Bilen har gått sönder. (ordagrant: Jag har ett haveri.)
+f-jag-har-fatt-punktering;Ich habe einen Platten.
+f-far-man-parkera-har;Darf man hier parken?
+
+# --- lokalt: skyltar längs vägen och biljetter ombord ---
++;die Ausfahrt;avfart (på motorvägen), utfart;1;s
++;die Umleitung;omledning (gul skylt);2;s
++;die Baustelle;vägarbete, byggarbetsplats;2;s
++;die Einbahnstraße;enkelriktad gata;2;s
++;das Parkhaus;parkeringshus;2;s
++;die Raststätte;rastplats med mack och restaurang vid motorvägen;2;s
++;die Panne;motorstopp, haveri;2;s
++;der Fahrschein;biljett (i buss och spårvagn);2;s
++;entwerten;att stämpla biljetten (i automaten ombord);3;v
++;der Strafzettel;p-bot, böteslapp;3;s

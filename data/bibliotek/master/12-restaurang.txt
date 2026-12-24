@@ -16,13 +16,13 @@ servitris;servitris;waitress;3;s
 kock;kock;cook|chef;3;s
 bestalla;att beställa;order|book;1;v
 bestallning;beställning;order;2;s
-nota;nota (också: konto, ställning i match);bill|account|score;1;s
+nota;nota;bill|account|score;1;s
 dricks;dricks;tip|gratuity;2;s
 kontanter;kontanter;cash;1;s
 betalkort;betalkort;card;1;s
 vaxel;växel (pengar tillbaka), rest;change|rest|remainder;2;s
 portion;portion;portion|serving;2;s
-lunch;lunch (dagens huvudmål);lunch|dinner;1;s
+lunch;lunch;lunch|dinner;1;s
 middag;middag, kvällsmat;dinner|supper;1;s
 ata-frukost;att äta frukost;breakfast;2;v
 ata-lunch;att äta lunch;lunch|dine;2;v
@@ -39,7 +39,7 @@ stekt;stekt;fried|roasted;2;a
 kokt;kokt;boiled|cooked;2;a
 ugnsbakad;ugnsbakad;baked;3;a
 grillad;grillad;;3;f
-ra;rå (också: fuktig);raw|damp|moist;3;a
+ra;rå;raw|damp|moist;3;a
 farsk;färsk, fräsch;fresh;2;a
 
 # --- smak ---
@@ -49,7 +49,7 @@ salt;salt (adjektiv);salty|salted;2;a
 sot;söt;sweet;2;a
 sur;sur;sour;3;a
 bitter;bitter;bitter;3;a
-stark;stark, het (om mat, också: vass);spicy|sharp|hot;2;a
+stark;stark, het (om mat);spicy|sharp|hot;2;a
 hungrig;hungrig;hungry;1;a
 matt;mätt;full|satiated|sated;2;a
 vegetarisk;vegetarisk;vegetarian;2;a

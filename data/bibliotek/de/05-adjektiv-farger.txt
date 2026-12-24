@@ -1,0 +1,115 @@
+# Tyska till master/05-adjektiv-farger.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+# Adjektivet är också adverb på tyska: schlecht = dålig och dåligt.
+
+# --- färger ---
+farg;die Farbe
+rod;rot
+bla;blau
+ljusbla;hellblau
+gul;gelb
+gron;grün
+svart;schwarz
+vit;weiß
+gra;grau
+brun;braun
+orange;orange
+rosa;rosa
+lila;lila
+gyllene;golden
+ljus;hell
+mork;dunkel
+fargad;farbig
+
+# --- storlek och form ---
+stor;groß;stor, lång (om person)
+liten;klein;liten, kort (om person)
+lang;lang
+kort;kurz
+hog;hoch;hög
+lag;niedrig;låg
+bred;breit
+smal;schmal;smal
+tjock;dick
+tunn;dünn
+tung;schwer;tung, också: svår
+latt;leicht;lätt (inte tung, inte svår)
+rund;rund
+full;voll
+tom;leer
+hel;ganz
+
+# --- bra och dålig ---
+bra;gut
+snall;freundlich;snäll, vänlig
+dalig;schlecht;dålig, dåligt
+vacker;schön
+ny;neu
+gammal;alt
+ung;jung
+snabb;schnell;snabb, snabbt
+langsam;langsam;långsam, långsamt
+dyr;teuer
+billig;billig
+varm;warm
+het;heiß
+kall;kalt
+ren;sauber
+smutsig;schmutzig
+vat;nass
+torr;trocken
+hard;hart
+mjuk;weich
+stark;stark
+svag;schwach
+oppen;offen
+stangd;geschlossen
+ratt;richtig
+fel;falsch
+viktig;wichtig
+intressant;interessant
+trakig;langweilig
+glad;lustig;rolig, lustig, munter
+enkel;einfach
+svar;schwierig
+mojlig;möglich
+fardig;fertig
+lugn;ruhig
+tyst;leise;tyst, lågmäld
+hogljudd;laut
+farlig;gefährlich
+saker;sicher;säker, trygg (också: säker på sin sak)
+kand;bekannt
+vanlig;normal;vanlig, normal
+konstig;komisch
+bekvam;bequem;bekväm
+gratis;kostenlos
+nodvandig;nötig
+battre;besser
+bast;am besten
+storre;größer
+underbar;wunderbar
+trevlig;nett;trevlig, snäll
+
+# --- fraser ---
+f-det-ar-valdigt-vackert;Das ist sehr schön.
+f-det-ar-for-dyrt;Das ist zu teuer.
+f-vad-bra-toppen;Super!
+f-vilken-farg;Welche Farbe?
+f-vilken-fin-dag;Was für ein schöner Tag!
+f-det-ar-inte-svart;Das ist nicht schwer.
+f-det-ar-intressant;Das ist interessant.
+f-allt-ar-klart;Alles ist fertig.
+f-ratt-det-stammer;Das stimmt.
+
+# --- lokalt: vardagliga omdömen och färguttryck ---
++;toll;jättebra, häftig (vardagligt);1;a
++;günstig;prisvärd, billig;2;a
++;bunt;färgglad, brokig;2;a
++;eng;trång;2;a
++;nicht schlecht;inte illa;2;f
++;schick;snygg, elegant;3;a
++;dreckig;skitig (vardagligt);3;a
++;Schwarz-Rot-Gold;svart, rött, guld (tyska flaggans färger);3;f
++;blau sein;att vara full (ordagrant: vara blå);3;f

@@ -1,0 +1,88 @@
+# Tyska till master/09-hotell.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- boka och checka in ---
+hotell;das Hotel
+vandrarhem;die Jugendherberge
+rum;das Zimmer;rum
+enkelrum;das Einzelzimmer
+dubbelrum;das Doppelzimmer
+reception;die Rezeption
+receptionist;der Rezeptionist {der Rezeptionist, die Rezeptionisten};receptionist
+nyckel;der Schlüssel
+vaning;der Stock {im ersten Stock};våning (im ersten Stock = en trappa upp)
+hiss;der Aufzug
+trappa;die Treppe
+korridor;der Flur
+incheckning;die Anreise;ankomst, incheckning (på hotell)
+utcheckning;die Abreise;avresa, utcheckning (från hotell)
+dygn;die Übernachtung;övernattning, hotellnatt
+overnatta;übernachten
+pris-per-natt;der Preis pro Nacht
+frukost;das Frühstück
+betalning;die Zahlung
+deposition;die Kaution
+
+# --- i rummet ---
+sang;das Bett
+dubbelsang;das Doppelbett
+kudde;das Kissen
+tacke;die Bettdecke;täcke
+lakan;das Bettlaken
+handduk;das Handtuch
+dusch;die Dusche
+toalett;die Toilette
+toalettpapper;das Toilettenpapier
+tval;die Seife
+schampo;das Shampoo
+hartork;der Föhn
+varmvatten;das Warmwasser
+luftkonditionering;die Klimaanlage {die Klimaanlage, die Klimaanlagen}
+uppvarmning;die Heizung {die Heizung, die Heizungen}
+balkong;der Balkon
+utsikt;die Aussicht
+ljus;das Licht
+wifi;das WLAN;wifi (uttalas ve-lan)
+losenord;das Passwort
+eluttag;die Steckdose
+laddare;das Ladegerät
+kassaskap;der Safe
+stadning;die Reinigung
+stada;putzen
+ovasen;der Lärm
+bagageforvaring;die Gepäckaufbewahrung
+tvattinrattning;die Wäscherei
+pool;der Pool
+
+# --- fraser ---
+f-jag-har-bokat-ett-rum;Ich habe ein Zimmer reserviert.
+f-har-ni-lediga-rum;Haben Sie noch ein Zimmer frei?
+f-for-tva-natter;Für zwei Nächte.
+f-hur-mycket-kostar-rummet-per;Was kostet das Zimmer pro Nacht?
+f-ingar-frukost;Ist das Frühstück inklusive?
+f-vad-ar-losenordet-till-wifi;Wie ist das WLAN-Passwort?
+f-nar-ar-det-frukost;Wann gibt es Frühstück?
+f-nar-ska-man-checka-ut;Bis wann muss man auschecken?
+f-jag-checkar-ut-idag;Ich reise heute ab.
+f-kan-jag-fa-nyckeln;Kann ich bitte den Schlüssel haben?
+f-kan-jag-lamna-bagaget-har;Kann ich mein Gepäck hier lassen?
+f-pa-vilken-vaning;In welchem Stock?
+f-fungerar-inte;Die Heizung funktioniert nicht.;Värmen fungerar inte.
+f-det-finns-inget-varmvatten;Es gibt kein warmes Wasser.
+f-kan-jag-fa-en-handduk;Kann ich noch ein Handtuch bekommen?
+f-kan-jag-byta-rum;Kann ich das Zimmer wechseln?
+f-det-ar-mycket-ovasen-i;Im Zimmer ist es sehr laut.
+f-vack-mig-klockan-sju-tack;Wecken Sie mich bitte um sieben Uhr.
+
+# --- lokalt: tyska boendeformer och det man möter på hotellet ---
++;das Erdgeschoss;bottenvåning (E i hissen, första våningen ligger en trappa upp);1;s
++;die Pension;pensionat (litet, ofta familjedrivet);2;s
++;die Ferienwohnung;semesterlägenhet (förkortas FeWo);2;s
++;Zimmer frei;lediga rum (skylt);2;f
++;der Gasthof;värdshus med rum (på landet);3;s
++;das Hostel;hostel (enklare vandrarhem i städerna);3;s
++;die Halbpension;halvpension (frukost och middag ingår);3;s
++;der Meldeschein;inskrivningsblankett (fylls i vid ankomst);3;s
++;die Bettwäsche {die Bettwäsche, kein Plural};sängkläder (ingår inte alltid i semesterlägenheter);3;s
++;Bitte nicht stören;Stör ej (skylt på dörren);3;f

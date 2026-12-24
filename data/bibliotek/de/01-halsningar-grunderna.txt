@@ -1,0 +1,122 @@
+# Tyska till master/01-halsningar-grunderna.txt
+# Kärnrader:  id;tyska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;tyska;svenska;prio;klass
+
+# --- hälsa och ta farväl ---
+hej;hallo
+hej-2;guten Tag
+god-morgon;guten Morgen
+god-kvall;guten Abend
+god-natt;gute Nacht
+hej-da;auf Wiedersehen
+hej-da-2;tschüss
+vi-ses;bis bald;vi ses (snart)
+vi-ses-i-morgon;bis morgen
+valkommen;herzlich willkommen
+ha-det-bra;alles Gute
+lycka-till;viel Glück
+
+# --- artighet ---
+tack;danke
+tack-sa-mycket;vielen Dank
+varsagod;bitte;snälla, tack (när man ber om något), varsågod
+ursakta;Entschuldigung;ursäkta, förlåt
+forlat;entschuldige
+ursakta-mig;Entschuldigen Sie;ursäkta mig (artigt, för att få uppmärksamhet)
+ingen-orsak;gern geschehen
+det-gor-inget;das macht nichts
+ja;ja
+nej;nein
+kanske;vielleicht
+bra;okay;okej, bra
+sjalvklart;natürlich
+garna;gern
+
+# --- presentera sig ---
+namn;der Name;namn
+efternamn;der Nachname
+f-vad-heter-du;Wie heißt du?
+f-vad-heter-ni;Wie heißen Sie?;Vad heter ni? (artigt)
+f-jag-heter;Ich heiße Anna.;Jag heter Anna.
+f-trevligt-att-traffas;Freut mich.
+f-hur-ar-laget;Wie geht's?
+f-bra-tack;Gut, danke.
+f-och-du;Und du?
+f-och-ni;Und Sie?;Och ni? (artigt)
+f-sadar;Es geht so.
+f-varifran-kommer-du;Woher kommst du?
+f-jag-kommer-fran-sverige;Ich komme aus Schweden.
+sverige;Schweden
+landet;Deutschland;Tyskland
+svensk;der Schwede, die Schwedin
+landsman;der Deutsche, die Deutsche;tysk (person)
+spraket;Deutsch;tyska (språket)
+svenska;Schwedisch
+engelska;Englisch
+
+# --- pronomen och frågeord ---
+jag;ich
+du;du
+han;er
+hon;sie;hon, de (med stor bokstav, Sie: artigt ni)
+det;es
+vi;wir
+ni;ihr;ni (flera som man duar)
+de;-
+det-har;das;det här, det där, detta
+vem;wer
+f-vad;was
+var;wo
+vart;wohin
+varifran;woher
+nar;wann
+varfor;warum
+hur;wie
+hur-mycket;wie viel;hur mycket, hur många (wie viele)
+vilken;welcher;vilken (welcher, welche, welches)
+vems;wessen
+
+# --- förstå varandra ---
+tala;sprechen
+forsta;verstehen
+veta;wissen
+vilja;wollen
+ha;haben
+sprak;die Sprache
+ord;das Wort
+fraga;die Frage
+svar;die Antwort
+finns;es gibt;det finns
+finns-inte;es gibt kein;det finns ingen, det finns inget
+har;hier
+dar;dort
+man-kan;man kann
+man-far-inte;man darf nicht
+man-maste;man muss
+
+# --- fraser ---
+f-jag-forstar-inte;Ich verstehe nicht.
+f-jag-vet-inte;Ich weiß nicht.
+f-talar-ni-engelska;Sprechen Sie Englisch?
+f-jag-talar-lite;Ich spreche ein bisschen Deutsch.;Jag talar lite tyska.
+f-langsammare-tack;Langsamer, bitte.
+f-vad-ar-det-har;Was ist das?
+f-var-ar-toaletten;Wo ist die Toilette?
+f-jag-har-en-fraga;Ich habe eine Frage.
+f-kan-ni-saga-det-en;Können Sie das bitte wiederholen?
+f-vad-betyder-det;Was bedeutet das?
+f-hur-sager-man;Wie sagt man das auf Deutsch?;Hur säger man det på tyska?
+f-jag-lar-mig;Ich lerne Deutsch.;Jag lär mig tyska.
+f-kan-ni-skriva-det;Können Sie das aufschreiben?
+
+# --- lokalt: tyska hälsningar och tilltal ---
++;Tut mir leid.;Jag är ledsen, förlåt.;1;f
++;Wie bitte?;Hursa?, Vad sa du?;1;f
++;Bitte schön!;Varsågod! (när man räcker över något);2;f
++;alles klar;okej, uppfattat;2;f
++;Herr Müller;herr Müller (artigt tilltal: Herr och efternamn);2;f
++;Frau Müller;fru Müller (artigt tilltal till alla vuxna kvinnor);2;f
++;der Vorname;förnamn;2;s
++;Moin!;Hej! (i norra Tyskland, hela dagen);3;f
++;Grüß Gott!;God dag! (i södra Tyskland);3;f
++;Servus!;Hej!, Hej då! (i Bayern);3;f

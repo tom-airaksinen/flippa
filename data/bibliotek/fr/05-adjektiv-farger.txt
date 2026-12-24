@@ -1,0 +1,115 @@
+# Franska till master/05-adjektiv-farger.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- färger ---
+farg;la couleur
+rod;rouge
+bla;bleu
+ljusbla;bleu clair {böjs inte}
+gul;jaune
+gron;vert
+svart;noir
+vit;blanc
+gra;gris
+brun;marron {böjs inte};brun (om hår: brun)
+orange;orange {böjs inte}
+rosa;rose
+lila;violet
+gyllene;doré
+ljus;clair
+mork;sombre;mörk (om färg: foncé)
+fargad;coloré {coloré, colorée, colorés, colorées};färgglad, färgad
+
+# --- storlek och form ---
+stor;grand;stor, lång (om person)
+liten;petit;liten, kort (om person)
+lang;long
+kort;court
+hog;haut;hög
+lag;bas;låg
+bred;large
+smal;étroit
+tjock;gros;tjock, stor (tjock om tyg och skivor: épais)
+tunn;mince;tunn, smal (om person)
+tung;lourd
+latt;léger;lätt (inte tung)
+rund;rond
+full;plein
+tom;vide
+hel;entier
+
+# --- bra och dålig ---
+bra;bon;bra, god
+snall;gentil;snäll
+dalig;mauvais
+vacker;beau
+ny;nouveau
+gammal;vieux
+ung;jeune
+snabb;rapide
+langsam;lent
+dyr;cher
+billig;pas cher
+varm;chaud;varm, het
+het;-
+kall;froid
+ren;propre
+smutsig;sale
+vat;mouillé
+torr;sec
+hard;dur
+mjuk;doux;mjuk, len, mild
+stark;fort
+svag;faible
+oppen;ouvert;öppen (också på skylt: öppet)
+stangd;fermé;stängd (också på skylt: stängt)
+ratt;juste;rätt, riktig
+fel;faux;fel, oriktig, falsk
+viktig;important
+intressant;intéressant
+trakig;ennuyeux
+glad;joyeux;glad, munter
+enkel;facile;enkel, lätt (inte svår)
+svar;difficile
+mojlig;possible
+fardig;prêt
+lugn;calme
+tyst;silencieux
+hogljudd;bruyant
+farlig;dangereux
+saker;sûr
+kand;connu
+vanlig;courant
+konstig;bizarre
+bekvam;confortable;bekväm
+gratis;gratuit
+nodvandig;nécessaire
+battre;meilleur {meilleur, meilleure, meilleurs, meilleures};bättre (adjektiv, adverbet heter mieux)
+bast;le meilleur
+storre;plus grand
+underbar;magnifique
+trevlig;agréable
+
+# --- fraser ---
+f-det-ar-valdigt-vackert;C'est très beau.
+f-det-ar-for-dyrt;C'est trop cher.
+f-vad-bra-toppen;Super!
+f-vilken-farg;Quelle couleur?
+f-vilken-fin-dag;Quelle belle journée!
+f-det-ar-inte-svart;Ce n'est pas difficile.
+f-det-ar-intressant;C'est intéressant.
+f-allt-ar-klart;Tout est prêt.
+f-ratt-det-stammer;C'est ça!
+
+# --- lokalt: vardagliga omdömen ---
++;sympa {sympa, sympas};trevlig, schysst (om person eller ställe, vardagligt);1;a
++;joli;söt, fin, vacker;1;a
++;drôle;rolig, lustig;2;a
++;pratique;praktisk, smidig;2;a
++;génial;jättebra, toppen;2;a
++;pas mal;inte illa, rätt bra (franskt beröm);2;f
++;moche;ful (vardagligt);3;a
++;nul;urdålig, värdelös (vardagligt);3;a
++;chouette;kul, fin (vardagligt);3;a
++;bleu, blanc, rouge;blått, vitt, rött (trikolorens färger);3;f

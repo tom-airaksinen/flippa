@@ -1,0 +1,120 @@
+# Italienska till master/13-mat-dryck.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- baslivsmedel ---
+mat;il cibo
+livsmedel;gli alimentari;livsmedel, matvaror (också: livsmedelsbutik)
+brod;il pane
+smor;il burro
+matolja;l'olio (m);matolja, olja
+ost;il formaggio
+mjolk;il latte
+agg;l'uovo (m) {un uovo, due uova}
+graddfil;la panna acida;gräddfil
+yoghurt;lo yogurt
+ris;il riso
+pasta;la pasta
+grot;il porridge;gröt (havregrynsgröt)
+mjol;la farina
+socker;lo zucchero
+salt;il sale
+peppar;il pepe
+honung;il miele
+sylt;la marmellata
+sas;la salsa
+smorgas;il panino;smörgås (fylld fralla)
+bit;il pezzo
+
+# --- kött och fisk ---
+kott;la carne
+kyckling;il pollo
+flaskkott;la carne di maiale
+notkott;il manzo
+fisk;il pesce
+korv;la salsiccia
+varmkorv;il würstel
+skinka;il prosciutto
+
+# --- grönsaker ---
+gronsaker;la verdura
+potatis;la patata
+tomat;il pomodoro
+gurka;il cetriolo
+lok;la cipolla
+vitlok;l'aglio (m)
+morot;la carota
+kal;il cavolo
+rodbeta;la barbabietola
+svamp;il fungo
+bonor;i fagioli
+majs;il mais
+pumpa;la zucca
+
+# --- frukt och bär ---
+frukt;la frutta
+apple;la mela
+paron;la pera
+banan;la banana
+apelsin;l'arancia (f)
+citron;il limone
+vindruvor;l'uva (f);vindruvor (singular på italienska)
+jordgubbar;le fragole
+korsbar;le ciliegie
+hallon;i lamponi
+plommon;la prugna
+vattenmelon;l'anguria (f)
+honungsmelon;il melone
+persika;la pesca;persika (också: fiske)
+bar;i frutti di bosco;bär (skogsbär)
+not;la noce;nöt, valnöt
+
+# --- dryck och sött ---
+dryck;la bevanda
+vatten;l'acqua (f)
+mineralvatten;l'acqua minerale (f) {un'acqua minerale, due acque minerali}
+kolsyrat-vatten;l'acqua frizzante (f)
+vatten-utan-kolsyra;l'acqua naturale (f)
+juice;il succo
+te;il tè
+kaffe;il caffè;kaffe (en espresso om man inte säger annat)
+ol;la birra
+vin;il vino
+rodvin;il vino rosso
+vitt-vin;il vino bianco
+alkohol;l'alcol (m)
+is;il ghiaccio
+glass;il gelato
+tarta;la torta
+bakelse;il pasticcino
+choklad;il cioccolato
+godis;la caramella
+kakor;i biscotti
+bulle;il cornetto;söt giffel till frukosten (Italiens bulle, i norr la brioche)
+paj;la crostata;paj (söt, med sylt eller frukt)
+pizza;la pizza
+
+# --- fraser ---
+f-jag-ar-hungrig;Ho fame.
+f-jag-ar-torstig;Ho sete.
+f-kaffe-med-mjolk-tack;Un caffè macchiato, per favore.;Kaffe med lite mjölk, tack.
+f-ett-glas-vatten-tack;Un bicchiere d'acqua, per favore.
+f-te-utan-socker;Tè senza zucchero.
+f-vad-ar-det-har-for;E questo che cos'è?
+f-jag-ater-inte-kott;Non mangio carne.
+f-ar-det-starkt;È piccante?
+f-vill-du-ha-mer;Ne vuoi ancora?
+f-tack-jag-ar-matt;Grazie, sono pieno.;Tack, jag är mätt. (en kvinna säger piena)
+f-ett-halvt-kilo-tomater-tack;Mezzo chilo di pomodori, per favore.
+
+# --- lokalt: det italienska vardagsköket ---
++;il cappuccino;cappuccino (dricks på förmiddagen, inte efter maten);1;s
++;il sugo;pastasås (tomatsås eller köttsås);2;s
++;l'olio d'oliva (m) {-};olivolja;2;f
++;la mozzarella;mozzarella;2;s
++;il parmigiano;parmesanost;2;s
++;il prosciutto crudo;lufttorkad skinka;2;f
++;la spremuta;färskpressad juice (oftast apelsin);2;s
++;la panna;grädde;3;s
++;la polenta;majsgröt (basmat i norra Italien);3;s
++;lo spritz;drink med prosecco och bitter (till aperitivon);3;s

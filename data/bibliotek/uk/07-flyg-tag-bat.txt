@@ -33,7 +33,7 @@ bli-forsenad;запізнюватися
 installd;скасований
 vanta;чекати
 aka;їхати
-komma-fram;приїжджати
+komma-fram;приїжджати;att komma fram (med fordon)
 avga;відправлятися
 byta;пересідати {пересідаю, пересідаєш, пересідають · perf. пересісти}
 byte;пересадка

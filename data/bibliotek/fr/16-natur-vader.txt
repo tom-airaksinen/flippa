@@ -1,0 +1,93 @@
+# Franska till master/16-natur-vader.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- väder ---
+vader;la météo;väder, väderrapport
+sol;le soleil
+mane;la lune
+himmel;le ciel
+moln;le nuage
+regn;la pluie
+sno;la neige
+vind;le vent
+dimma;le brouillard
+askvader;l'orage (m)
+aska;le tonnerre
+frost;le gel
+hetta;la chaleur;hetta, värme
+grad;le degré
+vaderprognos;les prévisions météo
+klimat;le climat
+luft;l'air (m)
+solig;ensoleillé
+molnig;nuageux
+regnig;pluvieux
+fuktig;humide
+klar;dégagé;klar, molnfri (om himlen)
+varmt;il fait chaud;det är varmt
+kallt;il fait froid;det är kallt
+hett;il fait très chaud;det är hett
+lysa;briller
+blasa;souffler
+frysa;geler;att frysa (till is)
+
+# --- landskap ---
+natur;la nature
+berg;la montagne
+kulle;la colline
+skog;la forêt
+trad;l'arbre (m)
+blomma;la fleur
+gras;l'herbe (f)
+lov;la feuille
+aker;le champ
+flod;la rivière;flod, å (som rinner ut i en annan flod)
+sjo;le lac
+vattenfall;la cascade
+grotta;la grotte
+dal;la vallée
+stig;le sentier
+jord;la terre
+sten;la pierre
+eld;le feu
+stjarna;l'étoile (f)
+varld;le monde
+vaxa;pousser;att växa (om växter)
+
+# --- ute i naturen ---
+vandring;la randonnée
+talt;la tente
+sovsack;le sac de couchage
+lagereld;le feu de camp
+camping;le camping
+naturreservat;la réserve naturelle;naturreservat
+
+# --- fraser ---
+f-vad-ar-det-for-vader;Quel temps fait-il aujourd'hui?
+f-det-ar-varmt-idag;Il fait chaud aujourd'hui.
+f-det-ar-kallt-idag;Il fait froid aujourd'hui.
+f-det-regnar;Il pleut.
+f-det-snoar;Il neige.
+f-jag-fryser;J'ai froid.
+f-jag-ar-varm-jag-svettas;J'ai chaud, je transpire.
+f-solen-skiner;Le soleil brille.
+f-hur-blir-vadret-i-morgon;Quel temps va-t-il faire demain?
+f-hur-manga-grader-ar-det;Il fait combien de degrés?
+f-minus-fem;Moins cinq.
+f-det-blaser-hart;Il y a beaucoup de vent.
+f-det-blir-aska;Il va y avoir de l'orage.
+f-sa-vackert;Que c'est beau!
+f-vadret-ar-underbart;Il fait un temps magnifique.
+
+# --- lokalt: franska landskap och väder ---
++;Il fait beau.;Det är fint väder.;1;f
++;pleuvoir {il pleut · il a plu};att regna;2;v
++;neiger {il neige · il a neigé};att snöa;2;v
++;la canicule;värmebölja;2;s
++;le fleuve;flod (som rinner ut i havet, t.ex. la Seine och la Loire);2;s
++;les Alpes (f pl.);Alperna;2;s
++;le mont Blanc;Mont Blanc (Västeuropas högsta berg);3;s
++;le mistral;mistralen (kall nordanvind i Provence);3;s
++;la lavande;lavendel (Provences blomma);3;s
++;le muguet;liljekonvalj (ges bort den 1 maj);3;s

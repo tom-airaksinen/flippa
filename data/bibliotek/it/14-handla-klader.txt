@@ -1,0 +1,99 @@
+# Italienska till master/14-handla-klader.txt
+# Kärnrader:  id;italienska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;italienska;svenska;prio;klass
+
+# --- i butiken ---
+affar;il negozio
+stormarknad;il supermercato
+marknad;il mercato
+kopcentrum;il centro commerciale
+pengar;i soldi
+pris;il prezzo
+rabatt;lo sconto
+rea;i saldi
+kvitto;lo scontrino
+pase;il sacchetto
+korg;il cestino
+forsaljare;il commesso;expedit, butiksbiträde
+kund;il cliente
+inkop;l'acquisto (m)
+present;il regalo
+storlek;la taglia;storlek (på kläder)
+provrum;il camerino
+prova;provarsi
+byte;-
+valutavaxling;il cambio valuta
+aterkop;il reso
+spendera;spendere
+passa;stare bene {sto bene, stiamo bene · sono stato bene};att passa, sitta bra (om kläder, också: att må bra)
+
+# --- kläder ---
+klader;i vestiti
+ha-pa-sig;indossare
+ta-pa;mettersi;att ta på sig (ett plagg)
+ta-av;togliersi;att ta av sig (ett plagg)
+skjorta;la camicia
+t-shirt;la maglietta
+byxor;i pantaloni
+jeans;i jeans
+shorts;i pantaloncini
+klanning;il vestito
+kjol;la gonna
+troja;il maglione
+jacka;la giacca
+kappa;il cappotto
+kostym;l'abito (m)
+strumpor;i calzini
+underklader;la biancheria intima
+mossa;il berretto
+hatt;il cappello
+halsduk;la sciarpa
+handskar;i guanti
+balte;la cintura
+ficka;la tasca
+knapp;il bottone
+blixtlas;la cerniera
+
+# --- skor och accessoarer ---
+skor;le scarpe
+kangor;gli scarponi
+gympaskor;le scarpe da ginnastica
+finskor;le scarpe eleganti;finskor
+stovlar;gli stivali
+sandaler;i sandali
+glasogon;gli occhiali
+paraply;l'ombrello (m)
+smycke;il gioiello
+ring;l'anello (m)
+bomull;il cotone
+ull;la lana
+lader;il cuoio;läder (i skor och bälten, i kläder säger man pelle)
+
+# --- fraser ---
+f-jag-tittar-bara;Sto solo guardando, grazie.
+f-kan-jag-prova;Posso provarlo?
+f-jag-tar-den;Lo prendo.
+f-kontant-eller-kort;Contanti o carta?
+f-var-ar-provrummet;Dov'è il camerino?
+f-har-ni-en-storre-storlek;Ha una taglia più grande?
+f-har-ni-den-i-en;Ce l'ha in un altro colore?
+f-den-passar-mig;Mi sta bene.
+f-den-ar-for-stor-for;Mi sta grande.
+f-den-ar-for-liten-for;Mi sta piccolo.
+f-vilken-storlek-har-ni;Che taglia porta?
+f-behover-ni-en-pase;Le serve un sacchetto?
+f-kan-jag-fa-kvittot;Posso avere lo scontrino?
+f-hur-lange-har-ni-oppet;Fino a che ora siete aperti?
+f-kan-jag-fa-det-billigare;Mi fa un po' di sconto?
+f-jag-vill-lamna-tillbaka-den;Vorrei restituire questo.
+
+# --- lokalt: handla i Italien ---
++;l'euro (m) {un euro, due euro};euro;1;s
++;il centesimo;cent;3;s
++;il mercatino;liten marknad, loppmarknad;2;s
++;la bancarella;marknadsstånd;3;s
++;la tabaccheria;tobaksaffär (säljer också bussbiljetter och frimärken);2;s
++;l'edicola (f);tidningskiosk;3;s
++;il giubbotto;kortare jacka (vardaglig, sportig);3;s
++;fatto a mano;handgjord;3;f
++;chiuso per ferie;semesterstängt (skylt, vanlig i augusti);3;f

@@ -7,7 +7,7 @@
 # --- boka och checka in ---
 hotell;hotell;hotel;1;s
 vandrarhem;vandrarhem;hostel;2;s
-rum;rum (på hotell, också: nummer);room|number;1;s
+rum;rum (på hotell);room|number;1;s
 enkelrum;enkelrum;;2;f
 dubbelrum;dubbelrum;;1;f
 reception;reception;reception;1;s
@@ -37,20 +37,20 @@ dusch;dusch;shower;1;s
 toalett;toalett;toilet|lavatory;1;s
 toalettpapper;toalettpapper;;2;f
 tval;tvål;soap;2;s
-schampo;schampo;shampoo;2;s
+schampo;schampo;shampoo;2;m
 hartork;hårtork;hair dryer|hairdryer;3;s
 varmvatten;varmvatten;;2;f
-luftkonditionering;luftkonditionering;air conditioner|conditioner;2;s
-uppvarmning;uppvärmning, värme;heating;3;s
+luftkonditionering;luftkonditionering;air conditioner|conditioner;2;m
+uppvarmning;uppvärmning, värme;heating;3;m
 balkong;balkong;balcony;2;s
 utsikt;utsikt;view|species|kind;2;s
-ljus;ljus, belysning (också: elström i vardagstal);light;2;s
+ljus;ljus, belysning;light;2;s
 wifi;wifi;;1;f
 losenord;lösenord;password;1;s
 eluttag;eluttag;socket|outlet;2;s
-laddare;laddare (vardagligt);charg|exercise;2;s
+laddare;laddare;charg|exercise;2;s
 kassaskap;kassaskåp;safe;3;s
-stadning;städning;cleaning|tidying;3;s
+stadning;städning;cleaning|tidying;3;m
 stada;att städa;clean|tidy|clear;3;v
 ovasen;oväsen, buller;noise;3;s
 bagageforvaring;bagageförvaring;;3;f

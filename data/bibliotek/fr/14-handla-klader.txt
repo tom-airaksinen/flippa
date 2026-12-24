@@ -1,0 +1,100 @@
+# Franska till master/14-handla-klader.txt
+# Kärnrader:  id;franska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;franska;svenska;prio;klass
+
+# --- i butiken ---
+affar;le magasin
+stormarknad;le supermarché
+marknad;le marché
+kopcentrum;le centre commercial
+pengar;l'argent (m)
+pris;le prix
+rabatt;la réduction
+rea;les soldes (m pl.)
+kvitto;le ticket de caisse
+pase;le sachet;påse (liten, i butik)
+korg;le panier
+forsaljare;le vendeur
+kund;le client
+inkop;l'achat (m)
+present;le cadeau
+storlek;la taille;storlek (på kläder)
+provrum;la cabine d'essayage
+prova;-
+byte;l'échange (m);byte (av en vara)
+valutavaxling;le bureau de change;växlingskontor
+aterkop;le remboursement;återbetalning, pengarna tillbaka
+spendera;dépenser
+passa;aller bien;att passa, sitta bra (om kläder)
+
+# --- kläder ---
+klader;les vêtements (m pl.)
+ha-pa-sig;-
+ta-pa;enfiler;att dra på sig, ta på (ett plagg)
+ta-av;enlever
+skjorta;la chemise
+t-shirt;le tee-shirt
+byxor;le pantalon;byxor (på franska i singular)
+jeans;le jean
+shorts;le short
+klanning;la robe
+kjol;la jupe
+troja;le pull
+jacka;la veste
+kappa;le manteau
+kostym;le costume
+strumpor;les chaussettes (f pl.)
+underklader;les sous-vêtements (m pl.)
+mossa;le bonnet
+hatt;le chapeau
+halsduk;l'écharpe (f)
+handskar;les gants (m pl.)
+balte;la ceinture
+ficka;la poche
+knapp;le bouton
+blixtlas;la fermeture éclair
+
+# --- skor och accessoarer ---
+skor;les chaussures (f pl.)
+kangor;les bottines (f pl.);kängor (korta stövlar)
+gympaskor;les baskets (f pl.)
+finskor;les escarpins (m pl.);pumps, finskor med klack
+stovlar;les bottes (f pl.)
+sandaler;les sandales (f pl.)
+glasogon;les lunettes (f pl.)
+paraply;le parapluie
+smycke;le bijou
+ring;la bague
+bomull;le coton
+ull;la laine
+lader;le cuir
+
+# --- fraser ---
+f-jag-tittar-bara;Je regarde juste, merci.;Jag tittar bara, tack.
+f-kan-jag-prova;Je peux essayer?
+f-jag-tar-den;Je le prends.
+f-kontant-eller-kort;En espèces ou par carte?
+f-var-ar-provrummet;Où sont les cabines d'essayage?
+f-har-ni-en-storre-storlek;Vous avez la taille au-dessus?
+f-har-ni-den-i-en;Vous l'avez dans une autre couleur?
+f-den-passar-mig;Ça me va bien.
+f-den-ar-for-stor-for;C'est trop grand pour moi.
+f-den-ar-for-liten-for;C'est trop petit pour moi.
+f-vilken-storlek-har-ni;Vous faites quelle taille?
+f-behover-ni-en-pase;Vous voulez un sac?
+f-kan-jag-fa-kvittot;Je peux avoir le ticket?
+f-hur-lange-har-ni-oppet;Vous êtes ouverts jusqu'à quelle heure?
+f-kan-jag-fa-det-billigare;Vous pouvez me faire un prix?
+f-jag-vill-lamna-tillbaka-den;Je voudrais rendre cet article.
+
+# --- lokalt: pengar, butiker och franska plagg ---
++;l'euro (m);euro;1;s
++;le centime;cent (hundradels euro);2;s
++;la pointure;skostorlek;2;s
++;la boulangerie;bageri;1;s
++;le tabac;tobaksaffär (säljer också frimärken och biljetter);3;s
++;faire les courses;att handla mat;2;f
++;le marché aux puces;loppmarknad;3;s
++;la friperie;second hand-butik;3;s
++;la marinière;randig bretagnetröja;3;s
++;le béret;basker;3;s

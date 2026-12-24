@@ -1,0 +1,111 @@
+# Spanska (Spanien) till master/08-bil-buss-cykel.txt
+# Kärnrader:  id;spanska;svenska (bara när masterns svenska ska bytas)
+# Lokala ord: +;spanska;svenska;prio;klass
+
+# --- bil och väg ---
+bil;el coche
+bil-2;el automóvil
+biluthyrning;el alquiler de coches
+hyra;alquilar
+korkort;el carnet de conducir
+forare;el conductor
+kora;conducir
+vag;la carretera;väg, landsväg (för bilar)
+motorvag;la autopista;motorväg
+korsning;el cruce
+trafikljus;el semáforo
+bro;el puente;bro (också: klämdag mellan helgdag och helg)
+tunnel;el túnel
+vagmarke;la señal de tráfico
+hastighet;la velocidad
+fartgrans;el límite de velocidad
+trafik;el tráfico
+bilko;el atasco
+parkering;el aparcamiento
+parkera;aparcar
+bensinmack;la gasolinera
+bensin;la gasolina
+diesel;el gasóleo;diesel (på pumpen står gasóleo eller diésel)
+hjul;la rueda
+dack;el neumático
+motor;el motor
+bromsar;los frenos
+ratt;el volante;ratt
+bagagelucka;el maletero;bagagelucka
+navigator;el navegador
+boter;la multa
+bilverkstad;el taller;bilverkstad, verkstad
+lastbil;el camión
+motorcykel;la moto
+svanga;girar
+riktning;el sentido;riktning, körriktning
+avstand;la distancia
+kilometer;el kilómetro
+vanster;la izquierda;vänster, vänster sida (a la izquierda = till vänster)
+hoger;la derecha;höger, höger sida (a la derecha = till höger)
+
+# --- buss och lokaltrafik ---
+buss;el autobús
+sparvagn;el tranvía
+tradbuss;el trolebús
+taxi;el taxi
+hallplats;la parada
+busstation;la estación de autobuses
+linje;la línea
+resa;el trayecto
+kontrollant;-
+nasta-hallplats;la próxima parada
+andhallplats;la última parada
+rusningstid;la hora punta
+
+# --- cykel och till fots ---
+cykel;la bicicleta;cykel (vardagligt: la bici)
+cykla;ir en bicicleta
+cykelbana;el carril bici
+hjalm;el casco
+elsparkcykel;el patinete eléctrico
+fotgangare;el peatón
+overgangsstalle;el paso de peatones
+gangtunnel;el paso subterráneo
+trottoar;la acera
+till-fots;a pie
+ga-over;cruzar
+
+# --- fraser ---
+f-var-ar-busshallplatsen;¿Dónde está la parada de autobús?
+f-vilken-buss-gar-till-centrum;¿Qué autobús va al centro?
+f-hur-tar-jag-mig-till;¿Cómo se va a la estación?;Hur tar jag mig till stationen?
+f-stanna-har-tack;Pare aquí, por favor.
+f-till-den-har-adressen-tack;A esta dirección, por favor.
+f-jag-vill-hyra-en-bil;Quería alquilar un coche.;Jag skulle vilja hyra en bil.
+f-vad-kostar-hyran-per-dygn;¿Cuánto cuesta por día?;Vad kostar det per dag?
+f-var-kan-jag-parkera;¿Dónde puedo aparcar?
+f-var-ligger-narmaste-mack;¿Dónde está la gasolinera más cercana?
+f-full-tank-tack;Lleno, por favor.
+f-ska-ni-av-vid-nasta;¿Baja en la próxima?
+f-kan-ni-ringa-efter-en;¿Me puede pedir un taxi?
+f-ar-det-langt-att-ga;¿Está lejos para ir andando?
+f-bilen-har-gatt-sonder;El coche se ha averiado.
+f-jag-har-fatt-punktering;He pinchado una rueda.
+f-far-man-parkera-har;¿Se puede aparcar aquí?
+
+# --- lokalt: spanska vägar, skyltar och biljetter ---
++;la autovía;motorväg utan tull (autopista har ofta vägtull);2;s
++;la zona azul;blå zon (avgiftsbelagd gatuparkering med tidsgräns);2;s
++;sin plomo;blyfri (bensin, på pumpen: sin plomo 95);2;f
++;ceda el paso;väjningsplikt (på skylt);3;f
++;el desvío;omledning, avfart (på skylt);3;s
++;la grúa;bärgningsbil (felparkerade bilar bärgas snabbt);3;s
++;el billete sencillo;enkelbiljett (i buss och tunnelbana);2;s
++;la tarjeta de transporte;resekort (laddas och blippas ombord);2;s
+# ur det gamla paketet
++;el peaje;vägtull;1;s
++;la carretera nacional;landsväg, riksväg;3;s
++;la rotonda;rondell;2;s
++;la curva;kurva;3;s
++;repostar;att tanka;2;v
++;He alquilado un coche.;Jag har hyrt en bil.;2;f
++;¿El seguro está incluido?;Ingår försäkringen?;2;f
++;¿Hay peaje en esta carretera?;Är det vägtull på den här vägen?;3;f
++;Gire a la izquierda.;Sväng vänster.;2;f
++;El coche no arranca.;Bilen startar inte.;3;f
