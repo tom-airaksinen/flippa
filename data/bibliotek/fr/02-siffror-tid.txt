@@ -118,7 +118,7 @@ vinter;l'hiver (m)
 datum;la date
 fodelsedag;l'anniversaire (m)
 semester;les vacances (f pl.)
-lov;les vacances scolaires;skollov
+lov;les vacances scolaires (f pl.);skollov
 
 # --- fraser ---
 f-vad-ar-klockan;Quelle heure est-il?

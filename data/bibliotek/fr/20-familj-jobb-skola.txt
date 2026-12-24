@@ -69,7 +69,7 @@ studera;faire des études {je fais, nous faisons · j'ai fait};att studera, plug
 studera-v;étudier;att studera (ett ämne)
 prov;l'examen (m)
 betyg;la note
-laxa;les devoirs
+laxa;les devoirs (m pl.)
 skrivhafte;le cahier
 penna;le stylo
 blyertspenna;le crayon

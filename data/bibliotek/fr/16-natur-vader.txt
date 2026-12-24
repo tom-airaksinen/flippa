@@ -17,7 +17,7 @@ aska;le tonnerre
 frost;le gel
 hetta;la chaleur;hetta, värme
 grad;le degré
-vaderprognos;les prévisions météo
+vaderprognos;les prévisions météo (f pl.)
 klimat;le climat
 luft;l'air (m)
 solig;ensoleillé

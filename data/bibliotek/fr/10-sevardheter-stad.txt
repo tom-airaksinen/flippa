@@ -52,7 +52,7 @@ guidad-tur;la visite guidée;guidad tur, visning
 guide;le guide
 intradesbiljett;le billet d'entrée
 fritt-intrade;entrée libre
-oppettider;les horaires d'ouverture
+oppettider;les horaires d'ouverture (m pl.)
 stangt;-
 oppet;-
 foto;la photo
