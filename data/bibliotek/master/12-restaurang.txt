@@ -1,0 +1,88 @@
+# namn: Restaurang & kafé
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: landets klassiska rätter, skålar och bordsskick
+
+# --- på restaurangen ---
+restaurang;restaurang;restaurant;1;s
+kafe;kafé;cafe|café|coffeehouse;1;s
+bar;bar;bar;2;s
+lunchrestaurang;lunchrestaurang, matsal;canteen|dining room|cafeteria;3;s
+bord;bord (på restaurang);table;1;s
+meny;meny;menu;1;s
+servitor;servitör;waiter;2;s
+servitris;servitris;waitress;3;s
+kock;kock;cook|chef;3;s
+bestalla;att beställa;order|book;1;v
+bestallning;beställning;order;2;s
+nota;nota (också: konto, ställning i match);bill|account|score;1;s
+dricks;dricks;tip|gratuity;2;s
+kontanter;kontanter;cash;1;s
+betalkort;betalkort;card;1;s
+vaxel;växel (pengar tillbaka), rest;change|rest|remainder;2;s
+portion;portion;portion|serving;2;s
+lunch;lunch (dagens huvudmål);lunch|dinner;1;s
+middag;middag, kvällsmat;dinner|supper;1;s
+ata-frukost;att äta frukost;breakfast;2;v
+ata-lunch;att äta lunch;lunch|dine;2;v
+ata-middag;att äta middag;dine|supper|dinner;2;v
+
+# --- rätter och tillagning ---
+ratt;rätt, maträtt;dish|course;1;s
+forratt;förrätt, tilltugg;appetizer|snack|starter;2;s
+varmratt;varmrätt, huvudrätt;;2;f
+efterratt;efterrätt;dessert;1;s
+soppa;soppa;soup;1;s
+sallad;sallad;salad|lettuce;1;s
+stekt;stekt;fried|roasted;2;a
+kokt;kokt;boiled|cooked;2;a
+ugnsbakad;ugnsbakad;baked;3;a
+grillad;grillad;;3;f
+ra;rå (också: fuktig);raw|damp|moist;3;a
+farsk;färsk, fräsch;fresh;2;a
+
+# --- smak ---
+smak;smak;taste|flavour|flavor;2;s
+god;god, välsmakande;tasty|delicious;1;a
+salt;salt (adjektiv);salty|salted;2;a
+sot;söt;sweet;2;a
+sur;sur;sour;3;a
+bitter;bitter;bitter;3;a
+stark;stark, het (om mat, också: vass);spicy|sharp|hot;2;a
+hungrig;hungrig;hungry;1;a
+matt;mätt;full|satiated|sated;2;a
+vegetarisk;vegetarisk;vegetarian;2;a
+allergi;allergi;allergy;2;s
+
+# --- på bordet ---
+tallrik;tallrik;plate;1;s
+gaffel;gaffel;fork;1;s
+kniv;kniv;knife;1;s
+sked;sked;spoon;1;s
+glas;glas (dricksglas);glass|tumbler;1;s
+kopp;kopp;cup;1;s
+vinglas;vinglas;wine glass|glass|goblet;3;s
+flaska;flaska;bottle;1;s
+servett;servett;napkin|serviette;3;s
+
+# --- fraser ---
+f-ett-bord-for-tva-tack;Ett bord för två, tack.;;1;f
+f-kan-jag-fa-menyn;Kan jag få menyn?;;1;f
+f-jag-tar;Jag tar …;;1;f
+f-notan-tack;Notan, tack.;;1;f
+f-kan-jag-betala-med-kort;Kan jag betala med kort?;;1;f
+f-smaklig-maltid;Smaklig måltid!;;1;f
+f-det-var-jattegott;Det var jättegott.;;1;f
+f-vad-rekommenderar-ni;Vad rekommenderar ni?;;2;f
+f-ar-det-ledigt-har;Är det ledigt här?;;2;f
+f-jag-ar-vegetarian;Jag är vegetarian.;;2;f
+f-jag-ar-allergisk-mot;Jag är allergisk mot …;;2;f
+f-utan-kott-tack;Utan kött, tack.;;2;f
+f-en-ol-till-tack;En öl till, tack.;;2;f
+f-ata-har-eller-ta-med;Äta här eller ta med?;;2;f
+f-jag-tar-med-det;Jag tar med det.;;2;f
+f-vi-vill-betala-var-for;Vi vill betala var för sig.;;3;f
+f-det-har-har-jag-inte;Det här har jag inte beställt.;;3;f
+f-behall-vaxeln;Behåll växeln.;;3;f
+f-har-ni-en-meny-pa;Har ni en meny på engelska?;;3;f

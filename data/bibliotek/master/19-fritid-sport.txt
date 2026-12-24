@@ -1,0 +1,81 @@
+# namn: Fritid & sport
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: landets folkmusik, hantverk, lag och sätt att umgås
+
+# --- fritid ---
+fritid;fritid;;1;f
+hobby;hobby;hobby;2;s
+vila;vila, ledighet;rest|relaxation|recreation;1;s
+fest;fest, party;party;2;s
+traff;träff, möte;meeting|encounter|appointment;2;s
+inbjudan;inbjudan;invitation;3;s
+klubb;klubb;club;3;s
+samla;att samla, plocka;collect|gather|pick;3;v
+traffas;att träffas, ses;meet;2;v
+
+# --- sport ---
+sport;sport, idrott;sport;1;s
+spel;spel, lek, match;game|play;1;s
+spela;att spela, leka;play;1;v
+boll;boll;ball;1;s
+fotboll;fotboll;football|soccer;1;s
+basket;basket;basketball;3;s
+volleyboll;volleyboll;volleyball;3;s
+tennis;tennis;tennis;3;s
+ishockey;ishockey;hockey;3;s
+simning;simning;swimming;2;s
+lopning;löpning;run|running;2;s
+springa;att springa (ofta eller fram och tillbaka), jogga;run;2;v
+skidor;skidor;ski;2;s
+skridskor;skridskor;skate;3;s
+gym;gym, idrottshall;gym|gymnasium|sports hall;2;s
+traning;träning;training|workout|practice;2;s
+trana;att träna;train|practise|practice|exercise;2;v
+lag;lag (också: kommando);team|command;2;s
+spelare;spelare;player;3;s
+match;match;match;2;s
+seger;seger;victory|win;2;s
+vinna;att vinna;win;2;v
+forlora;att förlora;lose;3;v
+supporter;supporter;fan|supporter;3;s
+stadion;stadion;stadium;3;s
+schack;schack;chess;3;s
+spelkort;spelkort, kortspel;card|map;3;s
+yoga;yoga;yoga;3;s
+fiske;fiske;fishing;3;s
+
+# --- musik, film och böcker ---
+musik;musik;music;1;s
+sang;sång, låt;song;1;s
+sjunga;att sjunga;sing;2;v
+dans;dans;dance;2;s
+dansa;att dansa;dance;2;v
+gitarr;gitarr;guitar;2;s
+konsert;konsert;concert;2;s
+bio;bio, film som konstform;cinema|movie|film;1;s
+film;film;film|movie;1;s
+tv-serie;tv-serie;series|serial;2;s
+bok;bok;book;1;s
+tidning;tidning;newspaper;3;s
+tidskrift;tidskrift, magasin;magazine|journal;3;s
+rita;att rita, måla;draw|paint;3;v
+
+# --- fraser ---
+f-vad-gor-du-pa-fritiden;Vad gör du på fritiden?;;1;f
+f-jag-tycker-om-att-lasa;Jag tycker om att läsa.;;1;f
+f-vi-gar-pa-bio;Vi går på bio!;;1;f
+f-garna;Gärna.;;1;f
+f-tyvarr-jag-kan-inte;Tyvärr, jag kan inte.;;1;f
+f-haller-du-pa-med-nagon;Håller du på med någon sport?;;2;f
+f-jag-spelar-fotboll;Jag spelar fotboll.;;2;f
+f-jag-spelar-gitarr;Jag spelar gitarr.;;2;f
+f-vill-du-folja-med-mig;Vill du följa med mig?;;2;f
+f-vilken-musik-lyssnar-du-pa;Vilken musik lyssnar du på?;;2;f
+f-jag-gillar-den-har-filmen;Jag gillar den här filmen.;;2;f
+f-ska-vi-ses-klockan-sju;Ska vi ses klockan sju?;;2;f
+f-det-var-jattekul;Det var jättekul.;;2;f
+f-vad-star-det;Vad står det? (i matchen);;3;f
+f-vem-vann;Vem vann?;;3;f
+f-vilket-lag-haller-du-pa;Vilket lag håller du på?;;3;f

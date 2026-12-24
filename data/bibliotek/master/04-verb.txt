@@ -1,0 +1,122 @@
+# namn: Vanliga verb
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: verb och uppmaningar utan rak svensk motsvarighet
+
+# --- vara, göra, röra sig ---
+vara;att vara;be;1;v
+gora;att göra;do|make;1;v
+ga;att gå (till fots, åt ett håll);go|walk;1;v
+ga-v;att gå (ofta eller fram och tillbaka);go|walk;2;v
+aka;att åka (ofta eller fram och tillbaka);ride|drive|go|travel;2;v
+komma;att komma (till fots);come|arrive;1;v
+ga-in;att gå in, titta in;enter|go in|come in|drop in|call;2;v
+komma-tillbaka;att komma tillbaka;return|come back;2;v
+stanna-kvar;att stanna kvar, bli kvar;stay|remain;2;v
+lamna-kvar;att lämna kvar;leave;3;v
+stanna;att stanna, stoppa upp (också: ta in på hotell);stop|stay;2;v
+springa;att springa;run;2;v
+sta;att stå;stand;2;v
+sitta;att sitta;sit;2;v
+ligga;att ligga;lie;2;v
+bara;att bära;carry|bear;3;v
+ta-med;att ta med, komma med (något);bring;2;v
+falla;att falla, ramla;fall;3;v
+
+# --- se, säga, tänka ---
+se;att se;see;1;v
+titta;att titta;look|watch;1;v
+hora;att höra;hear;1;v
+lyssna;att lyssna;listen;2;v
+saga;att säga;say|tell;1;v
+fraga;att fråga;ask;1;v
+svara;att svara;answer|reply|respond;2;v
+beratta;att berätta;tell|narrate;2;v
+tanka;att tänka;think;1;v
+tro;att tro, lita på;believe|trust;2;v
+minnas;att minnas, komma ihåg;remember;2;v
+glomma;att glömma;forget;2;v
+lasa;att läsa;read;1;v
+skriva;att skriva;write;1;v
+lara-sig;att lära sig (något), plugga in;learn|teach|study;1;v
+forklara;att förklara;explain;3;v
+visa;att visa;show;2;v
+ringa;att ringa;call|ring|phone;2;v
+betyda;att betyda;mean|signify;3;v
+tycka;att tycka, anse;consider|think|believe|reckon|deem;3;v
+halla-med;att hålla med;agree;3;v
+
+# --- ta, ge, börja ---
+ta;att ta;take;1;v
+ge;att ge;give;1;v
+fa;att få, ta emot;receive|get|obtain;1;v
+lagga;att lägga;put|place|lay;2;v
+stalla;att ställa;put|place|set|stand;3;v
+halla;att hålla;hold|keep;3;v
+oppna;att öppna;open;1;v
+stanga;att stänga;close|shut;1;v
+leta;att leta, söka;look for|search|seek;1;v
+hitta;att hitta;find;1;v
+tappa-bort;att tappa bort, förlora;lose;2;v
+betala;att betala;pay;1;v
+kosta;att kosta;cost;1;v
+salja;att sälja;sell;2;v
+anvanda;att använda;use;2;v
+hjalpa;att hjälpa;help;1;v
+be;att be (om något);ask|request|beg;1;v
+forsoka;att försöka, prova, smaka på;try|attempt|taste;2;v
+borja;att börja;begin|start;2;v
+sluta;att sluta, avsluta;finish|end|complete;2;v
+fortsatta;att fortsätta;continue;3;v
+byta;att byta, ändra;change|exchange;3;v
+valja;att välja;choose|select;2;v
+skicka;att skicka;send;2;v
+bjuda-in;att bjuda in;invite;3;v
+tacka;att tacka;thank;3;v
+
+# --- leva och må ---
+leva;att leva, bo;live;1;v
+arbeta;att arbeta;work;1;v
+vila;att vila, koppla av, vara ledig;rest|relax;2;v
+sova;att sova;sleep;1;v
+vakna;att vakna;wake;2;v
+stiga-upp;att stiga upp;get up|rise|stand up;3;v
+ata;att äta;eat;1;v
+dricka;att dricka;drink;1;v
+laga-mat;att laga mat, förbereda;cook|prepare;2;v
+tvatta;att tvätta, diska;wash;3;v
+kla-pa-sig;att klä på sig;dress|get dressed;3;v
+alska;att älska, tycka om;love|like;1;v
+alska-v;att älska (romantiskt);love;2;v
+falla-i-smaken;att falla i smaken (мені подобається = jag gillar);like|please|appeal;1;v
+kunna;att kunna, orka, ha möjlighet;can|be able;1;v
+kunna-v;att kunna (ha lärt sig);know how|be able|can|alternative form;2;v
+vara-tvungen;att vara tvungen, måste;must|have to|obliged;2;v
+kanna;att känna (en känsla, en doft);feel|sense;2;v
+skratta;att skratta;laugh;3;v
+grata;att gråta;cry|weep;3;v
+le;att le;smile;3;v
+traffa;att träffa, möta;meet;2;v
+hoppas;att hoppas;hope;3;v
+vara-radd;att vara rädd;fear|be afraid;3;v
+bli;att bli (också: ställa sig);become|stand;3;v
+handa;att hända;happen|occur;3;v
+roka;att röka;smoke;3;v
+
+# --- fraser ---
+f-vad-gor-du;Vad gör du?;;1;f
+f-jag-kan-inte;Jag kan inte.;;1;f
+f-jag-gillar-det;Jag gillar det.;;1;f
+f-nu-gar-vi;Nu går vi!;;1;f
+f-vanta-lite;Vänta lite!;;1;f
+f-kan-ni-hjalpa-mig;Kan ni hjälpa mig?;;1;f
+f-jag-bor-i-stockholm;Jag bor i Stockholm.;;1;f
+f-ursakta-kan-ni-saga-mig;Ursäkta, kan ni säga mig …;;2;f
+f-vart-gar-du;Vart går du?;;2;f
+f-kom-hit;Kom hit!;;2;f
+f-titta;Titta!;;2;f
+f-jag-vill-sova;Jag vill sova.;;2;f
+f-jag-minns-inte;Jag minns inte.;;2;f
+f-jag-har-glomt;Jag har glömt.;;2;f
+f-jag-alskar-dig;Jag älskar dig.;;2;f

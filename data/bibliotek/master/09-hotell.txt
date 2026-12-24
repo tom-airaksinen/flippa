@@ -1,0 +1,78 @@
+# namn: Hotell & boende
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: boendeformer som är typiska för landet, sådant man bör fråga efter
+
+# --- boka och checka in ---
+hotell;hotell;hotel;1;s
+vandrarhem;vandrarhem;hostel;2;s
+rum;rum (på hotell, också: nummer);room|number;1;s
+enkelrum;enkelrum;;2;f
+dubbelrum;dubbelrum;;1;f
+reception;reception;reception;1;s
+receptionist;receptionist, föreståndare;administrator|manager;3;s
+nyckel;nyckel;key;1;s
+vaning;våning;floor|storey|story;1;s
+hiss;hiss;lift|elevator;1;s
+trappa;trappa;stairs|staircase|ladder;2;s
+korridor;korridor;corridor|hallway;3;s
+incheckning;incheckning, ankomst (på hotell);;2;s
+utcheckning;utcheckning, avresa (från hotell);;2;s
+dygn;dygn;day|twenty-four hours;2;s
+overnatta;att övernatta;spend the night|stay overnight;2;v
+pris-per-natt;pris per natt;;2;f
+frukost;frukost;breakfast;1;s
+betalning;betalning;payment|pay;2;s
+deposition;deposition, pant;deposit|pledge|pawn|bail;3;s
+
+# --- i rummet ---
+sang;säng;bed;1;s
+dubbelsang;dubbelsäng;;2;f
+kudde;kudde;pillow|cushion;2;s
+tacke;täcke, filt;blanket|duvet|quilt;2;s
+lakan;lakan;sheet|bedsheet;3;s
+handduk;handduk;towel;1;s
+dusch;dusch;shower;1;s
+toalett;toalett;toilet|lavatory;1;s
+toalettpapper;toalettpapper;;2;f
+tval;tvål;soap;2;s
+schampo;schampo;shampoo;2;s
+hartork;hårtork;hair dryer|hairdryer;3;s
+varmvatten;varmvatten;;2;f
+luftkonditionering;luftkonditionering;air conditioner|conditioner;2;s
+uppvarmning;uppvärmning, värme;heating;3;s
+balkong;balkong;balcony;2;s
+utsikt;utsikt;view|species|kind;2;s
+ljus;ljus, belysning (också: elström i vardagstal);light;2;s
+wifi;wifi;;1;f
+losenord;lösenord;password;1;s
+eluttag;eluttag;socket|outlet;2;s
+laddare;laddare (vardagligt);charg|exercise;2;s
+kassaskap;kassaskåp;safe;3;s
+stadning;städning;cleaning|tidying;3;s
+stada;att städa;clean|tidy|clear;3;v
+ovasen;oväsen, buller;noise;3;s
+bagageforvaring;bagageförvaring;;3;f
+tvattinrattning;tvättinrättning;laundry;3;s
+pool;pool, simbassäng;swimming pool|pool|basin;2;s
+
+# --- fraser ---
+f-jag-har-bokat-ett-rum;Jag har bokat ett rum.;;1;f
+f-har-ni-lediga-rum;Har ni lediga rum?;;1;f
+f-for-tva-natter;För två nätter.;;1;f
+f-hur-mycket-kostar-rummet-per;Hur mycket kostar rummet per natt?;;1;f
+f-ingar-frukost;Ingår frukost?;;1;f
+f-vad-ar-losenordet-till-wifi;Vad är lösenordet till wifi?;;1;f
+f-nar-ar-det-frukost;När är det frukost?;;2;f
+f-nar-ska-man-checka-ut;När ska man checka ut?;;2;f
+f-jag-checkar-ut-idag;Jag checkar ut idag.;;2;f
+f-kan-jag-fa-nyckeln;Kan jag få nyckeln?;;2;f
+f-kan-jag-lamna-bagaget-har;Kan jag lämna bagaget här?;;2;f
+f-pa-vilken-vaning;På vilken våning?;;2;f
+f-fungerar-inte;… fungerar inte.;;2;f
+f-det-finns-inget-varmvatten;Det finns inget varmvatten.;;2;f
+f-kan-jag-fa-en-handduk;Kan jag få en handduk till?;;3;f
+f-kan-jag-byta-rum;Kan jag byta rum?;;3;f
+f-det-ar-mycket-ovasen-i;Det är mycket oväsen i rummet.;;3;f
+f-vack-mig-klockan-sju-tack;Väck mig klockan sju, tack.;;3;f

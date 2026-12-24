@@ -1,0 +1,84 @@
+# namn: Hus & hem
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: boendeformer, det som hör till ett hembesök i landet
+
+# --- huset ---
+hus;hus, byggnad (också: flerfamiljshus);house|building;1;s
+hem;hem, hus;home|house;1;s
+lagenhet;lägenhet;apartment|flat;1;s
+rum;rum;room;1;s
+kok;kök (också: kokkonst);kitchen|cuisine;1;s
+sovrum;sovrum;bedroom;2;s
+vardagsrum;vardagsrum;living room|drawing room|sitting room|parlour;2;s
+badrum;badrum (också: badkar);bath|bathroom|bathtub;1;s
+dorr;dörr;door;1;s
+fonster;fönster;window;1;s
+vagg;vägg;wall;2;s
+golv;golv;floor;2;s
+tak;tak (inomhus);ceiling;3;s
+tak-2;tak (yttertak);roof;3;s
+gard;gård, innergård;yard|courtyard|court;2;s
+tradgard;trädgård;garden|orchard;2;s
+staket;staket;fence;3;s
+garage;garage;garage;3;s
+kallare;källare;basement|cellar;3;s
+granne;granne;neighbour|neighbor;1;s
+vard;värd, ägare (till huset);owner|host|master|landlord;2;s
+hyra;hyra (substantiv);rent|lease;2;s
+renovering;renovering, reparation;repair|renovation;2;s
+mysig;mysig;cosy|cozy|comfortable;2;a
+
+# --- möbler och saker ---
+mobler;möbler;furniture;2;s
+bord;bord;table;1;s
+stol;stol;chair;1;s
+fatolj;fåtölj;armchair;3;s
+soffa;soffa;sofa|couch|divan;2;s
+skap;skåp, garderob;wardrobe|cupboard|closet|cabinet;2;s
+hylla;hylla;shelf;3;s
+spegel;spegel;mirror;2;s
+lampa;lampa;lamp;2;s
+matta;matta;carpet|rug;3;s
+gardin;gardin;curtain|blind;3;s
+tv-apparat;tv-apparat;television|TV;2;s
+dator;dator;computer;1;s
+barbar-dator;bärbar dator;laptop|notebook;2;s
+internet;internet;Internet;1;s
+
+# --- kök och hushåll ---
+kylskap;kylskåp;refrigerator|fridge;1;s
+spis;spis (också: platta);stove|cooker|slab|plate;2;s
+ugn;ugn;oven;3;s
+mikrovagsugn;mikrovågsugn (vardagligt);microwave;3;s
+tvattmaskin;tvättmaskin;;2;f
+vattenkokare;vattenkokare, tekanna;kettle|teapot;2;s
+kastrull;kastrull;saucepan|pot|pan;3;s
+stekpanna;stekpanna;frying pan|pan|skillet;3;s
+porslin;porslin, disk;dishes|tableware|crockery;2;s
+kran;kran;tap|faucet|crane;2;s
+sopor;sopor, skräp;garbage|rubbish|trash|litter;2;s
+dammsugare;dammsugare;vacuum cleaner|hoover;3;s
+strykjarn;strykjärn;iron;3;s
+gas;gas;gas;3;s
+sla-pa;att slå på, sätta på;turn on|switch on|include;2;v
+stanga-av;att stänga av, släcka;turn off|switch off;2;v
+tvatta;att tvätta (kläder);wash|launder;2;v
+bygga;att bygga;build|construct;3;v
+flytta;att flytta (till ny bostad), köra över;move|cross|run over;3;v
+
+# --- fraser ---
+f-var-bor-du;Var bor du?;;1;f
+f-jag-bor-i-lagenhet;Jag bor i lägenhet.;;1;f
+f-kom-in;Kom in!;;1;f
+f-varsagod-och-sitt;Varsågod och sitt.;;1;f
+f-kann-er-som-hemma;Känn er som hemma.;;2;f
+f-tand-lampan;Tänd lampan.;;2;f
+f-slack-lampan;Släck lampan.;;2;f
+f-stang-dorren-tack;Stäng dörren, tack.;;2;f
+f-oppna-fonstret;Öppna fönstret.;;2;f
+f-vad-mysigt-ni-har-det;Vad mysigt ni har det!;;2;f
+f-jag-hyr-en-lagenhet;Jag hyr en lägenhet.;;3;f
+f-hur-manga-rum-har-lagenheten;Hur många rum har lägenheten?;;3;f
+f-var-kan-jag-tvatta-klader;Var kan jag tvätta kläder?;;3;f

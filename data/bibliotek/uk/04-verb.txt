@@ -1,0 +1,133 @@
+# Ukrainska till master/04-verb.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- vara, göra, röra sig ---
+vara;бути {є (alla personer) · futurum буду, будеш, будуть}
+gora;робити
+ga;йти
+ga-v;ходити
+aka;їздити
+komma;приходити
+ga-in;заходити
+komma-tillbaka;повертатися
+stanna-kvar;залишатися
+lamna-kvar;залишати
+stanna;зупинятися
+springa;бігти
+sta;стояти
+sitta;сидіти
+ligga;лежати
+bara;нести
+ta-med;приносити
+falla;падати
+
+# --- se, säga, tänka ---
+se;бачити
+titta;дивитися
+hora;чути
+lyssna;слухати
+saga;казати
+fraga;питати
+svara;відповідати
+beratta;розповідати
+tanka;думати
+tro;вірити
+minnas;пам'ятати
+glomma;забувати
+lasa;читати
+skriva;писати
+lara-sig;вчити {вчу, вчиш, вчать · perf. вивчити}
+forklara;пояснювати
+visa;показувати
+ringa;дзвонити
+betyda;означати {означає, означають}
+tycka;вважати
+halla-med;погоджуватися
+
+# --- ta, ge, börja ---
+ta;брати
+ge;давати
+fa;отримувати
+lagga;класти
+stalla;ставити
+halla;тримати
+oppna;відкривати
+stanga;закривати
+leta;шукати {шукаю, шукаєш, шукають · perf. пошукати}
+hitta;знаходити
+tappa-bort;губити {гублю, губиш, гублять · perf. загубити}
+betala;платити
+kosta;коштувати
+salja;продавати
+anvanda;користуватися {користуюся, користуєшся, користуються · perf. скористатися}
+hjalpa;допомагати
+be;просити
+forsoka;пробувати
+borja;починати
+sluta;закінчувати
+fortsatta;продовжувати
+byta;міняти
+valja;вибирати
+skicka;надсилати
+bjuda-in;запрошувати
+tacka;дякувати
+
+# --- leva och må ---
+leva;жити
+arbeta;працювати
+vila;відпочивати
+sova;спати
+vakna;прокидатися
+stiga-upp;вставати
+ata;їсти
+dricka;пити
+laga-mat;готувати
+tvatta;мити
+kla-pa-sig;одягатися
+alska;любити
+alska-v;кохати
+falla-i-smaken;подобатися
+kunna;могти
+kunna-v;вміти
+vara-tvungen;мусити
+kanna;відчувати
+skratta;сміятися
+grata;плакати
+le;усміхатися
+traffa;зустрічати
+hoppas;сподіватися
+vara-radd;боятися
+bli;ставати
+handa;траплятися {трапляється, трапляються · perf. трапитися}
+roka;курити
+
+# --- fraser ---
+f-vad-gor-du;Що ти робиш?
+f-jag-kan-inte;Я не можу.
+f-jag-gillar-det;Мені подобається.
+f-nu-gar-vi;Ходімо!
+f-vanta-lite;Зачекайте хвилинку!
+f-kan-ni-hjalpa-mig;Ви можете мені допомогти?
+f-jag-bor-i-stockholm;Я живу в Стокгольмі.
+f-ursakta-kan-ni-saga-mig;Скажіть, будь ласка, …
+f-vart-gar-du;Куди ти йдеш?
+f-kom-hit;Іди сюди!
+f-titta;Дивись!
+f-jag-vill-sova;Я хочу спати.
+f-jag-minns-inte;Я не пам'ятаю.
+f-jag-har-glomt;Я забув.;Jag har glömt. (en kvinna säger забула)
+f-jag-alskar-dig;Я тебе кохаю.
+
+# --- lokalt: uppmaningar och vändningar ---
++;Можна?;Får jag?, Går det bra? (när man vill förbi, sätta sig eller komma in);1
++;давай;kom igen, vi gör det (давай підемо = kom så går vi);2
++;давайте;kom igen, låt oss (till flera eller till någon man niar);2
++;Не треба.;Det behövs inte., Låt bli.;2
++;йти пішки;att gå till fots;2
++;Буває.;Sånt händer.;3

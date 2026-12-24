@@ -1,0 +1,95 @@
+# Ukrainska till master/16-natur-vader.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- väder ---
+vader;погода
+sol;сонце
+himmel;небо
+moln;хмара
+regn;дощ
+sno;сніг
+vind;вітер
+dimma;туман
+askvader;гроза
+aska;грім
+frost;мороз
+hetta;спека
+grad;градус
+vaderprognos;прогноз погоди
+klimat;клімат
+luft;повітря
+solig;сонячний
+molnig;хмарний
+regnig;дощовий
+fuktig;вологий
+klar;ясний
+varmt;тепло
+kallt;холодно
+hett;жарко
+lysa;світити
+blasa;дути
+frysa;замерзати
+
+# --- landskap ---
+natur;природа
+berg;гора
+kulle;пагорб
+skog;ліс
+trad;дерево
+blomma;квітка
+gras;трава
+lov;листок
+aker;поле
+flod;річка
+sjo;озеро
+vattenfall;водоспад
+grotta;печера
+dal;долина
+stig;стежка
+jord;земля
+sten;камінь
+eld;вогонь
+stjarna;зірка
+varld;світ
+vaxa;рости
+
+# --- ute i naturen ---
+vandring;похід
+talt;намет
+sovsack;спальний мішок
+lagereld;багаття
+camping;кемпінг
+naturreservat;заповідник
+
+# --- fraser ---
+f-vad-ar-det-for-vader;Яка сьогодні погода?
+f-det-ar-varmt-idag;Сьогодні тепло.
+f-det-ar-kallt-idag;Сьогодні холодно.
+f-det-regnar;Іде дощ.
+f-det-snoar;Іде сніг.
+f-jag-fryser;Мені холодно.
+f-jag-ar-varm-jag-svettas;Мені жарко.
+f-solen-skiner;Світить сонце.
+f-hur-blir-vadret-i-morgon;Яка буде погода завтра?
+f-hur-manga-grader-ar-det;Скільки градусів?
+f-minus-fem;Мінус п'ять.
+f-det-blaser-hart;Дме сильний вітер.
+f-det-blir-aska;Буде гроза.
+f-sa-vackert;Яка краса!
+f-vadret-ar-underbart;Погода чудова.
+
+# --- lokalt: ukrainska landskap och symboler ---
++;Карпати;Karpaterna;1
++;степ;stäpp (det öppna gräslandet i söder och öster);2
++;соняшник;solros (fälten är en symbol för landet);2
++;калина;olvon (buske med röda bär, nationalsymbol);3
++;Говерла;Hoverla (Ukrainas högsta berg, 2 061 m);3
++;полонина;fjälläng i Karpaterna;3
++;чорнозем;svartjord (den bördiga jorden);3
++;верба;pil, sälg (används i stället för palmkvistar före påsk);3

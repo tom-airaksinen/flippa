@@ -1,0 +1,90 @@
+# namn: Handla & kläder
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: valutan, marknader och plagg som hör till landet
+
+# --- i butiken ---
+affar;affär, butik;shop|store;1;s
+stormarknad;stormarknad;supermarket;1;s
+marknad;marknad;market;1;s
+kopcentrum;köpcentrum;;2;f
+pengar;pengar;money;1;s
+pris;pris;price;1;s
+rabatt;rabatt;discount|reduction;2;s
+rea;rea;sale|clearance;2;s
+kvitto;kvitto (också: check);receipt|cheque|check;1;s
+pase;påse, kasse (också: paket);bag|package|packet;1;s
+korg;korg;basket;3;s
+forsaljare;försäljare, expedit;seller|salesman|vendor|shop assistant;2;s
+kund;kund, köpare;buyer|customer|purchaser;3;s
+inkop;inköp, köp;purchase;2;s
+present;present;gift|present;1;s
+storlek;storlek;size|dimension;1;s
+provrum;provrum;fitting room|changing room;2;s
+prova;att prova (kläder);try on;1;v
+byte;byte, växling;exchange;2;s
+valutavaxling;valutaväxling;;2;f
+aterkop;återköp, retur (också: återkomst);return;3;s
+spendera;att spendera, göra av med;spend|waste|expend;3;v
+passa;att passa (också: komma fram till);suit|fit|approach|come up;2;v
+
+# --- kläder ---
+klader;kläder;clothes|clothing|garment;1;s
+ha-pa-sig;att ha på sig, bära (ofta);wear|carry;2;v
+ta-pa;att ta på (ett plagg);put on|dress;2;v
+ta-av;att ta av (också: filma, hyra);take off|remove|shoot|rent;3;v
+skjorta;skjorta;shirt;1;s
+t-shirt;t-shirt;T-shirt|tee|jersey;1;s
+byxor;byxor;trousers|pants;1;s
+jeans;jeans;jeans;2;s
+shorts;shorts;shorts;2;s
+klanning;klänning;dress;1;s
+kjol;kjol;skirt;2;s
+troja;tröja;sweater|jumper|pullover;1;s
+jacka;jacka;jacket;1;s
+kappa;kappa, rock;coat|overcoat;2;s
+kostym;kostym, dräkt;suit|costume;3;s
+strumpor;strumpor;sock;2;s
+underklader;underkläder (också: tvätt, sängkläder);underwear|linen|laundry;3;s
+mossa;mössa;hat|cap;2;s
+hatt;hatt;hat;3;s
+halsduk;halsduk;scarf;2;s
+handskar;handskar, vantar;glove|mitten;2;s
+balte;bälte, rem;belt|strap;3;s
+ficka;ficka;pocket;2;s
+knapp;knapp (på plagg);button;3;s
+blixtlas;blixtlås (också: blixt);zipper|lightning|zip;3;s
+
+# --- skor och accessoarer ---
+skor;skor, skodon;footwear|shoes;1;s
+kangor;kängor, grövre skor;shoe|boot;2;s
+gympaskor;gympaskor;sneaker|trainer;2;s
+finskor;finskor, pumps;shoe;3;s
+stovlar;stövlar;boot;2;s
+sandaler;sandaler;sandal;3;s
+glasogon;glasögon;glasses|spectacles|eyeglasses;2;s
+paraply;paraply;umbrella;2;s
+smycke;smycke, prydnad;jewel|jewelry|decoration|adornment|ornament;3;s
+ring;ring (med sten);ring;3;s
+bomull;bomull;cotton;3;s
+ull;ull;wool;3;s
+lader;läder (också: hud);leather|skin;2;s
+
+# --- fraser ---
+f-jag-tittar-bara;Jag tittar bara.;;1;f
+f-kan-jag-prova;Kan jag prova?;;1;f
+f-jag-tar-den;Jag tar den.;;1;f
+f-kontant-eller-kort;Kontant eller kort?;;1;f
+f-var-ar-provrummet;Var är provrummet?;;2;f
+f-har-ni-en-storre-storlek;Har ni en större storlek?;;2;f
+f-har-ni-den-i-en;Har ni den i en annan färg?;;2;f
+f-den-passar-mig;Den passar mig.;;2;f
+f-den-ar-for-stor-for;Den är för stor för mig.;;2;f
+f-den-ar-for-liten-for;Den är för liten för mig.;;2;f
+f-vilken-storlek-har-ni;Vilken storlek har ni?;;2;f
+f-behover-ni-en-pase;Behöver ni en påse?;;2;f
+f-kan-jag-fa-kvittot;Kan jag få kvittot?;;2;f
+f-hur-lange-har-ni-oppet;Hur länge har ni öppet?;;2;f
+f-kan-jag-fa-det-billigare;Kan jag få det billigare?;;3;f
+f-jag-vill-lamna-tillbaka-den;Jag vill lämna tillbaka den här.;;3;f

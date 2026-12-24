@@ -1,0 +1,124 @@
+# Ukrainska till master/13-mat-dryck.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- baslivsmedel ---
+mat;їжа
+livsmedel;продукти
+brod;хліб
+smor;масло
+matolja;олія
+ost;сир
+mjolk;молоко
+agg;яйце
+graddfil;сметана
+yoghurt;йогурт
+ris;рис
+pasta;макарони
+grot;каша
+mjol;борошно
+socker;цукор
+salt;сіль
+peppar;перець
+honung;мед
+sylt;варення
+sas;соус
+smorgas;бутерброд
+bit;шматок
+
+# --- kött och fisk ---
+kott;м'ясо
+kyckling;курка
+flaskkott;свинина
+notkott;яловичина
+fisk;риба
+korv;ковбаса
+varmkorv;сосиска
+skinka;шинка
+
+# --- grönsaker ---
+gronsaker;овочі
+potatis;картопля
+tomat;помідор
+gurka;огірок
+lok;цибуля
+vitlok;часник
+morot;морква
+kal;капуста
+rodbeta;буряк
+svamp;гриб
+bonor;квасоля
+majs;кукурудза
+pumpa;гарбуз
+
+# --- frukt och bär ---
+frukt;фрукти
+apple;яблуко
+paron;груша
+banan;банан
+apelsin;апельсин
+citron;лимон
+vindruvor;виноград
+jordgubbar;полуниця
+korsbar;вишня
+hallon;малина
+plommon;слива
+vattenmelon;кавун
+honungsmelon;диня
+persika;персик
+bar;ягода
+not;горіх
+
+# --- dryck och sött ---
+dryck;напій
+vatten;вода
+mineralvatten;мінеральна вода
+kolsyrat-vatten;газована вода
+vatten-utan-kolsyra;вода без газу
+juice;сік
+te;чай
+kaffe;кава
+ol;пиво
+vin;вино
+rodvin;червоне вино
+vitt-vin;біле вино
+alkohol;алкоголь
+is;лід
+glass;морозиво
+tarta;торт
+bakelse;тістечко
+choklad;шоколад
+godis;цукерка
+kakor;печиво
+bulle;булочка
+paj;пиріг
+pizza;піца
+
+# --- fraser ---
+f-jag-ar-hungrig;Я хочу їсти.;Jag är hungrig. (ordagrant: jag vill äta)
+f-jag-ar-torstig;Я хочу пити.;Jag är törstig. (ordagrant: jag vill dricka)
+f-kaffe-med-mjolk-tack;Каву з молоком, будь ласка.
+f-ett-glas-vatten-tack;Склянку води, будь ласка.
+f-te-utan-socker;Чай без цукру.
+f-vad-ar-det-har-for;Що це таке?
+f-jag-ater-inte-kott;Я не їм м'яса.
+f-ar-det-starkt;Це гостре?
+f-vill-du-ha-mer;Хочеш ще?
+f-tack-jag-ar-matt;Дякую, я наївся.;Tack, jag är mätt. (en kvinna säger наїлася)
+f-ett-halvt-kilo-tomater-tack;Пів кіло помідорів, будь ласка.
+
+# --- lokalt: ukrainska råvaror ---
++;гречка;bovete (kokt, vardagsmat);2
++;кріп;dill (strös över nästan allt);2
++;кефір;kefir, filmjölk;2
++;паляниця;runt vetebröd (också ordet ryssar sägs ha svårt att uttala);2
++;бринза;salt vit fårost (från Karpaterna);3
++;ряжанка;syrad mjölk gjord på bakad mjölk;3
++;насіння;solrosfrön (knäcks som tilltugg, också: frön);3
++;компот;kokt fruktdryck;3
++;чорний хліб;mörkt rågbröd;3

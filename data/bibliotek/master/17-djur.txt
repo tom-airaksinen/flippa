@@ -1,0 +1,83 @@
+# namn: Djur
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: djur med symbolvärde i landet, smeknamn och lockrop
+
+# --- husdjur och gårdens djur ---
+djur;djur;animal|beast;1;s
+husdjur;husdjur;;2;f
+hund;hund;dog;1;s
+katt;katt (hankatt, eller katt i allmänhet);cat|tomcat;1;s
+katt-2;katt (honkatt);cat;2;s
+hast;häst;horse;1;s
+ko;ko;cow;1;s
+gris;gris;pig|swine;2;s
+far;får;sheep|ewe;2;s
+get;get;goat;3;s
+tupp;tupp;rooster|cock;3;s
+anka;anka;duck;2;s
+gas;gås;goose;3;s
+kanin;kanin;rabbit;2;s
+bondgard;bondgård;farm;3;s
+veterinar;veterinär;veterinarian|vet;3;s
+
+# --- vilda djur ---
+bjorn;björn;bear;1;s
+varg;varg;wolf;2;s
+rav;räv;fox|vixen;2;s
+hare;hare;hare;3;s
+hjort;hjort, ren;deer|reindeer|stag;3;s
+alg;älg;elk|moose;3;s
+ekorre;ekorre;squirrel;3;s
+igelkott;igelkott;hedgehog;3;s
+mus;mus;mouse;2;s
+orm;orm;snake|serpent;2;s
+groda;groda;frog|toad;3;s
+skoldpadda;sköldpadda;turtle|tortoise;3;s
+lejon;lejon;lion;3;s
+tiger;tiger;tiger;3;s
+elefant;elefant;elephant;3;s
+apa;apa;monkey|ape;3;s
+delfin;delfin;dolphin;3;s
+haj;haj;shark;3;s
+djurpark;djurpark;zoo;2;s
+vild;vild;wild;2;a
+
+# --- fåglar och småkryp ---
+fagel;fågel;bird;1;s
+duva;duva;pigeon|dove;3;s
+orn;örn;eagle;3;s
+svan;svan;swan;3;s
+mas;mås;seagull|gull;3;s
+uggla;uggla;owl;3;s
+insekt;insekt;insect;2;s
+mygga;mygga;mosquito|gnat;1;s
+fluga;fluga;fly;2;s
+bi;bi;bee;2;s
+geting;geting;wasp;2;s
+fjaril;fjäril;butterfly;3;s
+spindel;spindel;spider;2;s
+myra;myra;ant;3;s
+fasting;fästing;tick|mite;2;s
+svans;svans;tail;3;s
+vinge;vinge;wing;3;s
+tass;tass;paw;3;s
+
+# --- vad djur gör ---
+mata;att mata;feed|nourish;2;v
+bita;att bita;bite|sting;2;v
+flyga;att flyga (ofta eller fram och tillbaka);fly;2;v
+fanga;att fånga;catch;3;v
+
+# --- fraser ---
+f-har-du-husdjur;Har du husdjur?;;1;f
+f-jag-har-en-hund;Jag har en hund.;;1;f
+f-bits-hunden;Bits hunden?;;1;f
+f-var-inte-radd-den-bits;Var inte rädd, den bits inte.;;2;f
+f-far-jag-klappa;Får jag klappa?;;2;f
+f-vad-heter-den;Vad heter den?;;2;f
+f-jag-har-blivit-myggbiten;Jag har blivit myggbiten.;;2;f
+f-jag-ar-radd-for-hundar;Jag är rädd för hundar.;;2;f
+f-varning-for-hunden;Varning för hunden! (skylt);;3;f
+f-jag-tycker-om-djur;Jag tycker om djur.;;2;f

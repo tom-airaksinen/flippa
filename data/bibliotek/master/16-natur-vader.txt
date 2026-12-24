@@ -1,0 +1,82 @@
+# namn: Natur & väder
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: landets berg, landskap och växter med symbolvärde
+
+# --- väder ---
+vader;väder;weather;1;s
+sol;sol;sun;1;s
+himmel;himmel;sky|heaven;1;s
+moln;moln;cloud;2;s
+regn;regn;rain;1;s
+sno;snö;snow;1;s
+vind;vind;wind;1;s
+dimma;dimma;fog|mist;3;s
+askvader;åskväder;thunderstorm|storm;2;s
+aska;åska, åskknall;thunder;3;s
+frost;frost, köld;frost|freezing;2;s
+hetta;hetta, värmebölja;heat;2;s
+grad;grad;degree;2;s
+vaderprognos;väderprognos;;2;f
+klimat;klimat;climate;3;s
+luft;luft;air;2;s
+solig;solig;sunny|solar;2;a
+molnig;molnig;cloudy;2;a
+regnig;regnig;rainy;3;a
+fuktig;fuktig;humid|moist|damp|wet;3;a
+klar;klar (också: begriplig);clear;3;a
+varmt;varmt (det är varmt);warm|warmly|warmth;1;o
+kallt;kallt (det är kallt);cold|coldly;1;o
+hett;hett (det är hett);hot;2;o
+lysa;att lysa, skina;shine;3;v
+blasa;att blåsa;blow;3;v
+frysa;att frysa (till is), bli genomfrusen;freeze;3;v
+
+# --- landskap ---
+natur;natur;nature;1;s
+berg;berg;mountain;1;s
+kulle;kulle;hill|hillock;3;s
+skog;skog;forest|wood;1;s
+trad;träd;tree;1;s
+blomma;blomma;flower;1;s
+gras;gräs;grass;2;s
+lov;löv, blad;leaf;3;s
+aker;åker, fält;field;2;s
+flod;flod, å;river;1;s
+sjo;sjö;lake;1;s
+vattenfall;vattenfall;waterfall;3;s
+grotta;grotta;cave|cavern;3;s
+dal;dal;valley|dale;3;s
+stig;stig;path|trail|track;2;s
+jord;jord, mark (också: land);earth|land|soil|ground;2;s
+sten;sten;stone|rock;2;s
+eld;eld;fire;2;s
+stjarna;stjärna;star;2;s
+varld;värld;world;2;s
+vaxa;att växa;grow;3;v
+
+# --- ute i naturen ---
+vandring;vandring, tur;hike|campaign|march|trip;2;s
+talt;tält;tent;2;s
+sovsack;sovsäck;;3;f
+lagereld;lägereld;bonfire|campfire|fire;3;s
+camping;camping;;3;s
+naturreservat;naturreservat, nationalpark;reserve|sanctuary|preserve;3;s
+
+# --- fraser ---
+f-vad-ar-det-for-vader;Vad är det för väder idag?;;1;f
+f-det-ar-varmt-idag;Det är varmt idag.;;1;f
+f-det-ar-kallt-idag;Det är kallt idag.;;1;f
+f-det-regnar;Det regnar.;;1;f
+f-det-snoar;Det snöar.;;1;f
+f-jag-fryser;Jag fryser.;;1;f
+f-jag-ar-varm-jag-svettas;Jag är varm, jag svettas.;;2;f
+f-solen-skiner;Solen skiner.;;2;f
+f-hur-blir-vadret-i-morgon;Hur blir vädret i morgon?;;2;f
+f-hur-manga-grader-ar-det;Hur många grader är det?;;2;f
+f-minus-fem;Minus fem.;;3;f
+f-det-blaser-hart;Det blåser hårt.;;3;f
+f-det-blir-aska;Det blir åska.;;3;f
+f-sa-vackert;Så vackert!;;2;f
+f-vadret-ar-underbart;Vädret är underbart.;;3;f

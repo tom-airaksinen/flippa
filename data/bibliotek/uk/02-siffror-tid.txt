@@ -1,0 +1,151 @@
+# Ukrainska till master/02-siffror-tid.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- siffror ---
+noll;нуль
+ett;один
+tva;два
+tre;три
+fyra;чотири
+fem;п'ять
+sex;шість
+sju;сім
+atta;вісім
+nio;дев'ять
+tio;десять
+elva;одинадцять
+tolv;дванадцять
+tretton;тринадцять
+fjorton;чотирнадцять
+femton;п'ятнадцять
+sexton;шістнадцять
+sjutton;сімнадцять
+arton;вісімнадцять
+nitton;дев'ятнадцять
+tjugo;двадцять
+tjugoen;двадцять один
+trettio;тридцять
+fyrtio;сорок
+femtio;п'ятдесят
+sextio;шістдесят
+sjuttio;сімдесят
+attio;вісімдесят
+nittio;дев'яносто
+hundra;сто
+tvahundra;двісті
+femhundra;п'ятсот
+tusen;тисяча
+miljon;мільйон
+tal;число
+forsta;перший
+andra;другий
+tredje;третій
+sista;останній
+nasta;наступний
+halft;половина
+en-och-en-halv;півтора
+
+# --- dagar ---
+dag;день
+vecka;тиждень
+manad;місяць
+ar;рік
+mandag;понеділок
+tisdag;вівторок
+onsdag;середа
+torsdag;четвер
+fredag;п'ятниця
+lordag;субота
+sondag;неділя
+helg;вихідні
+arbetsdag;робочий день
+helgdag;свято
+idag;сьогодні
+i-morgon;завтра
+i-gar;вчора
+i-overmorgon;післязавтра
+i-forrgar;позавчора
+nu;зараз
+sedan;потім
+tidigt;рано
+sent;пізно
+snart;скоро
+alltid;завжди
+aldrig;ніколи
+ofta;часто
+ibland;іноді
+sallan;рідко
+redan;вже
+annu;ще
+lange;довго
+varje-dag;щодня
+
+# --- dygnet och klockan ---
+morgon;ранок
+kvall;вечір
+natt;ніч
+klockan-tolv-pa-dagen;полудень (m)
+pa-morgonen;вранці
+pa-dagen;вдень
+pa-kvallen;ввечері
+pa-natten;вночі
+tid;час
+timme;година
+minut;хвилина
+sekund;секунда
+klocka;годинник
+kvart;чверть
+en-halvtimme;півгодини
+
+# --- månader och årstider ---
+januari;січень
+februari;лютий
+mars;березень
+april;квітень
+maj;травень
+juni;червень
+juli;липень
+augusti;серпень
+september;вересень
+oktober;жовтень
+november;листопад
+december;грудень
+var;весна
+sommar;літо
+host;осінь
+vinter;зима
+datum;дата
+fodelsedag;день народження
+semester;відпустка
+lov;канікули
+
+# --- fraser ---
+f-vad-ar-klockan;Котра година?
+f-klockan-ar-tre;Зараз третя година.
+f-klockan-fem;О п'ятій годині.
+f-halv-fyra;Пів на четверту.
+f-vilken-dag-ar-det-idag;Який сьогодні день?
+f-idag-ar-det-mandag;Сьогодні понеділок.
+f-vilket-datum-ar-det-idag;Яке сьогодні число?
+f-pa-mandag;У понеділок.
+f-om-en-timme;Через годину.
+f-for-en-vecka-sedan;Тиждень тому.
+f-hur-lange;Як довго?
+nasta-vecka;наступного тижня
+i-ar;цього року
+forra-aret;минулого року
+
+# --- lokalt: klockan och ukrainska helger ---
++;о пів на восьму;klockan halv åtta;3
++;чверть на п'яту;kvart över fyra;3
++;за чверть п'ята;kvart i fem;3
++;Новий рік;nyår;2
++;Різдво;jul;2
++;Великдень;påsk;2
++;День Незалежності;självständighetsdagen (24 augusti);3

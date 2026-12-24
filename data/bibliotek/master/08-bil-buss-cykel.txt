@@ -1,0 +1,92 @@
+# namn: Bil, buss & cykel
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: lokala färdmedel, hur man betalar ombord, skyltar längs vägen
+
+# --- bil och väg ---
+bil;bil;car|automobile|machine;1;s
+bil-2;bil (formellt, i text och på skyltar);car|automobile;2;s
+biluthyrning;biluthyrning;;2;f
+hyra;att hyra;rent|hire|lease;2;v
+korkort;körkort;;1;f
+forare;förare, chaufför;driver;1;s
+kora;att köra (bil);drive|lead|conduct;1;v
+vag;väg;road|way;1;s
+motorvag;motorväg, landsväg;highway|route|track|motorway;2;s
+korsning;korsning;intersection|crossroads|crossing;2;s
+trafikljus;trafikljus;traffic light;2;s
+bro;bro;bridge;2;s
+tunnel;tunnel;tunnel;3;s
+vagmarke;vägmärke, skylt;;2;f
+hastighet;hastighet, fart;speed|velocity;2;s
+fartgrans;fartgräns;;3;f
+trafik;trafik;;2;f
+bilko;bilkö, trafikstockning;traffic jam|jam|congestion;2;s
+parkering;parkering;parking|car park;1;s
+parkera;att parkera;park;2;v
+bensinmack;bensinmack;gas station|filling station|petrol station|refuel|dressing;1;s
+bensin;bensin;petrol|gasoline;1;s
+diesel;diesel;diesel;2;s
+hjul;hjul;wheel;2;s
+dack;däck (på hjul);tire|tyre;3;s
+motor;motor;engine|motor;2;s
+bromsar;bromsar;brake;3;s
+ratt;ratt, styre;steering wheel|wheel|helm|handlebar;3;s
+bagagelucka;bagagelucka, pakethållare;trunk|boot|rack;3;s
+navigator;navigator, gps;;3;s
+boter;böter;fine|penalty;2;s
+bilverkstad;bilverkstad;;3;s
+lastbil;lastbil;truck|lorry;3;s
+motorcykel;motorcykel;motorcycle|motorbike;3;s
+svanga;att svänga, vända;turn;2;v
+riktning;riktning;direction;2;s
+avstand;avstånd;distance;3;s
+kilometer;kilometer;kilometre|kilometer;2;s
+vanster;vänster (adjektiv);left;2;a
+hoger;höger (adjektiv);right;2;a
+
+# --- buss och lokaltrafik ---
+buss;buss;bus;1;s
+sparvagn;spårvagn;tram|streetcar;2;s
+tradbuss;trådbuss;trolleybus;2;s
+taxi;taxi;taxi|cab;1;s
+hallplats;hållplats;stop;1;s
+busstation;busstation;bus station|bus terminal;2;s
+linje;linje, rutt;route|itinerary;2;s
+resa;resa, färd (i lokaltrafik: betala resan);passage|fare|travel|thoroughfare;2;s
+kontrollant;kontrollant;controller|inspector;3;s
+nasta-hallplats;nästa hållplats;;1;f
+andhallplats;ändhållplats;;2;f
+rusningstid;rusningstid;;3;f
+
+# --- cykel och till fots ---
+cykel;cykel;bicycle|bike;1;s
+cykla;att cykla;;2;f
+cykelbana;cykelbana;;3;f
+hjalm;hjälm;helmet;3;s
+elsparkcykel;elsparkcykel;;3;s
+fotgangare;fotgängare;pedestrian;2;s
+overgangsstalle;övergångsställe;;2;f
+gangtunnel;gångtunnel;;3;f
+trottoar;trottoar;pavement|sidewalk;2;s
+till-fots;till fots;on foot;1;o
+ga-over;att gå över (gatan), gå vidare till;cross|pass|go over;2;v
+
+# --- fraser ---
+f-var-ar-busshallplatsen;Var är busshållplatsen?;;1;f
+f-vilken-buss-gar-till-centrum;Vilken buss går till centrum?;;1;f
+f-hur-tar-jag-mig-till;Hur tar jag mig till …?;;1;f
+f-stanna-har-tack;Stanna här, tack.;;1;f
+f-till-den-har-adressen-tack;Till den här adressen, tack.;;1;f
+f-jag-vill-hyra-en-bil;Jag vill hyra en bil.;;1;f
+f-vad-kostar-hyran-per-dygn;Vad kostar hyran per dygn?;;2;f
+f-var-kan-jag-parkera;Var kan jag parkera?;;2;f
+f-var-ligger-narmaste-mack;Var ligger närmaste mack?;;2;f
+f-full-tank-tack;Full tank, tack.;;2;f
+f-ska-ni-av-vid-nasta;Ska ni av vid nästa?;;2;f
+f-kan-ni-ringa-efter-en;Kan ni ringa efter en taxi?;;2;f
+f-ar-det-langt-att-ga;Är det långt att gå?;;2;f
+f-bilen-har-gatt-sonder;Bilen har gått sönder.;;3;f
+f-jag-har-fatt-punktering;Jag har fått punktering.;;3;f
+f-far-man-parkera-har;Får man parkera här?;;3;f

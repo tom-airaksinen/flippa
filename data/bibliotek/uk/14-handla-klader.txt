@@ -1,0 +1,103 @@
+# Ukrainska till master/14-handla-klader.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- i butiken ---
+affar;магазин
+stormarknad;супермаркет
+marknad;ринок
+kopcentrum;торговий центр
+pengar;гроші
+pris;ціна
+rabatt;знижка
+rea;розпродаж
+kvitto;чек
+pase;пакет
+korg;кошик
+forsaljare;продавець
+kund;покупець
+inkop;покупка
+present;подарунок
+storlek;розмір
+provrum;примірювальна;provrum (på skyltar ofta примірочна)
+prova;приміряти
+byte;обмін
+valutavaxling;обмін валют
+aterkop;повернення
+spendera;витрачати
+passa;підходити
+
+# --- kläder ---
+klader;одяг
+ha-pa-sig;носити
+ta-pa;одягати
+ta-av;знімати
+skjorta;сорочка
+t-shirt;футболка
+byxor;штани
+jeans;джинси
+shorts;шорти
+klanning;сукня
+kjol;спідниця
+troja;светр
+jacka;куртка
+kappa;пальто
+kostym;костюм
+strumpor;шкарпетки
+underklader;білизна
+mossa;шапка
+hatt;капелюх
+halsduk;шарф
+handskar;рукавички
+balte;ремінь
+ficka;кишеня
+knapp;ґудзик
+blixtlas;блискавка
+
+# --- skor och accessoarer ---
+skor;взуття
+kangor;черевики
+gympaskor;кросівки
+finskor;туфлі
+stovlar;чоботи
+sandaler;сандалі
+glasogon;окуляри
+paraply;парасолька
+smycke;прикраса
+ring;каблучка
+bomull;бавовна
+ull;вовна
+lader;шкіра
+
+# --- fraser ---
+f-jag-tittar-bara;Я просто дивлюся.
+f-kan-jag-prova;Можна приміряти?
+f-jag-tar-den;Я це візьму.
+f-kontant-eller-kort;Готівкою чи карткою?
+f-var-ar-provrummet;Де примірювальна?
+f-har-ni-en-storre-storlek;У вас є більший розмір?
+f-har-ni-den-i-en;У вас є це іншого кольору?
+f-den-passar-mig;Мені підходить.
+f-den-ar-for-stor-for;Це мені завелике.
+f-den-ar-for-liten-for;Це мені замале.
+f-vilken-storlek-har-ni;Який у вас розмір?
+f-behover-ni-en-pase;Пакет потрібен?
+f-kan-jag-fa-kvittot;Дайте, будь ласка, чек.
+f-hur-lange-har-ni-oppet;До котрої ви працюєте?
+f-kan-jag-fa-det-billigare;Можна дешевше?
+f-jag-vill-lamna-tillbaka-den;Я хочу це повернути.
+
+# --- lokalt: ukrainska pengar, marknader och plagg ---
++;гривня;hryvnja (Ukrainas valuta);1
++;копійка;kopek (en hundradels hryvnja);3
++;вишиванка;broderad folkdräktsskjorta (bärs till fest och på Vysjyvankadagen);2
++;базар;basar, torgmarknad;2
++;крамниця;butik (ålderdomligare ord, vanligt på skyltar);3
++;хустка;sjal, huvudduk;3
++;секонд-хенд;second hand-butik;3
++;Нова пошта;Nova Posjta (paketfirman med utlämningsställen överallt);3

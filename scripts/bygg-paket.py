@@ -11,6 +11,10 @@ Källor (data/bibliotek/):
                           +;ord;svenska;prio                           (lokala ord)
   <språk>/paket.json      id, namn, beskrivning, ikon
 
+Lektionerna hamnar i paketet i filnamnsordning – därav sifferprefixen (01-…, 02-…).
+Klass i mastern: s substantiv · v verb · a adjektiv · f fras/flerordsuttryck ·
+o övrigt (adverb, pronomen, räkneord, småord: kollas mot ordboken men får ingen form).
+
 Samma princip som ro-former.py: modellen väljer ordet, ordboken bestämmer formerna.
 Skriptet lägger själv på genusmarkör och verbformer ur Wiktionary (kaikki.org,
 CC BY-SA 4.0) och kontrollerar att ordet finns och betyder det mastern säger.
@@ -91,7 +95,10 @@ def uk_genus(ord_, e):
     """Markör bara där ändelsen inte avslöjar genus – samma vana som korten redan har."""
     g, sist = e.get("g", ""), ord_[-1].lower()
     if not g: return ""
-    if e.get("obojl") or sist == "ь": return g
+    if e.get("obojl"): return g
+    # Pluralformer (люди, двері, кросівки) har inget genus att visa – ändelsen säger "plural".
+    if sist in "иії" or re.search(r"(plural|singular) of|inflection of", e.get("gloss", "")): return ""
+    if sist == "ь": return g
     if g == "f" and sist not in "ая": return g
     if g == "n" and sist not in "ое": return g
     if g == "m" and sist in "аяое": return g
@@ -116,7 +123,7 @@ def las(lang):
         if not namn: die(f"{stam}: saknar '# namn:'-rad")
         master = {}
         for nr, f in rader(mfil):
-            if len(f) != 5 or f[3] not in "123" or f[4] not in "svaf": die(f"master/{stam}:{nr}: väntade id;svenska;en;prio;klass")
+            if len(f) != 5 or f[3] not in "123" or f[4] not in "svafo": die(f"master/{stam}:{nr}: väntade id;svenska;en;prio;klass")
             if f[0] in master: die(f"master/{stam}:{nr}: id '{f[0]}' finns två gånger")
             master[f[0]] = {"sv": f[1], "en": [k for k in f[2].lower().split("|") if k], "p": int(f[3]), "kl": f[4]}
         over, lokala = {}, []
@@ -136,12 +143,12 @@ def las(lang):
         for i, p in zip(master, poster):
             if p is None: fel.append(f"{lang}/{stam}: kärn-id '{i}' ({master[i]['sv']}) saknar översättning")
         for p in [p for p in poster if p] + [dict(l, id="+") for l in lokala]:
-            # Egen uppgift i språkfilen – "ord (n)" eller "ord {böjning}" – gäller bara
-            # när ordboken saknar ordet. Säger ordboken något annat är det ett fel.
+            # Egen uppgift i språkfilen – "ord (n)" eller "ord {böjning}". Genus gäller bara
+            # när ordboken saknar ordet; säger ordboken något annat är det ett fel.
             egen = re.match(r"^(.*?)(?:\s+\(([mfn])\))?(?:\s*\{(.+)\})?$", p["ord"])
             ord_, egen_g, egen_form = egen.group(1).strip(), egen.group(2) or "", egen.group(3) or ""
             front, form = ord_, ""
-            flerord = bool(re.search(r"[\s\-]", ord_))
+            flerord = bool(re.search(r"[\s\-.!?…]", ord_))      # även enordsrepliker: "Можна?"
             if p["kl"] == "f" or flerord:
                 for t in re.findall(r"[^\W\d_]+(?:[’'ʼ][^\W\d_]+)?", ord_):
                     if t.lower() not in former and t not in lemman:
@@ -157,12 +164,17 @@ def las(lang):
                     if p["en"] and not any(k in e["gloss"] for e in lemman[ord_] for k in p["en"]):
                         varn.append(f"{stam}: '{ord_}' ({p['sv']}) – ordboken säger: {lemman[ord_][0]['gloss'][:90]}")
                     if lang == "uk" and p["kl"] == "s":
-                        g = next((uk_genus(ord_, e) for e in poster_ if e["pos"] == "noun"), "")
+                        # Homografer (сім'я: familj f, frö n): ta posten vars glosa träffar nyckelorden.
+                        subst = [e for e in poster_ if e["pos"] == "noun"]
+                        subst = [e for e in subst if any(k in e["gloss"] for k in p["en"])] or subst
+                        g = next((uk_genus(ord_, e) for e in subst), "")
                         if g: front = f"{ord_} ({g})"
-                        facit = next((e["g"] for e in poster_ if e["pos"] == "noun" and e.get("g")), "")
+                        facit = next((e["g"] for e in subst if e.get("g")), "")
                         if egen_g and facit and egen_g != facit: fel.append(f"{stam}: '{ord_}' är ({facit}) i ordboken, språkfilen säger ({egen_g})")
                     if lang == "uk" and p["kl"] == "v":
-                        form = next((uk_verb(e) for e in poster_ if e["pos"] == "verb" and uk_verb(e)), "")
+                        # En egen {böjning} vinner över ordboken: dess aspektpar är ibland fel
+                        # (знати → зазнати) och opersonliga verb får bara streck (означати).
+                        form = egen_form or next((uk_verb(e) for e in poster_ if e["pos"] == "verb" and uk_verb(e)), "")
                         if not form: fel.append(f"{stam}: verbet '{ord_}' saknar presensformer i ordboken")
             if front.lower() in sedda: fel.append(f"{stam}: framsidan '{front}' finns redan i {sedda[front.lower()]}")
             sedda[front.lower()] = stam

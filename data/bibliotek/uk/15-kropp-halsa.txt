@@ -1,0 +1,111 @@
+# Ukrainska till master/15-kropp-halsa.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- kroppen ---
+kropp;тіло
+huvud;голова
+ansikte;обличчя
+oga;око
+ora;вухо
+nasa;ніс
+mun;рот
+tand;зуб
+tunga;язик
+hals;шия
+hals-2;горло
+axel;плече
+arm;рука
+finger;палець
+ben;нога
+kna;коліно
+rygg;спина
+mage;живіт
+brost;груди
+hjarta;серце
+magsack;шлунок
+blod;кров
+skelettben;кістка
+har;волосся
+
+# --- sjuk och frisk ---
+halsa;здоров'я
+sjukdom;хвороба
+sjuk;хворий
+frisk;здоровий
+smarta;біль
+gora-ont;боліти {болить, болять}
+ma;почуватися
+vara-sjuk;хворіти
+behandla;лікувати
+andas;дихати
+hosta;кашляти
+temperatur;температура
+hosta-2;кашель
+snuva;нежить
+forkylning;застуда
+influensa;грип
+sar;рана
+brannskada;опік
+bett;укус
+blodtryck;тиск
+gravid;вагітна
+somn;сон
+stress;стрес
+
+# --- vård och apotek ---
+lakare;лікар
+sjukhus;лікарня
+sjukskoterska;медсестра
+tandlakare;стоматолог
+apotek;аптека
+medicin;ліки
+tablett;таблетка
+recept;рецепт
+smartstillande;знеболювальне
+antibiotika;антибіотик
+salva;мазь
+droppar;краплі
+plaster;пластир
+bandage;бинт
+spruta;укол
+vaccination;щеплення
+prov;аналіз
+operation;операція
+tandborste;зубна щітка
+tandkram;зубна паста
+kam;гребінець
+
+# --- fraser ---
+f-jag-mar-daligt;Мені погано.
+f-jag-har-ont-i-huvudet;У мене болить голова.
+f-jag-har-ont-i-magen;У мене болить живіт.
+f-jag-har-feber;У мене температура.
+f-var-ligger-narmaste-apotek;Де найближча аптека?
+f-det-gor-ont-har;Тут болить.
+f-har-ni-nagot-mot-hosta;У вас є щось від кашлю?
+f-jag-ar-forkyld;Я застудився.;Jag är förkyld. (en kvinna säger застудилася)
+f-jag-mar-illa;Мене нудить.
+f-jag-ar-yr;У мене паморочиться голова.
+f-jag-ar-gravid;Я вагітна.
+f-hur-mar-ni;Як ви себе почуваєте?
+f-jag-mar-redan-battre;Мені вже краще.
+f-krya-pa-dig;Одужуй!
+f-prosit;Будь здоровий!;Prosit! (till en kvinna: будь здорова)
+f-jag-tar-den-har-medicinen;Я приймаю ці ліки.
+f-ring-efter-en-lakare;Викличте лікаря!
+f-behover-jag-recept;Потрібен рецепт?
+
+# --- lokalt: vård och huskurer i Ukraina ---
++;На здоров'я!;Varsågod! (svar på tack för maten, inte en skål);1
++;сімейний лікар;husläkare (första kontakten i vården);2
++;поліклініка;vårdcentral, poliklinik;2
++;травмпункт;akutmottagning för skador;3
++;зеленка;grön sårtinktur (klassiker i husapoteket);3
++;чай з малиною;te med hallon (huskuren mot förkylning);3
++;лікарняний;sjukskrivning, sjukintyg;3

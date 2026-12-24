@@ -1,0 +1,127 @@
+# Ukrainska till master/01-halsningar-grunderna.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- hälsa och ta farväl ---
+hej;привіт
+hej-2;добрий день
+god-morgon;доброго ранку
+god-kvall;добрий вечір
+god-natt;на добраніч
+hej-da;до побачення
+hej-da-2;бувай
+vi-ses;до зустрічі
+vi-ses-i-morgon;до завтра
+valkommen;ласкаво просимо
+ha-det-bra;на все добре
+lycka-till;хай щастить
+
+# --- artighet ---
+tack;дякую
+tack-sa-mycket;дуже дякую
+varsagod;будь ласка
+ursakta;вибачте
+forlat;вибач
+ursakta-mig;перепрошую
+ingen-orsak;нема за що
+det-gor-inget;нічого страшного
+ja;так
+nej;ні
+kanske;можливо
+bra;добре
+sjalvklart;звичайно
+garna;із задоволенням
+
+# --- presentera sig ---
+namn;ім'я
+efternamn;прізвище
+f-vad-heter-du;Як тебе звати?
+f-vad-heter-ni;Як вас звати?
+f-jag-heter;Мене звати Анна.;Jag heter Anna.
+f-trevligt-att-traffas;Приємно познайомитися.
+f-hur-ar-laget;Як справи?
+f-bra-tack;Добре, дякую.
+f-och-du;А ти?
+f-och-ni;А ви?
+f-sadar;Так собі.
+f-varifran-kommer-du;Звідки ти?
+f-jag-kommer-fran-sverige;Я зі Швеції.
+sverige;Швеція
+ukraina;Україна
+svensk;швед
+ukrainare;українець
+ukrainska;українська мова
+svenska;шведська мова
+engelska;англійська мова
+
+# --- pronomen och frågeord ---
+jag;я
+du;ти
+han;він
+hon;вона
+det;воно
+vi;ми
+ni;ви
+de;вони
+det-har;це
+vem;хто
+f-vad;що
+var;де
+vart;куди
+varifran;звідки
+nar;коли
+varfor;чому
+hur;як
+hur-mycket;скільки
+vilken;який
+vems;чий
+
+# --- förstå varandra ---
+tala;говорити
+forsta;розуміти
+veta;знати {знаю, знаєш, знають}
+vilja;хотіти
+ha;мати
+sprak;мова
+ord;слово
+fraga;питання
+svar;відповідь
+finns;є
+finns-inte;немає
+har;тут
+dar;там
+man-kan;можна
+man-far-inte;не можна
+man-maste;треба
+
+# --- fraser ---
+f-jag-forstar-inte;Я не розумію.
+f-jag-vet-inte;Я не знаю.
+f-talar-ni-engelska;Ви говорите англійською?
+f-jag-talar-lite-ukrainska;Я трохи говорю українською.
+f-langsammare-tack;Повільніше, будь ласка.
+f-vad-ar-det-har;Що це?
+f-var-ar-toaletten;Де туалет?
+f-jag-har-en-fraga;У мене є питання.
+f-kan-ni-saga-det-en;Повторіть, будь ласка.
+f-vad-betyder-det;Що це означає?
+f-hur-sager-man-pa-ukrainska;Як це сказати українською?;Hur säger man det på ukrainska?
+f-jag-lar-mig-ukrainska;Я вчу українську.
+f-kan-ni-skriva-det;Напишіть, будь ласка.
+
+# --- lokalt: ukrainska hälsningar och tilltal ---
++;вітаю;hej, jag hälsar er (också: grattis);2
++;добридень;god dag (ihopskrivet, vardagligt);3
++;пан;herr (artigt tilltal: пане!);2
++;пані;fru (artigt tilltal);2
++;Слава Україні!;Ära åt Ukraina! (hälsning som besvaras med Героям слава!);2
++;Героям слава!;Ära åt hjältarna! (svaret på Слава Україні!);2
++;З днем народження!;Grattis på födelsedagen!;2
++;З Новим роком!;Gott nytt år!;3
++;З Різдвом!;God jul!;3
++;на здоров'я;varsågod, väl bekomme (svar på tack, särskilt för mat);3

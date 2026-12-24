@@ -1,0 +1,65 @@
+# namn: Strand & bad
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: landets hav och badorter, det som säljs och sägs på stranden
+
+# --- vid vattnet ---
+strand;strand (badstrand);beach;1;s
+hav;hav;sea;1;s
+strand-2;strand, kust (kanten mot vattnet);shore|coast|bank;2;s
+sand;sand;sand;1;s
+vag;våg;wave;2;s
+skugga;skugga;shade|shadow;2;s
+o;ö;island;2;s
+vik;vik, bukt;bay|gulf;3;s
+klippa;klippa;rock|cliff;3;s
+strandpromenad;strandpromenad, kaj längs vattnet;embankment|quay|waterfront;2;s
+badort;badort, kurort;resort;2;s
+strom;ström (i vattnet);current|flow|stream;3;s
+storm;storm (till havs);storm;3;s
+djup;djup;deep;2;a
+grund;grund;shallow|fine|small;2;a
+
+# --- bada och sola ---
+simma;att simma;swim;1;v
+bada;att bada;bathe|swim;1;v
+sola;att sola;sunbathe|tan;1;v
+dyka;att dyka;dive;2;v
+drunkna;att drunkna, sjunka;drown|sink;3;v
+solbranna;solbränna;tan|suntan;3;s
+baddrakt;baddräkt;swimsuit|bathing suit;1;s
+badbyxor;badbyxor;swimming trunks|trunks;2;s
+badtofflor;badtofflor;;3;s
+solstol;solstol;deck chair|sunlounger|chaise;2;s
+parasoll;parasoll;;2;f
+badhandduk;badhandduk;;2;f
+solkram;solkräm;;1;f
+solglasogon;solglasögon;;1;f
+uthyrning;uthyrning;rental|hire;2;s
+omkladningsrum;omklädningsrum;changing room|locker room|cloakroom;3;s
+badvakt;badvakt, livräddare;lifeguard|rescuer;3;s
+livboj;livboj;;3;f
+luftmadrass;luftmadrass;;3;f
+gummibat;gummibåt;;3;f
+cyklop;cyklop, mask;mask;3;s
+dykning;dykning (med tuber);diving;3;s
+manet;manet;jellyfish|medusa;3;s
+snacka;snäcka, mussla;shell|seashell;3;s
+vattentemperatur;vattentemperatur;;3;f
+bastu;bastu;sauna;2;s
+badhus;badhus, ångbad;sauna|bathhouse|bath;3;s
+aventyrsbad;äventyrsbad;water park;3;s
+
+# --- fraser ---
+f-var-ligger-narmaste-strand;Var ligger närmaste strand?;;1;f
+f-kan-man-bada-har;Kan man bada här?;;1;f
+f-ar-vattnet-varmt;Är vattnet varmt?;;1;f
+f-vattnet-ar-kallt;Vattnet är kallt.;;2;f
+f-vad-kostar-en-solstol;Vad kostar en solstol?;;2;f
+f-ar-det-djupt-har;Är det djupt här?;;2;f
+f-jag-kan-inte-simma;Jag kan inte simma.;;2;f
+f-vi-gar-och-badar;Vi går och badar!;;2;f
+bad-forbjudet;Bad förbjudet (skylt);;2;f
+f-kan-ni-halla-ett-oga;Kan ni hålla ett öga på mina saker?;;3;f
+f-jag-har-brant-mig-i;Jag har bränt mig i solen.;;3;f

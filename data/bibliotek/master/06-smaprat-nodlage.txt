@@ -1,0 +1,90 @@
+# namn: Småprat & nödläge
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: landets nödnummer, det man behöver förstå i en kris på plats
+
+# --- småprat ---
+van;vän;friend;1;s
+vaninna;väninna;friend|girlfriend;2;s
+bekant;bekant;acquaintance|familiar|known;3;s
+gast;gäst;guest;2;s
+turist;turist;tourist;1;s
+utlanning;utlänning;foreigner;3;s
+land;land;country;1;s
+alder;ålder (också: århundrade);age|century;3;s
+problem;problem;problem;1;s
+sak;sak, grej;thing;2;s
+f-sanning;sanning (också: det stämmer, eller hur?);truth;2;s
+skamt;skämt;joke;3;s
+nyhet;nyhet;news;3;s
+glad;glad (över något);glad|pleased|happy;1;a
+lycklig;lycklig;happy|lucky;2;a
+ledsen;ledsen, sorgsen;sad|sorrowful;2;a
+arg;arg, elak;angry|evil|wicked|mad;3;a
+trott;trött;tired;1;a
+nojd;nöjd;satisfied|content|pleased;3;a
+gift;gift (om en man);married;3;a
+saker;säker (på sin sak);sure|certain|confident;3;a
+skamta;att skämta;joke;3;v
+halsa;att hälsa, gratulera;congratulate|greet|welcome;3;v
+
+# --- nödläge ---
+hjalp;hjälp;help|aid|assistance;1;s
+polis;polis;police;1;s
+polis-2;polis (person);policeman|police officer;3;s
+ambulans;ambulans;;1;f
+brandman;brandman;firefighter|fireman;3;s
+brand;brand, eldsvåda;fire;2;s
+olycka;olycka, olycksfall;;2;f
+trafikolycka;trafikolycka, haveri;accident|crash|breakdown;3;s
+fara;fara;danger;2;s
+tjuv;tjuv;thief;2;s
+stold;stöld;theft;3;s
+stjala;att stjäla;steal;2;v
+planbok;plånbok;wallet|purse;1;s
+telefon;telefon;telephone|phone;1;s
+dokument;dokument, handling;document;2;s
+ambassad;ambassad;embassy;2;s
+konsulat;konsulat;consulate;3;s
+forsakring;försäkring;insurance;2;s
+nodutgang;nödutgång;;2;f
+forbjudet;förbjudet;forbidden|prohibited;2;o
+trasig;trasig;broken;2;a
+ga-sonder;att gå sönder;break;3;v
+forsvinna;att försvinna;disappear|vanish;3;v
+
+# --- fraser: småprat ---
+f-jag-ar-har-pa-semester;Jag är här på semester.;;1;f
+f-jag-ar-turist;Jag är turist.;;1;f
+f-jag-trivs-valdigt-bra-har;Jag trivs väldigt bra här.;;1;f
+f-ha-en-bra-dag;Ha en bra dag!;;1;f
+f-inga-problem;Inga problem.;;1;f
+f-hur-gammal-ar-du;Hur gammal är du?;;2;f
+f-jag-ar-ar;Jag är … år.;;2;f
+f-vad-jobbar-du-med;Vad jobbar du med?;;2;f
+f-ar-du-har-for-forsta;Är du här för första gången?;;2;f
+f-tycker-du-om;Tycker du om …?;;2;f
+f-tack-detsamma;Tack detsamma!;;2;f
+f-vad-synd;Vad synd!;;2;f
+f-jag-ar-trott;Jag är trött.;;2;f
+f-jag-haller-med;Jag håller med.;;3;f
+f-det-spelar-ingen-roll;Det spelar ingen roll.;;3;f
+f-det-var-trevligt-att-prata;Det var trevligt att prata.;;3;f
+
+# --- fraser: nödläge ---
+f-hjalp;Hjälp!;;1;f
+f-jag-behover-hjalp;Jag behöver hjälp.;;1;f
+f-ring-polisen;Ring polisen!;;1;f
+f-ring-efter-ambulans;Ring efter ambulans!;;1;f
+f-jag-behover-en-lakare;Jag behöver en läkare.;;1;f
+f-jag-har-gatt-vilse;Jag har gått vilse.;;1;f
+f-jag-har-tappat-mitt-pass;Jag har tappat mitt pass.;;1;f
+f-se-upp-forsiktigt;Se upp!, Försiktigt!;;1;f
+f-min-planbok-har-blivit-stulen;Min plånbok har blivit stulen.;;2;f
+f-var-ligger-narmaste-sjukhus;Var ligger närmaste sjukhus?;;2;f
+f-vad-har-hant;Vad har hänt?;;2;f
+f-allt-ar-i-sin-ordning;Allt är i sin ordning.;;2;f
+f-det-ar-brattom;Det är bråttom.;;2;f
+f-lamna-mig-i-fred;Lämna mig i fred!;;2;f
+f-far-jag-lana-er-telefon;Får jag låna er telefon?;;3;f

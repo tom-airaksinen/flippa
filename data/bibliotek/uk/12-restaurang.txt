@@ -1,0 +1,108 @@
+# Ukrainska till master/12-restaurang.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- på restaurangen ---
+restaurang;ресторан
+kafe;кафе
+bar;бар
+lunchrestaurang;їдальня
+bord;столик
+meny;меню
+servitor;офіціант
+servitris;офіціантка
+kock;кухар
+bestalla;замовляти
+bestallning;замовлення
+nota;рахунок
+dricks;чайові
+kontanter;готівка
+betalkort;картка
+vaxel;решта
+portion;порція
+lunch;обід
+middag;вечеря
+ata-frukost;снідати
+ata-lunch;обідати
+ata-middag;вечеряти
+
+# --- rätter och tillagning ---
+ratt;страва
+forratt;закуска
+varmratt;основна страва
+efterratt;десерт
+soppa;суп
+sallad;салат
+stekt;смажений
+kokt;варений
+ugnsbakad;печений
+grillad;на грилі
+ra;сирий
+farsk;свіжий
+
+# --- smak ---
+smak;смак
+god;смачний
+salt;солоний
+sot;солодкий
+sur;кислий
+bitter;гіркий
+stark;гострий
+hungrig;голодний
+matt;ситий
+vegetarisk;вегетаріанський
+allergi;алергія
+
+# --- på bordet ---
+tallrik;тарілка
+gaffel;виделка
+kniv;ніж;kniv (också: än, i jämförelser)
+sked;ложка
+glas;склянка
+kopp;чашка
+vinglas;келих
+flaska;пляшка
+servett;серветка
+
+# --- fraser ---
+f-ett-bord-for-tva-tack;Столик на двох, будь ласка.
+f-kan-jag-fa-menyn;Можна меню, будь ласка?
+f-jag-tar;Я буду борщ.;Jag tar borsjtj. (ordagrant: jag ska ha)
+f-notan-tack;Рахунок, будь ласка.
+f-kan-jag-betala-med-kort;Можна оплатити карткою?
+f-smaklig-maltid;Смачного!
+f-det-var-jattegott;Було дуже смачно.
+f-vad-rekommenderar-ni;Що ви порадите?
+f-ar-det-ledigt-har;Тут вільно?
+f-jag-ar-vegetarian;Я вегетаріанець.;Jag är vegetarian. (en kvinna säger вегетаріанка)
+f-jag-ar-allergisk-mot;У мене алергія на горіхи.;Jag är allergisk mot nötter.
+f-utan-kott-tack;Без м'яса, будь ласка.
+f-en-ol-till-tack;Ще одне пиво, будь ласка.
+f-ata-har-eller-ta-med;Тут чи з собою?
+f-jag-tar-med-det;З собою, будь ласка.
+f-vi-vill-betala-var-for;Ми хочемо заплатити окремо.
+f-det-har-har-jag-inte;Я цього не замовляв.;Det här har jag inte beställt. (en kvinna säger замовляла)
+f-behall-vaxeln;Решти не треба.
+f-har-ni-en-meny-pa;У вас є меню англійською?
+
+# --- lokalt: ukrainska rätter och skålar ---
++;борщ;borsjtj (rödbetssoppa, nationalrätten);1
++;вареники;varenyky (kokta degknyten med fyllning: potatis, kål, körsbär);1
++;Будьмо!;Skål! (ordagrant: låt oss vara);1
++;сало;späck (saltat, äts på bröd);2
++;деруни;raggmunkar;2
++;голубці;kåldolmar;2
++;сирники;stekta kvargplättar;2
++;млинці;tunna pannkakor;2
++;пампушки;vitlöksbullar (serveras till borsjtj);3
++;котлета по-київськи;kyckling Kyiv;3
++;холодець;kött i aladåb;3
++;узвар;dryck på torkad frukt;3
++;горілка;vodka (ukrainsk: horilka);2
++;квас;kvass (läsk av jäst bröd);3
++;За здоров'я!;Skål!, För hälsan!;3

@@ -1,0 +1,96 @@
+# Ukrainska till master/19-fritid-sport.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- fritid ---
+fritid;вільний час
+hobby;хобі
+vila;відпочинок
+fest;вечірка
+traff;зустріч
+inbjudan;запрошення
+klubb;клуб
+samla;збирати
+traffas;зустрічатися
+
+# --- sport ---
+sport;спорт
+spel;гра
+spela;грати
+boll;м'яч
+fotboll;футбол
+basket;баскетбол
+volleyboll;волейбол
+tennis;теніс
+ishockey;хокей
+simning;плавання
+lopning;біг
+springa;бігати
+skidor;лижі
+skridskor;ковзани
+gym;спортзал
+traning;тренування
+trana;тренуватися
+lag;команда
+spelare;гравець
+match;матч
+seger;перемога
+vinna;вигравати
+forlora;програвати
+supporter;уболівальник
+stadion;стадіон
+schack;шахи
+spelkort;карти
+yoga;йога
+fiske;риболовля
+
+# --- musik, film och böcker ---
+musik;музика
+sang;пісня
+sjunga;співати
+dans;танець
+dansa;танцювати
+gitarr;гітара
+konsert;концерт
+bio;кіно
+film;фільм
+tv-serie;серіал
+bok;книга
+tidning;газета
+tidskrift;журнал
+rita;малювати
+
+# --- fraser ---
+f-vad-gor-du-pa-fritiden;Що ти робиш у вільний час?
+f-jag-tycker-om-att-lasa;Я люблю читати.
+f-vi-gar-pa-bio;Ходімо в кіно!
+f-garna;Із задоволенням.
+f-tyvarr-jag-kan-inte;На жаль, я не можу.
+f-haller-du-pa-med-nagon;Ти займаєшся спортом?
+f-jag-spelar-fotboll;Я граю у футбол.
+f-jag-spelar-gitarr;Я граю на гітарі.
+f-vill-du-folja-med-mig;Хочеш піти зі мною?
+f-vilken-musik-lyssnar-du-pa;Яку музику ти слухаєш?
+f-jag-gillar-den-har-filmen;Мені подобається цей фільм.
+f-ska-vi-ses-klockan-sju;Давай зустрінемося о сьомій.
+f-det-var-jattekul;Було дуже весело.
+f-vad-star-det;Який рахунок?
+f-vem-vann;Хто виграв?
+f-vilket-lag-haller-du-pa;За яку команду ти вболіваєш?
+
+# --- lokalt: ukrainska nöjen och traditioner ---
++;шашлик;grillspett (att grilla i det fria är själva utflykten);1
++;збирати гриби;att plocka svamp (folknöje på hösten);2
++;бандура;bandura (ukrainskt stränginstrument);3
++;гопак;hopak (kosackdansen med höga hopp);3
++;писанка;målat påskägg med vaxmönster;3
++;вишивка;broderi;3
++;колядка;julsång som sjungs från dörr till dörr;3
++;рибалка;fisketur (också: fiskare);3
++;Динамо;Dynamo (Kyivs fotbollslag);3
++;Шахтар;Sjachtar (Donetsks fotbollslag);3

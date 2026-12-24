@@ -1,0 +1,110 @@
+# namn: Mat & dryck
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: råvaror och drycker som hör till landets vardagskök
+
+# --- baslivsmedel ---
+mat;mat;food;1;s
+livsmedel;livsmedel, matvaror;product|foodstuffs|groceries;2;s
+brod;bröd;bread;1;s
+smor;smör;butter|oil;1;s
+matolja;matolja;oil;2;s
+ost;ost (också: kvarg);cheese;1;s
+mjolk;mjölk;milk;1;s
+agg;ägg;egg;1;s
+graddfil;gräddfil, smetana;sour cream;2;s
+yoghurt;yoghurt;yogurt|yoghurt;3;s
+ris;ris;rice;2;s
+pasta;pasta;pasta|macaroni;2;s
+grot;gröt;porridge|kasha;2;s
+mjol;mjöl;flour;3;s
+socker;socker;sugar;1;s
+salt;salt;salt;1;s
+peppar;peppar (också: paprika);pepper;2;s
+honung;honung;honey;2;s
+sylt;sylt;jam|preserve|varenye;3;s
+sas;sås;sauce;2;s
+smorgas;smörgås;sandwich;2;s
+bit;bit, stycke;piece|slice|bit;2;s
+
+# --- kött och fisk ---
+kott;kött;meat;1;s
+kyckling;kyckling, höna;chicken|hen;1;s
+flaskkott;fläskkött;pork;2;s
+notkott;nötkött;beef;2;s
+fisk;fisk;fish;1;s
+korv;korv (kall, i skivor);sausage;2;s
+varmkorv;varmkorv, wienerkorv;sausage|frankfurter|wiener|hot dog;3;s
+skinka;skinka;ham;3;s
+
+# --- grönsaker ---
+gronsaker;grönsaker;vegetable;1;s
+potatis;potatis;potato;1;s
+tomat;tomat;tomato;1;s
+gurka;gurka;cucumber;1;s
+lok;lök;onion;2;s
+vitlok;vitlök;garlic;2;s
+morot;morot;carrot;2;s
+kal;kål;cabbage;2;s
+rodbeta;rödbeta;beet|beetroot;2;s
+svamp;svamp;mushroom|fungus;2;s
+bonor;bönor;bean;3;s
+majs;majs;maize|corn;3;s
+pumpa;pumpa;pumpkin|squash;3;s
+
+# --- frukt och bär ---
+frukt;frukt;fruit;1;s
+apple;äpple;apple;1;s
+paron;päron;pear;2;s
+banan;banan;banana;2;s
+apelsin;apelsin;orange;2;s
+citron;citron;lemon;2;s
+vindruvor;vindruvor;grape;2;s
+jordgubbar;jordgubbar;strawberry;2;s
+korsbar;körsbär;cherry;2;s
+hallon;hallon;raspberry;3;s
+plommon;plommon;plum;3;s
+vattenmelon;vattenmelon;watermelon;2;s
+honungsmelon;honungsmelon;melon;3;s
+persika;persika;peach;3;s
+bar;bär;berry;2;s
+not;nöt;nut;2;s
+
+# --- dryck och sött ---
+dryck;dryck;drink|beverage;2;s
+vatten;vatten;water;1;s
+mineralvatten;mineralvatten;;2;f
+kolsyrat-vatten;kolsyrat vatten;;2;f
+vatten-utan-kolsyra;vatten utan kolsyra;;2;f
+juice;juice (också: saft);juice;1;s
+te;te;tea;1;s
+kaffe;kaffe;coffee;1;s
+ol;öl;beer;1;s
+vin;vin;wine;1;s
+rodvin;rödvin;;2;f
+vitt-vin;vitt vin;;2;f
+alkohol;alkohol;alcohol;3;s
+is;is;ice;2;s
+glass;glass;ice cream;1;s
+tarta;tårta;cake|torte;2;s
+bakelse;bakelse;pastry|cake|fancy cake;3;s
+choklad;choklad;chocolate;2;s
+godis;godis, karamell;candy|sweet;3;s
+kakor;kakor, småkakor;cookie|biscuit;3;s
+bulle;bulle;bun|roll;3;s
+paj;paj, pirog;pie;2;s
+pizza;pizza;pizza;2;s
+
+# --- fraser ---
+f-jag-ar-hungrig;Jag är hungrig.;;1;f
+f-jag-ar-torstig;Jag är törstig.;;1;f
+f-kaffe-med-mjolk-tack;Kaffe med mjölk, tack.;;1;f
+f-ett-glas-vatten-tack;Ett glas vatten, tack.;;1;f
+f-te-utan-socker;Te utan socker.;;2;f
+f-vad-ar-det-har-for;Vad är det här för något?;;1;f
+f-jag-ater-inte-kott;Jag äter inte kött.;;2;f
+f-ar-det-starkt;Är det starkt?;;2;f
+f-vill-du-ha-mer;Vill du ha mer?;;2;f
+f-tack-jag-ar-matt;Tack, jag är mätt.;;2;f
+f-ett-halvt-kilo-tomater-tack;Ett halvt kilo tomater, tack.;;3;f

@@ -1,0 +1,109 @@
+# Ukrainska till master/10-sevardheter-stad.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- i staden ---
+stad;місто
+centrum;центр
+gata;вулиця
+torg;площа
+aveny;проспект
+grand;провулок
+stadsdel;район
+adress;адреса
+karta;карта
+byggnad;будівля
+park;парк
+bank;банк
+bankomat;банкомат
+post;пошта
+bibliotek;бібліотека
+gathorn;ріг
+by;село
+huvudstad;столиця
+invanare;мешканець
+manniska;людина
+manniskor;люди
+
+# --- sevärdheter ---
+sevardhet;пам'ятка
+museum;музей
+kyrka;церква
+katedral;собор
+kloster;монастир
+slott;замок
+fastning;фортеця
+palats;палац
+monument;пам'ятник
+torn;вежа
+teater;театр
+utstallning;виставка
+galleri;галерея
+tavla;картина
+konst;мистецтво
+historia;історія
+kultur;культура
+arkitektur;архітектура
+arhundrade;століття
+krig;війна
+fred;мир
+gamla-stan;старе місто
+guidad-tur;екскурсія
+guide;гід
+intradesbiljett;вхідний квиток
+fritt-intrade;вхід вільний
+oppettider;години роботи
+stangt;зачинено
+oppet;відчинено
+foto;фото
+fotografera;фотографувати
+souvenir;сувенір
+vykort;листівка
+fontan;фонтан
+kyrkogard;цвинтар
+utsiktsplats;оглядовий майданчик
+besoka;відвідувати
+promenera;гуляти
+promenad;прогулянка
+
+# --- väderstreck ---
+norr;північ
+soder;південь
+oster;схід
+vaster;захід
+
+# --- fraser ---
+f-var-ligger;Де знаходиться музей?;Var ligger museet?
+f-hur-kommer-jag-till-centrum;Як дійти до центру?;Hur kommer jag till centrum? (till fots)
+f-jag-letar-efter;Я шукаю цю адресу.;Jag letar efter den här adressen.
+f-tva-biljetter-tack;Два квитки, будь ласка.
+f-kan-ni-visa-pa-kartan;Покажіть на карті, будь ласка.
+f-svang-till-hoger;Поверніть праворуч.
+f-ga-rakt-fram;Ідіть прямо.
+f-nar-oppnar-museet;О котрій відкривається музей?
+f-nar-stanger-ni;О котрій ви зачиняєтеся?
+f-far-man-fotografera-har;Тут можна фотографувати?
+f-kan-ni-ta-en-bild;Сфотографуйте нас, будь ласка.
+f-vad-ar-vart-att-se;Що тут варто подивитися?
+f-det-ligger-runt-hornet;Це за рогом.
+f-finns-det-en-guidad-tur;Є екскурсія англійською?
+f-vad-ar-det-dar-for;Що це за будівля?
+f-finns-det-studentrabatt;Є знижка для студентів?
+
+# --- lokalt: ukrainska platser och ord ur historien ---
++;майдан;torg (Майдан Незалежності = Självständighetstorget i Kyiv);1
++;Дніпро;Dnipro (både floden och staden);2
++;лавра;lavra, stort ortodoxt kloster;2
++;козак;kosack;2
++;Києво-Печерська лавра;Grottklostret i Kyiv;3
++;Софійський собор;Sofiakatedralen i Kyiv;3
++;Хрещатик;Chresjtjatyk (Kyivs huvudgata);3
++;площа Ринок;Rynoktorget (Lvivs gamla torg);3
++;ратуша;rådhus;3
++;дзвіниця;klocktorn;3
++;ікона;ikon;3

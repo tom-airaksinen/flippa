@@ -1,0 +1,105 @@
+# namn: Adjektiv & färger
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: vardagliga omdömen, färguttryck knutna till landet
+
+# --- färger ---
+farg;färg;colour|color;1;s
+rod;röd;red;1;a
+bla;blå;blue;1;a
+ljusbla;ljusblå;light blue|blue|azure;2;a
+gul;gul;yellow;1;a
+gron;grön;green;1;a
+svart;svart;black;1;a
+vit;vit;white;1;a
+gra;grå;grey|gray;2;a
+brun;brun;brown;2;a
+orange;orange;orange;2;a
+rosa;rosa;pink;2;a
+lila;lila;purple|violet;3;a
+gyllene;gyllene, av guld;golden|gold;3;a
+ljus;ljus;light|bright;2;a
+mork;mörk;dark;2;a
+fargad;färgad, i färg;coloured|colored|colourful|colorful;3;a
+
+# --- storlek och form ---
+stor;stor;big|large|great;1;a
+liten;liten;small|little;1;a
+lang;lång (om saker och tid);long;1;a
+kort;kort;short;1;a
+hog;hög, lång (om person);tall|high;1;a
+lag;låg, kort (om person);low|short;2;a
+bred;bred;wide|broad;2;a
+smal;smal, trång;narrow;2;a
+tjock;tjock;thick|fat;2;a
+tunn;tunn;thin;2;a
+tung;tung (också: svår, jobbig);heavy|difficult|hard;2;a
+latt;lätt;light|easy;2;a
+rund;rund;round;3;a
+full;full;full;2;a
+tom;tom;empty;2;a
+hel;hel;whole|entire;3;a
+
+# --- bra och dålig ---
+bra;bra;good;1;a
+snall;snäll, god;kind|good;1;a
+dalig;dålig;bad;1;a
+vacker;vacker, fin;beautiful|pretty|nice|fine;1;a
+ny;ny;new;1;a
+gammal;gammal;old;1;a
+ung;ung;young;1;a
+snabb;snabb;fast|quick|rapid;1;a
+langsam;långsam;slow;2;a
+dyr;dyr (också: kär);expensive|dear;1;a
+billig;billig;cheap|inexpensive;1;a
+varm;varm;warm;1;a
+het;het;hot;1;a
+kall;kall;cold;1;a
+ren;ren;clean|pure;1;a
+smutsig;smutsig;dirty;2;a
+vat;våt, blöt;wet;2;a
+torr;torr;dry;2;a
+hard;hård;hard|firm|solid;3;a
+mjuk;mjuk;soft;3;a
+stark;stark;strong;2;a
+svag;svag;weak;3;a
+oppen;öppen;open;1;a
+stangd;stängd;closed|shut;1;a
+ratt;rätt, riktig;correct|right;2;a
+fel;fel, oriktig;wrong|incorrect|false;2;a
+viktig;viktig;important;2;a
+intressant;intressant;interesting;1;a
+trakig;tråkig;boring|dull|tedious;2;a
+glad;glad, rolig, munter;funny|cheerful|merry|fun|jolly;2;a
+enkel;enkel;simple|easy;2;a
+svar;svår, komplicerad;complicated|difficult|complex;2;a
+mojlig;möjlig;possible;3;a
+fardig;färdig, klar;ready|finished;1;a
+lugn;lugn;calm|quiet|tranquil;2;a
+tyst;tyst, stilla;quiet|silent;2;a
+hogljudd;högljudd;loud|noisy;3;a
+farlig;farlig;dangerous;2;a
+saker;säker, trygg;safe|secure;2;a
+kand;känd;famous|known|well-known;3;a
+vanlig;vanlig;ordinary|usual|common;3;a
+konstig;konstig;strange|odd|weird;3;a
+bekvam;bekväm, praktisk;comfortable|convenient;2;a
+gratis;gratis;free|gratis;2;a
+nodvandig;nödvändig, som behövs;necessary|needed|required;2;a
+battre;bättre;better;2;a
+bast;bäst;best;2;a
+storre;större;bigger|larger|greater;3;a
+underbar;underbar, jättefin;wonderful|marvelous|beautiful|lovely;2;a
+trevlig;trevlig, behaglig;pleasant|nice|agreeable;1;a
+
+# --- fraser ---
+f-det-ar-valdigt-vackert;Det är väldigt vackert.;;1;f
+f-det-ar-for-dyrt;Det är för dyrt.;;1;f
+f-vad-bra-toppen;Vad bra!, Toppen!;;1;f
+f-vilken-farg;Vilken färg?;;2;f
+f-vilken-fin-dag;Vilken fin dag!;;2;f
+f-det-ar-inte-svart;Det är inte svårt.;;2;f
+f-det-ar-intressant;Det är intressant.;;2;f
+f-allt-ar-klart;Allt är klart.;;2;f
+f-ratt-det-stammer;Rätt!, Det stämmer.;;2;f

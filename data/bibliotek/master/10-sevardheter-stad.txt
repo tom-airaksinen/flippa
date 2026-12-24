@@ -1,0 +1,93 @@
+# namn: Sevärdheter & stad
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: landets mest kända platser och byggnadstyper, ord ur historien
+
+# --- i staden ---
+stad;stad;city|town;1;s
+centrum;centrum;centre|center;1;s
+gata;gata;street;1;s
+torg;torg (också: yta);square|area;1;s
+aveny;aveny, bred huvudgata;avenue;3;s
+grand;gränd;lane|alley;3;s
+stadsdel;stadsdel, område;district|area|neighbourhood|region;2;s
+adress;adress;address;1;s
+karta;karta;map|card;1;s
+byggnad;byggnad;building;2;s
+park;park;park;1;s
+bank;bank;bank;2;s
+bankomat;bankomat;ATM|cash machine;1;s
+post;post, postkontor;post office|mail|post;2;s
+bibliotek;bibliotek;library;3;s
+gathorn;gathörn (också: horn);corner|horn;3;s
+by;by;village;2;s
+huvudstad;huvudstad;capital;2;s
+invanare;invånare;inhabitant|resident|dweller;3;s
+manniska;människa, person;person|human|man;1;s
+manniskor;människor, folk;people;1;s
+
+# --- sevärdheter ---
+sevardhet;sevärdhet, minnesmärke;sight|landmark|attraction|monument|memorial;1;s
+museum;museum;museum;1;s
+kyrka;kyrka;church;1;s
+katedral;katedral, domkyrka;cathedral;2;s
+kloster;kloster;monastery|convent;2;s
+slott;slott, borg (också: lås);castle|lock;1;s
+fastning;fästning;fortress;2;s
+palats;palats;palace;2;s
+monument;monument, staty;monument|memorial;2;s
+torn;torn;tower;2;s
+teater;teater;theatre|theater;2;s
+utstallning;utställning;exhibition|exposition|show;2;s
+galleri;galleri;gallery;3;s
+tavla;tavla, målning;painting|picture;2;s
+konst;konst;art;2;s
+historia;historia (också: berättelse);history|story;2;s
+kultur;kultur;culture;3;s
+arkitektur;arkitektur;architecture;3;s
+arhundrade;århundrade;century;3;s
+krig;krig;war;2;s
+fred;fred (också: värld);peace|world;2;s
+gamla-stan;gamla stan;;1;f
+guidad-tur;guidad tur, utflykt;excursion|tour;1;s
+guide;guide;guide;2;s
+intradesbiljett;inträdesbiljett;;1;f
+fritt-intrade;fritt inträde;;2;f
+oppettider;öppettider;;2;f
+stangt;stängt (på skylt);closed|shut;1;o
+oppet;öppet (på skylt);open;2;o
+foto;foto, bild;photo|photograph;1;s
+fotografera;att fotografera;photograph|take a picture;2;v
+souvenir;souvenir;souvenir;2;s
+vykort;vykort;postcard|leaflet|card;3;s
+fontan;fontän;fountain;3;s
+kyrkogard;kyrkogård;cemetery|graveyard;3;s
+utsiktsplats;utsiktsplats;;3;f
+besoka;att besöka;visit|attend;2;v
+promenera;att promenera, vara ute och gå;walk|stroll;1;v
+promenad;promenad;walk|stroll|outing;2;s
+
+# --- väderstreck ---
+norr;norr (också: midnatt);north|midnight;3;s
+soder;söder;south;3;s
+oster;öster (också: soluppgång);east|sunrise;3;s
+vaster;väster (också: solnedgång);west|sunset;3;s
+
+# --- fraser ---
+f-var-ligger;Var ligger …?;;1;f
+f-hur-kommer-jag-till-centrum;Hur kommer jag till centrum?;;1;f
+f-jag-letar-efter;Jag letar efter …;;1;f
+f-tva-biljetter-tack;Två biljetter, tack.;;1;f
+f-kan-ni-visa-pa-kartan;Kan ni visa på kartan?;;2;f
+f-svang-till-hoger;Sväng till höger.;;2;f
+f-ga-rakt-fram;Gå rakt fram.;;2;f
+f-nar-oppnar-museet;När öppnar museet?;;2;f
+f-nar-stanger-ni;När stänger ni?;;2;f
+f-far-man-fotografera-har;Får man fotografera här?;;2;f
+f-kan-ni-ta-en-bild;Kan ni ta en bild på oss?;;2;f
+f-vad-ar-vart-att-se;Vad är värt att se här?;;2;f
+f-det-ligger-runt-hornet;Det ligger runt hörnet.;;3;f
+f-finns-det-en-guidad-tur;Finns det en guidad tur på engelska?;;3;f
+f-vad-ar-det-dar-for;Vad är det där för byggnad?;;3;f
+f-finns-det-studentrabatt;Finns det studentrabatt?;;3;f

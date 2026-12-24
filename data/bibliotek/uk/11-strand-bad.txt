@@ -1,0 +1,77 @@
+# Ukrainska till master/11-strand-bad.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- vid vattnet ---
+strand;пляж
+hav;море
+strand-2;берег
+sand;пісок
+vag;хвиля
+skugga;тінь
+o;острів
+vik;затока
+klippa;скеля
+strandpromenad;набережна
+badort;курорт
+strom;течія
+storm;шторм
+djup;глибокий
+grund;мілкий
+
+# --- bada och sola ---
+simma;плавати
+bada;купатися
+sola;засмагати {засмагаю, засмагаєш, засмагають · perf. засмагнути}
+dyka;пірнати
+drunkna;тонути
+solbranna;засмага
+baddrakt;купальник
+badbyxor;плавки
+badtofflor;шльопанці
+solstol;шезлонг
+parasoll;пляжна парасоля
+badhandduk;пляжний рушник
+solkram;сонцезахисний крем
+solglasogon;сонцезахисні окуляри
+uthyrning;прокат
+omkladningsrum;роздягальня
+badvakt;рятувальник
+livboj;рятувальний круг
+luftmadrass;надувний матрац
+gummibat;надувний човен
+cyklop;маска
+dykning;дайвінг
+manet;медуза
+snacka;мушля
+vattentemperatur;температура води
+bastu;сауна
+badhus;лазня
+aventyrsbad;аквапарк
+
+# --- fraser ---
+f-var-ligger-narmaste-strand;Де найближчий пляж?
+f-kan-man-bada-har;Тут можна купатися?
+f-ar-vattnet-varmt;Вода тепла?
+f-vattnet-ar-kallt;Вода холодна.
+f-vad-kostar-en-solstol;Скільки коштує шезлонг?
+f-ar-det-djupt-har;Тут глибоко?
+f-jag-kan-inte-simma;Я не вмію плавати.
+f-vi-gar-och-badar;Ходімо купатися!
+bad-forbjudet;Купатися заборонено
+f-kan-ni-halla-ett-oga;Подивіться за моїми речами, будь ласка.
+f-jag-har-brant-mig-i;Я згорів на сонці.;Jag har bränt mig i solen. (en kvinna säger згоріла)
+
+# --- lokalt: ukrainska hav och stränder ---
++;Чорне море;Svarta havet;1
++;Одеса;Odesa (hamn- och badstad vid Svarta havet);2
++;Азовське море;Azovska sjön;3
++;лиман;grund havsvik vid en flodmynning (vanligt längs Svartahavskusten);3
++;дикий пляж;orörd strand utan service;3
++;варена кукурудза;kokt majskolv (säljs på stranden);3
++;Гідропарк;Hydropark (öar med stränder mitt i Kyiv);3

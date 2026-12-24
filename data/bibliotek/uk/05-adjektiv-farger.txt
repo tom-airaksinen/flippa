@@ -1,0 +1,116 @@
+# Ukrainska till master/05-adjektiv-farger.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- färger ---
+farg;колір
+rod;червоний
+bla;синій
+ljusbla;блакитний
+gul;жовтий
+gron;зелений
+svart;чорний
+vit;білий
+gra;сірий
+brun;коричневий
+orange;помаранчевий
+rosa;рожевий
+lila;фіолетовий
+gyllene;золотий
+ljus;світлий
+mork;темний
+fargad;кольоровий
+
+# --- storlek och form ---
+stor;великий
+liten;маленький
+lang;довгий
+kort;короткий
+hog;високий
+lag;низький
+bred;широкий
+smal;вузький
+tjock;товстий
+tunn;тонкий
+tung;важкий
+latt;легкий
+rund;круглий
+full;повний
+tom;порожній
+hel;цілий
+
+# --- bra och dålig ---
+bra;хороший
+snall;добрий
+dalig;поганий
+vacker;гарний
+ny;новий
+gammal;старий
+ung;молодий
+snabb;швидкий
+langsam;повільний
+dyr;дорогий
+billig;дешевий
+varm;теплий
+het;гарячий
+kall;холодний
+ren;чистий
+smutsig;брудний
+vat;мокрий
+torr;сухий
+hard;твердий
+mjuk;м'який
+stark;сильний
+svag;слабкий
+oppen;відкритий
+stangd;закритий
+ratt;правильний
+fel;неправильний
+viktig;важливий
+intressant;цікавий
+trakig;нудний
+glad;веселий
+enkel;простий
+svar;складний
+mojlig;можливий
+fardig;готовий
+lugn;спокійний
+tyst;тихий
+hogljudd;гучний
+farlig;небезпечний
+saker;безпечний
+kand;відомий
+vanlig;звичайний
+konstig;дивний
+bekvam;зручний
+gratis;безкоштовний
+nodvandig;потрібний
+battre;кращий
+bast;найкращий
+storre;більший
+underbar;чудовий
+trevlig;приємний
+
+# --- fraser ---
+f-det-ar-valdigt-vackert;Це дуже гарно.
+f-det-ar-for-dyrt;Це занадто дорого.
+f-vad-bra-toppen;Чудово!
+f-vilken-farg;Якого кольору?
+f-vilken-fin-dag;Який гарний день!
+f-det-ar-inte-svart;Це не складно.
+f-det-ar-intressant;Це цікаво.
+f-allt-ar-klart;Все готово.
+f-ratt-det-stammer;Правильно!
+
+# --- lokalt: flaggans färger och vardagsberöm ---
++;синьо-жовтий;blågul (om den ukrainska flaggan);2
++;жовто-блакитний;gul och ljusblå (äldre ord för flaggans färger);3
++;класний;grym, toppen (vardagligt);2
++;круто;coolt, häftigt (vardagligt);2
++;файний;fin, bra (västukrainskt);3
++;гарненький;söt, näpen;3

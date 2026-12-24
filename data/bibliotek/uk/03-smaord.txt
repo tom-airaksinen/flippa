@@ -1,0 +1,140 @@
+# Ukrainska till master/03-smaord.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- binda ihop ---
+och;і
+f-och-men;а
+men;але
+eller;або
+f-eller;чи
+darfor-att;тому що
+darfor;тому
+om;якщо
+ocksa;також
+ocksa-2;теж
+inte;не
+bara;тільки
+mer-an;більше ніж
+aven;навіть
+da;тоді
+till-exempel;наприклад
+
+# --- hur mycket ---
+mycket;дуже
+lite;трохи
+mer;більше
+mindre;менше
+manga;багато
+fa;мало
+nagra;кілька
+alla;всі
+allt;все
+ingenting;нічого
+nagonting;щось
+nagon;хтось
+ingen;ніхто
+varje;кожен
+annan;інший
+samma;той самий
+ungefar;приблизно
+nastan;майже
+tillrackligt;досить
+for;занадто
+tillsammans;разом
+ensam;сам
+
+# --- prepositioner ---
+i;в
+hos;у
+pa;на
+med;з
+till;до
+fran;від
+utan;без
+for-2;для
+om-2;про
+efter;після
+fore;перед
+under;під
+over;над
+bakom;за
+mellan;між
+bredvid;біля
+genom;через
+langs;вздовж
+runt;навколо
+mittemot;навпроти
+
+# --- riktning och läge ---
+hit;сюди
+dit;туди
+till-hoger;праворуч
+till-vanster;ліворуч
+rakt-fram;прямо
+tillbaka;назад
+framat;вперед
+nara;близько
+langt-bort;далеко
+uppe;нагорі
+nere;внизу
+inne;всередині
+ute;надворі
+hemma;вдома
+hem;додому
+overallt;всюди
+ingenstans;ніде
+nagonstans;десь
+
+# --- min, din, den här ---
+min;мій
+din;твій
+hans;його
+hennes;її
+var;наш
+er;ваш
+deras;їхній
+sin;свій
+den-har;цей
+den-dar;той
+sadan;такий
+
+# --- sätt ---
+daligt;погано
+snabbt;швидко
+langsamt;повільно
+igen;знову
+precis;точно
+verkligen;справді
+sarskilt;особливо
+vanligtvis;зазвичай
+plotsligt;раптом
+antligen;нарешті
+tyvarr;на жаль
+behovs;потрібно
+
+# --- fraser ---
+f-jag-ocksa;Я теж.
+f-allt-ar-bra;Все добре.
+f-inte-an;Ще ні.
+f-lite-till-tack;Ще трохи, будь ласка.
+f-det-ar-allt;Це все.
+f-det-ar-nara;Це близько.
+f-ar-det-langt-harifran;Це далеко звідси?
+f-jag-har-inte-tid;У мене немає часу.
+f-jag-ar-hemma;Я вдома.
+f-ar-det-har-ditt;Це твоє?
+
+# --- lokalt: ukrainska småord ---
++;ось;här (när man pekar eller räcker över: ось квиток = här är biljetten);2
++;ось так;så här;3
++;ну;nå, tja (inleder ofta en mening);3
++;же;ju, då (förstärker ordet före);3
++;хай;låt, må (хай буде = låt gå);3
++;ага;jaha, mm (vardagligt ja);3
++;та;och, men (vardagligt för і eller але);3

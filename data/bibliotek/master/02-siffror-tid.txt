@@ -1,0 +1,139 @@
+# namn: Siffror, tid & datum
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: klockslag i talspråk, landets helgdagar
+
+# --- siffror ---
+noll;noll;zero;2;o
+ett;ett, en;one;1;o
+tva;två;two;1;o
+tre;tre;three;1;o
+fyra;fyra;four;1;o
+fem;fem;five;1;o
+sex;sex;six;1;o
+sju;sju;seven;1;o
+atta;åtta;eight;1;o
+nio;nio;nine;1;o
+tio;tio;ten;1;o
+elva;elva;eleven;2;o
+tolv;tolv;twelve;2;o
+tretton;tretton;thirteen;2;o
+fjorton;fjorton;fourteen;2;o
+femton;femton;fifteen;2;o
+sexton;sexton;sixteen;3;o
+sjutton;sjutton;seventeen;3;o
+arton;arton;eighteen;3;o
+nitton;nitton;nineteen;3;o
+tjugo;tjugo;twenty;1;o
+tjugoen;tjugoen;;2;f
+trettio;trettio;thirty;2;o
+fyrtio;fyrtio;forty;2;o
+femtio;femtio;fifty;2;o
+sextio;sextio;sixty;3;o
+sjuttio;sjuttio;seventy;3;o
+attio;åttio;eighty;3;o
+nittio;nittio;ninety;3;o
+hundra;hundra;hundred;1;o
+tvahundra;tvåhundra;two hundred;3;o
+femhundra;femhundra;five hundred;3;o
+tusen;tusen;thousand;1;s
+miljon;miljon;million;3;s
+tal;tal, siffra (också: datum i månaden);number|date;2;s
+forsta;första;first;1;a
+andra;andra;second;1;a
+tredje;tredje;third;2;a
+sista;sista, senaste;last;2;a
+nasta;nästa;next;1;a
+halft;hälft, halva;half;2;s
+en-och-en-halv;en och en halv;one and a half;3;o
+
+# --- dagar ---
+dag;dag;day;1;s
+vecka;vecka;week;1;s
+manad;månad (också: måne);month;1;s
+ar;år;year;1;s
+mandag;måndag;Monday;1;s
+tisdag;tisdag;Tuesday;1;s
+onsdag;onsdag;Wednesday;1;s
+torsdag;torsdag;Thursday;1;s
+fredag;fredag;Friday;1;s
+lordag;lördag;Saturday;1;s
+sondag;söndag;Sunday;1;s
+helg;helg, lediga dagar;;2;o
+arbetsdag;arbetsdag, vardag;;3;f
+helgdag;helgdag, högtid, fest;holiday|festival|feast;2;s
+idag;idag;today;1;o
+i-morgon;i morgon;tomorrow;1;o
+i-gar;i går;yesterday;1;o
+i-overmorgon;i övermorgon;day after tomorrow;3;o
+i-forrgar;i förrgår;day before yesterday;3;o
+nu;nu;now;1;o
+sedan;sedan, efteråt;then|afterwards|later;1;o
+tidigt;tidigt;early;2;o
+sent;sent;late;2;o
+snart;snart;soon;2;o
+alltid;alltid;always;1;o
+aldrig;aldrig;never;1;o
+ofta;ofta;often;2;o
+ibland;ibland;sometimes;2;o
+sallan;sällan;rarely|seldom;3;o
+redan;redan;already;2;o
+annu;ännu, fortfarande (också: mer, till);still|yet|more;2;o
+lange;länge;long;2;o
+varje-dag;varje dag;every day|daily;2;o
+
+# --- dygnet och klockan ---
+morgon;morgon;morning;1;s
+kvall;kväll;evening;1;s
+natt;natt;night;1;s
+klockan-tolv-pa-dagen;klockan tolv på dagen, middagstid;noon|midday;3;s
+pa-morgonen;på morgonen;morning;1;o
+pa-dagen;på dagen;daytime|afternoon|day;2;o
+pa-kvallen;på kvällen;evening;1;o
+pa-natten;på natten;night;2;o
+tid;tid (också: timme i klockslag);time;1;s
+timme;timme, klockslag;hour|o'clock;1;s
+minut;minut;minute;1;s
+sekund;sekund;second;3;s
+klocka;klocka, ur;clock|watch;2;s
+kvart;kvart, fjärdedel;quarter;3;s
+en-halvtimme;en halvtimme;half an hour|half-hour;2;o
+
+# --- månader och årstider ---
+januari;januari;January;2;s
+februari;februari;February;2;s
+mars;mars;March;2;s
+april;april;April;2;s
+maj;maj;May;2;s
+juni;juni;June;2;s
+juli;juli;July;2;s
+augusti;augusti;August;2;s
+september;september;September;2;s
+oktober;oktober;October;2;s
+november;november;November;2;s
+december;december;December;2;s
+var;vår (årstid);spring;1;s
+sommar;sommar;summer;1;s
+host;höst;autumn|fall;1;s
+vinter;vinter;winter;1;s
+datum;datum;date;2;s
+fodelsedag;födelsedag;;2;f
+semester;semester;vacation|holiday|leave;2;s
+lov;lov, skollov;vacation|holidays;3;o
+
+# --- fraser ---
+f-vad-ar-klockan;Vad är klockan?;;1;f
+f-klockan-ar-tre;Klockan är tre.;;1;f
+f-klockan-fem;Klockan fem. (svar på: när?);;2;f
+f-halv-fyra;Halv fyra.;;2;f
+f-vilken-dag-ar-det-idag;Vilken dag är det idag?;;2;f
+f-idag-ar-det-mandag;Idag är det måndag.;;2;f
+f-vilket-datum-ar-det-idag;Vilket datum är det idag?;;3;f
+f-pa-mandag;På måndag.;;2;f
+f-om-en-timme;Om en timme.;;2;f
+f-for-en-vecka-sedan;För en vecka sedan.;;2;f
+f-hur-lange;Hur länge?;;2;f
+nasta-vecka;nästa vecka;;2;f
+i-ar;i år;;3;f
+forra-aret;förra året;;3;f

@@ -1,7 +1,7 @@
 # namn: Flyg, tåg, båt & färja
 # Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
 #   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
-#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
 # lokalt per språk: vagnsklasser och liggplatser, lokaltåg, landets tågbolag, det man möter ombord
 
 # --- resa i allmänhet ---
@@ -94,7 +94,7 @@ farja;färja;ferry;1;s
 hamn;hamn;port|harbour|harbor;1;s
 kaj;kaj, brygga;pier|wharf|quay|berth|mooring|dock;2;s
 hytt;hytt;cabin;2;s
-dack;däck;deck;2;s
+dack;däck (på fartyg);deck;2;s
 aka-bat;att åka båt, segla, simma;swim|sail|float;2;v
 ombord;ombord;;2;f
 flytvast;flytväst;;2;f

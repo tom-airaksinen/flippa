@@ -1,0 +1,97 @@
+# Ukrainska till master/18-hus-hem.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- huset ---
+hus;будинок
+hem;дім
+lagenhet;квартира
+rum;кімната
+kok;кухня
+sovrum;спальня
+vardagsrum;вітальня
+badrum;ванна
+dorr;двері
+fonster;вікно
+vagg;стіна
+golv;підлога
+tak;стеля
+tak-2;дах
+gard;двір
+tradgard;сад
+staket;паркан
+garage;гараж
+kallare;підвал
+granne;сусід
+vard;господар
+hyra;оренда
+renovering;ремонт
+mysig;затишний
+
+# --- möbler och saker ---
+mobler;меблі
+bord;стіл
+stol;стілець
+fatolj;крісло
+soffa;диван
+skap;шафа
+hylla;полиця
+spegel;дзеркало
+lampa;лампа
+matta;килим
+gardin;штора
+tv-apparat;телевізор
+dator;комп'ютер
+barbar-dator;ноутбук
+internet;інтернет
+
+# --- kök och hushåll ---
+kylskap;холодильник
+spis;плита
+ugn;духовка
+mikrovagsugn;мікрохвильовка
+tvattmaskin;пральна машина
+vattenkokare;чайник
+kastrull;каструля
+stekpanna;сковорода
+porslin;посуд
+kran;кран
+sopor;сміття
+dammsugare;пилосос
+strykjarn;праска
+gas;газ
+sla-pa;вмикати
+stanga-av;вимикати
+tvatta;прати
+bygga;будувати
+flytta;переїжджати
+
+# --- fraser ---
+f-var-bor-du;Де ти живеш?
+f-jag-bor-i-lagenhet;Я живу в квартирі.
+f-kom-in;Заходьте!
+f-varsagod-och-sitt;Сідайте, будь ласка.
+f-kann-er-som-hemma;Почувайтеся як удома.
+f-tand-lampan;Увімкни світло.
+f-slack-lampan;Вимкни світло.
+f-stang-dorren-tack;Зачини двері, будь ласка.
+f-oppna-fonstret;Відчини вікно.
+f-vad-mysigt-ni-har-det;Як у вас затишно!
+f-jag-hyr-en-lagenhet;Я винаймаю квартиру.
+f-hur-manga-rum-har-lagenheten;Скільки кімнат у квартирі?
+f-var-kan-jag-tvatta-klader;Де можна випрати речі?
+
+# --- lokalt: bo och hälsa på i Ukraina ---
++;хата;hus på landet (traditionellt vitkalkat, också vardagligt om hemmet);1
++;дача;sommarstuga med odlingslott;2
++;капці;tofflor (gäster tar av skorna och får låna ett par);2
++;Роззувайтеся.;Ta av er skorna. (sägs i dörren, så gör man i alla hem);2
++;город;köksträdgård, grönsaksland;2
++;під'їзд;trappuppgång (en ingång i ett flerfamiljshus);3
++;домофон;porttelefon;3
++;піч;murad vedugn (hjärtat i den gamla bondstugan);3

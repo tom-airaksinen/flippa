@@ -1,0 +1,103 @@
+# namn: Familj, jobb & skola
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: släktband utan svensk motsvarighet, landets skolsystem och samhällsord
+
+# --- familj ---
+familj;familj;family;1;s
+slakt;släkt, familj;family|kin|relatives;2;s
+foraldrar;föräldrar;parents;1;s
+mamma;mamma;mum|mom|mother;1;s
+pappa;pappa;dad|father;1;s
+far;far (formellt);father;2;s
+son;son;son;1;s
+dotter;dotter;daughter;1;s
+bror;bror;brother;1;s
+syster;syster;sister;1;s
+barn;barn (ett barn);child;1;s
+barn-2;barn (flera barn);children;1;s
+man;man (också: make);man|husband;1;s
+kvinna;kvinna;woman;1;s
+fru;fru, hustru;wife;1;s
+kille;kille (också: pojkvän);boy|boyfriend|guy|lad;2;s
+tjej;tjej (också: flickvän);girl|girlfriend|young woman;2;s
+pojke;pojke;boy;2;s
+flicka;flicka;girl;2;s
+mormor;mormor, farmor;grandmother|grandma;1;s
+morfar;morfar, farfar;grandfather|grandpa;1;s
+barnbarn;barnbarn (pojke);grandson;3;s
+morbror;morbror, farbror;uncle;2;s
+moster;moster, faster;aunt;2;s
+kusin;kusin (pojke);;3;f
+slakting;släkting;relative|kinsman;3;s
+brollop;bröllop;wedding;2;s
+franskild;frånskild;divorced;3;a
+leksak;leksak;toy;3;s
+
+# --- jobb ---
+arbete;arbete, jobb;work|job;1;s
+yrke;yrke;profession|occupation;2;s
+kollega;kollega;colleague;2;s
+chef;chef;boss|chief|head;2;s
+kontor;kontor;office;2;s
+foretag;företag (också: sällskap);company;2;s
+lon;lön;salary|wage;2;s
+arbetslos;arbetslös;unemployed|jobless;3;a
+pension;pension;pension;3;s
+erfarenhet;erfarenhet;experience;3;s
+tjana;att tjäna (pengar);earn;3;v
+larare;lärare;teacher;1;s
+ingenjor;ingenjör;engineer;3;s
+programmerare;programmerare;programmer;3;s
+byggnadsarbetare;byggnadsarbetare;builder|construction worker;3;s
+jurist;jurist;lawyer|jurist;3;s
+journalist;journalist;journalist;3;s
+konstnar;konstnär;artist|painter;3;s
+militar;militär, soldat (person);military|serviceman|soldier;2;s
+
+# --- skola ---
+skola;skola;school;1;s
+universitet;universitet;university;1;s
+forskola;förskola;;3;f
+lektion;lektion;lesson|class;1;s
+klass;klass, årskurs;class|grade|form;2;s
+elev;elev;pupil|student|disciple;2;s
+student;student;student;1;s
+studera;att studera, gå i skolan;study|learn;1;v
+studera-v;att studera (ett ämne), lära sig;study|learn;2;v
+prov;prov, tenta;exam|examination|test;2;s
+betyg;betyg (också: bedömning);grade|mark|assessment|evaluation|estimate;3;s
+laxa;läxa;;2;f
+skrivhafte;skrivhäfte;notebook|exercise book|copybook;3;s
+penna;penna (bläck);pen|handle;2;s
+blyertspenna;blyertspenna;pencil;3;s
+larobok;lärobok;textbook;2;s
+ordbok;ordbok;dictionary;2;s
+sida;sida (i bok);page;3;s
+rast;rast, paus;break|intermission|interval|recess;3;s
+fel;fel, misstag;mistake|error;1;s
+exempel;exempel;example;2;s
+ovning;övning;exercise;2;s
+bokstav;bokstav;letter;2;s
+mening;mening (i text);sentence;3;s
+oversatta;att översätta;translate;2;v
+upprepa;att upprepa, repetera;repeat;2;v
+rakna;att räkna;count|calculate|reckon;3;v
+
+# --- fraser ---
+f-har-du-barn;Har du barn?;;1;f
+f-jag-har-tva-barn;Jag har två barn.;;1;f
+f-det-har-ar-min-man;Det här är min man.;;1;f
+f-det-har-ar-min-fru;Det här är min fru.;;1;f
+f-var-jobbar-du;Var jobbar du?;;1;f
+f-jag-studerar-ukrainska;Jag studerar ukrainska.;;1;f
+f-har-du-syskon;Har du syskon?;;2;f
+f-jag-ar-gift;Jag är gift.;;2;f
+f-jag-ar-ingenjor;Jag är ingenjör.;;2;f
+f-jag-ar-student;Jag är student.;;2;f
+f-jag-ar-pensionar;Jag är pensionär.;;3;f
+f-hur-stavas-det;Hur stavas det?;;2;f
+f-jag-har-gjort-ett-fel;Jag har gjort ett fel.;;3;f
+f-halsa-dina-foraldrar;Hälsa dina föräldrar!;;3;f
+f-vilken-klass-gar-du-i;Vilken klass går du i?;;3;f

@@ -1,0 +1,118 @@
+# Ukrainska till master/20-familj-jobb-skola.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- familj ---
+familj;сім'я
+slakt;родина
+foraldrar;батьки
+mamma;мама
+pappa;тато
+far;батько
+son;син
+dotter;дочка
+bror;брат
+syster;сестра
+barn;дитина
+barn-2;діти
+man;чоловік
+kvinna;жінка
+fru;дружина
+kille;хлопець
+tjej;дівчина
+pojke;хлопчик
+flicka;дівчинка
+mormor;бабуся
+morfar;дідусь
+barnbarn;онук
+morbror;дядько
+moster;тітка
+kusin;двоюрідний брат
+slakting;родич
+brollop;весілля
+franskild;розлучений
+leksak;іграшка
+
+# --- jobb ---
+arbete;робота
+yrke;професія
+kollega;колега
+chef;начальник
+kontor;офіс
+foretag;компанія
+lon;зарплата
+arbetslos;безробітний
+pension;пенсія
+erfarenhet;досвід
+tjana;заробляти
+larare;вчитель
+ingenjor;інженер
+programmerare;програміст
+byggnadsarbetare;будівельник
+jurist;юрист
+journalist;журналіст
+konstnar;художник
+militar;військовий
+
+# --- skola ---
+skola;школа
+universitet;університет
+forskola;дитячий садок
+lektion;урок
+klass;клас
+elev;учень
+student;студент
+studera;вчитися
+studera-v;вивчати
+prov;іспит
+betyg;оцінка
+laxa;домашнє завдання
+skrivhafte;зошит
+penna;ручка
+blyertspenna;олівець
+larobok;підручник
+ordbok;словник
+sida;сторінка
+rast;перерва
+fel;помилка
+exempel;приклад
+ovning;вправа
+bokstav;літера
+mening;речення
+oversatta;перекладати
+upprepa;повторювати
+rakna;рахувати
+
+# --- fraser ---
+f-har-du-barn;У тебе є діти?
+f-jag-har-tva-barn;У мене двоє дітей.
+f-det-har-ar-min-man;Це мій чоловік.
+f-det-har-ar-min-fru;Це моя дружина.
+f-var-jobbar-du;Де ти працюєш?
+f-jag-studerar-ukrainska;Я вивчаю українську.
+f-har-du-syskon;У тебе є брати чи сестри?
+f-jag-ar-gift;Я одружений.;Jag är gift. (en kvinna säger заміжня)
+f-jag-ar-ingenjor;Я інженер.
+f-jag-ar-student;Я студент.;Jag är student. (en kvinna säger студентка)
+f-jag-ar-pensionar;Я на пенсії.
+f-hur-stavas-det;Як це пишеться?
+f-jag-har-gjort-ett-fel;Я зробив помилку.;Jag har gjort ett fel. (en kvinna säger зробила)
+f-halsa-dina-foraldrar;Передавай привіт батькам!
+f-vilken-klass-gar-du-i;У якому ти класі?
+
+# --- lokalt: ukrainska släktband och samhällsord ---
++;кум;gudfar till ens barn, eller far till ens gudbarn (ett band nästan som släktskap);2
++;кума;gudmor till ens barn, eller mor till ens gudbarn;3
++;хрещена;gudmor;3
++;волонтер;volontär (mycket vanligt ord sedan 2014);2
++;ЗСУ;Ukrainas försvarsmakt (Збройні сили України);2
++;захисник;försvarare (hederstitel för soldater);3
++;садочок;dagis (vardagligt);3
++;ліцей;gymnasieskola;3
++;НМТ;det nationella högskoleprovet;3
++;декрет;föräldraledighet (vardagligt);3

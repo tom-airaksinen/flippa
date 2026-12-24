@@ -1,0 +1,91 @@
+# Ukrainska till master/09-hotell.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- boka och checka in ---
+hotell;готель
+vandrarhem;хостел
+rum;номер
+enkelrum;одномісний номер
+dubbelrum;двомісний номер
+reception;рецепція
+receptionist;адміністратор
+nyckel;ключ
+vaning;поверх
+hiss;ліфт
+trappa;сходи
+korridor;коридор
+incheckning;заїзд
+utcheckning;виїзд
+dygn;доба
+overnatta;ночувати
+pris-per-natt;ціна за ніч
+frukost;сніданок
+betalning;оплата
+deposition;застава
+
+# --- i rummet ---
+sang;ліжко
+dubbelsang;двоспальне ліжко
+kudde;подушка
+tacke;ковдра
+lakan;простирадло
+handduk;рушник
+dusch;душ
+toalett;туалет
+toalettpapper;туалетний папір
+tval;мило
+schampo;шампунь
+hartork;фен
+varmvatten;гаряча вода
+luftkonditionering;кондиціонер
+uppvarmning;опалення
+balkong;балкон
+utsikt;вид
+ljus;світло
+wifi;вай-фай
+losenord;пароль
+eluttag;розетка
+laddare;зарядка
+kassaskap;сейф
+stadning;прибирання
+stada;прибирати
+ovasen;шум
+bagageforvaring;камера схову
+tvattinrattning;пральня
+pool;басейн
+
+# --- fraser ---
+f-jag-har-bokat-ett-rum;Я забронював номер.;Jag har bokat ett rum. (en kvinna säger забронювала)
+f-har-ni-lediga-rum;У вас є вільні номери?
+f-for-tva-natter;На дві ночі.
+f-hur-mycket-kostar-rummet-per;Скільки коштує номер за ніч?
+f-ingar-frukost;Сніданок включено?
+f-vad-ar-losenordet-till-wifi;Який пароль від вай-фаю?
+f-nar-ar-det-frukost;О котрій сніданок?
+f-nar-ska-man-checka-ut;О котрій виїзд?
+f-jag-checkar-ut-idag;Я виїжджаю сьогодні.
+f-kan-jag-fa-nyckeln;Можна ключ, будь ласка?
+f-kan-jag-lamna-bagaget-har;Можна залишити тут багаж?
+f-pa-vilken-vaning;На якому поверсі?
+f-fungerar-inte;Кондиціонер не працює.;Luftkonditioneringen fungerar inte.
+f-det-finns-inget-varmvatten;Немає гарячої води.
+f-kan-jag-fa-en-handduk;Можна ще один рушник?
+f-kan-jag-byta-rum;Можна поміняти номер?
+f-det-ar-mycket-ovasen-i;У номері дуже шумно.
+f-vack-mig-klockan-sju-tack;Розбудіть мене о сьомій, будь ласка.
+
+# --- lokalt: boende i Ukraina ---
++;квартира подобово;lägenhet som hyrs per dygn (vanligt alternativ till hotell);2
++;відключення світла;strömavbrott;2
++;генератор;elverk (bra att fråga efter där strömmen bryts);2
++;бойлер;varmvattenberedare;3
++;хазяйка;värdinna (hon som hyr ut);3
++;садиба;gård med rum för gäster på landet;3
++;база відпочинку;stugby, semesteranläggning;3
++;санаторій;kurhotell, sanatorium;3

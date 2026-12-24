@@ -1,4 +1,4 @@
-# Ukrainska till master/flyg-tag-bat.txt
+# Ukrainska till master/07-flyg-tag-bat.txt
 # Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
 # Lokala ord: +;ukrainska;svenska;prio
 # Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
@@ -118,7 +118,7 @@ f-vilken-perrong;З якої платформи?
 f-gar-taget-till;Цей поїзд їде до Києва?;Går det här tåget till Kyiv?
 f-var-byta;Де мені пересідати?
 f-taget-forsenat;Поїзд запізнюється.
-f-missat-taget;Я запізнився на поїзд.
+f-missat-taget;Я запізнився на поїзд.;Jag har missat tåget. (en kvinna säger запізнилася)
 f-har-bokning;У мене є бронювання.
 f-hur-lang-tid;Скільки триває поїздка?
 

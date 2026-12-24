@@ -1,0 +1,103 @@
+# Ukrainska till master/06-smaprat-nodlage.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- småprat ---
+van;друг
+vaninna;подруга
+bekant;знайомий
+gast;гість
+turist;турист
+utlanning;іноземець
+land;країна
+alder;вік
+problem;проблема
+sak;річ
+f-sanning;правда
+skamt;жарт
+nyhet;новина
+glad;радий
+lycklig;щасливий
+ledsen;сумний
+arg;злий
+trott;втомлений
+nojd;задоволений
+gift;одружений
+saker;впевнений
+skamta;жартувати
+halsa;вітати
+
+# --- nödläge ---
+hjalp;допомога
+polis;поліція
+polis-2;поліцейський
+ambulans;швидка допомога
+brandman;пожежник
+brand;пожежа
+olycka;нещасний випадок
+trafikolycka;аварія
+fara;небезпека
+tjuv;злодій
+stold;крадіжка
+stjala;красти
+planbok;гаманець
+telefon;телефон
+dokument;документ
+ambassad;посольство
+konsulat;консульство
+forsakring;страхування
+nodutgang;аварійний вихід
+forbjudet;заборонено
+trasig;зламаний
+ga-sonder;ламатися {ламаюся, ламаєшся, ламаються · perf. зламатися}
+forsvinna;зникати
+
+# --- fraser: småprat ---
+f-jag-ar-har-pa-semester;Я тут у відпустці.
+f-jag-ar-turist;Я турист.;Jag är turist. (en kvinna säger туристка)
+f-jag-trivs-valdigt-bra-har;Мені тут дуже подобається.
+f-ha-en-bra-dag;Гарного дня!
+f-inga-problem;Без проблем.
+f-hur-gammal-ar-du;Скільки тобі років?
+f-jag-ar-ar;Мені сорок років.;Jag är fyrtio år.
+f-vad-jobbar-du-med;Ким ти працюєш?
+f-ar-du-har-for-forsta;Ти тут уперше?
+f-tycker-du-om;Тобі подобається Київ?;Tycker du om Kyiv?
+f-tack-detsamma;Навзаєм!
+f-vad-synd;Як шкода!
+f-jag-ar-trott;Я втомився.;Jag är trött. (en kvinna säger втомилася)
+f-jag-haller-med;Я згоден.;Jag håller med. (en kvinna säger згодна)
+f-det-spelar-ingen-roll;Це не має значення.
+f-det-var-trevligt-att-prata;Було приємно поспілкуватися.
+
+# --- fraser: nödläge ---
+f-hjalp;Допоможіть!
+f-jag-behover-hjalp;Мені потрібна допомога.
+f-ring-polisen;Викличте поліцію!
+f-ring-efter-ambulans;Викличте швидку!
+f-jag-behover-en-lakare;Мені потрібен лікар.
+f-jag-har-gatt-vilse;Я заблукав.;Jag har gått vilse. (en kvinna säger заблукала)
+f-jag-har-tappat-mitt-pass;Я загубив паспорт.;Jag har tappat mitt pass. (en kvinna säger загубила)
+f-se-upp-forsiktigt;Обережно!
+f-min-planbok-har-blivit-stulen;У мене вкрали гаманець.
+f-var-ligger-narmaste-sjukhus;Де найближча лікарня?
+f-vad-har-hant;Що сталося?
+f-allt-ar-i-sin-ordning;Усе гаразд.
+f-det-ar-brattom;Це терміново.
+f-lamna-mig-i-fred;Дайте мені спокій!
+f-far-jag-lana-er-telefon;Можна скористатися вашим телефоном?
+
+# --- lokalt: nödnummer och flyglarm ---
++;повітряна тривога;flyglarm;1
++;укриття;skyddsrum;1
++;відбій тривоги;faran över (flyglarmet är slut);2
++;комендантська година;utegångsförbud (nattetid);2
++;блокпост;vägspärr, kontrollpost;3
++;сто один;101 (numret till räddningstjänsten);3
++;сто два;102 (numret till polisen);3
++;сто три;103 (numret till ambulansen);3

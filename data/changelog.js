@@ -10,6 +10,9 @@
    type: "new" | "improved" | "fixed"   ·   hi: true = höjdpunkt (visas i "Vad är nytt")
    ico/desc används bara för höjdpunkter (kort-vyn). */
 const CHANGELOG = [
+  { date: "24 december 2026", ver: "v454", items: [
+    { t: "Ukrainskans paket Resa och vardag är komplett: 20 lektioner och 1 852 ord, från hälsningar och siffror till hotell, restaurang, hälsa och familj. Har du redan provlektionen får du bara det nya när du hämtar igen.", type: "new" },
+  ] },
   { date: "22 december 2026", ver: "v453", items: [
     { t: "Appen fyller hela skärmen igen när du kommer tillbaka från AI-kontext eller Bildsök (hemskärmsappen på iPhone).", type: "fixed" },
   ] },

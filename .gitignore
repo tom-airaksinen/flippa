@@ -17,3 +17,4 @@ scripts/modelltest/resultat/
 scripts/modelltest/facit/
 scripts/modelltest/domar/
 scripts/modelltest/*.xlsx
+__pycache__/

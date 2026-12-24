@@ -1,0 +1,94 @@
+# Ukrainska till master/17-djur.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- husdjur och gårdens djur ---
+djur;тварина
+husdjur;домашня тварина
+hund;собака;hund (maskulinum trots ändelsen: мій собака)
+katt;кіт
+katt-2;кішка
+hast;кінь
+ko;корова
+gris;свиня
+far;вівця
+get;коза
+tupp;півень
+anka;качка
+gas;гуска
+kanin;кролик
+bondgard;ферма
+veterinar;ветеринар
+
+# --- vilda djur ---
+bjorn;ведмідь
+varg;вовк
+rav;лисиця
+hare;заєць
+hjort;олень
+alg;лось
+ekorre;білка
+igelkott;їжак
+mus;миша
+orm;змія
+groda;жаба
+skoldpadda;черепаха
+lejon;лев
+tiger;тигр
+elefant;слон
+apa;мавпа
+delfin;дельфін
+haj;акула
+djurpark;зоопарк
+vild;дикий
+
+# --- fåglar och småkryp ---
+fagel;птах
+duva;голуб
+orn;орел
+svan;лебідь
+mas;чайка
+uggla;сова
+insekt;комаха
+mygga;комар
+fluga;муха
+bi;бджола
+geting;оса
+fjaril;метелик
+spindel;павук
+myra;мураха
+fasting;кліщ
+svans;хвіст
+vinge;крило
+tass;лапа
+
+# --- vad djur gör ---
+mata;годувати
+bita;кусати
+flyga;літати
+fanga;ловити
+
+# --- fraser ---
+f-har-du-husdjur;У тебе є домашні тварини?
+f-jag-har-en-hund;У мене є собака.
+f-bits-hunden;Собака кусається?
+f-var-inte-radd-den-bits;Не бійтеся, він не кусається.
+f-far-jag-klappa;Можна погладити?
+f-vad-heter-den;Як його звати?
+f-jag-har-blivit-myggbiten;Мене вкусив комар.
+f-jag-ar-radd-for-hundar;Я боюся собак.
+f-varning-for-hunden;Обережно, злий собака!
+f-jag-tycker-om-djur;Я люблю тварин.
+
+# --- lokalt: ukrainska djur och smeknamn ---
++;лелека;stork (anses bringa lycka till huset där den bygger bo);2
++;котик;kisse (också smeknamn på en man man tycker om);2
++;песик;vovve;3
++;соловей;näktergal (nationalfågeln, sinnebilden för det ukrainska språket);3
++;зубр;visent (lever vilt i Karpaterna och Polesien);3
++;киць-киць;kiss kiss (lockrop på katt);3

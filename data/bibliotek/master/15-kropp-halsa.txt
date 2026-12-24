@@ -1,0 +1,99 @@
+# namn: Kropp & hälsa
+# Språkneutral master. Rader: id;svenska;engelska nyckelord;prio;klass
+#   engelska nyckelord (a|b|c) används bara för kontroll mot ordboken – syns aldrig i appen
+#   klass: s substantiv · v verb · a adjektiv · f fras eller flerordsuttryck · o övrigt (adverb, pronomen, räkneord, småord)
+# lokalt per språk: hur vården är ordnad i landet, huskurer och artighetsfraser kring hälsa
+
+# --- kroppen ---
+kropp;kropp;body;1;s
+huvud;huvud;head;1;s
+ansikte;ansikte;face;2;s
+oga;öga;eye;1;s
+ora;öra;ear;2;s
+nasa;näsa;nose;2;s
+mun;mun;mouth;2;s
+tand;tand;tooth;1;s
+tunga;tunga;tongue;3;s
+hals;hals (utsidan), nacke;neck;2;s
+hals-2;hals (insidan), strupe;throat;1;s
+axel;axel;shoulder;3;s
+arm;arm, hand;hand|arm;1;s
+finger;finger;finger|toe;2;s
+ben;ben, fot;leg|foot;1;s
+kna;knä;knee;3;s
+rygg;rygg;back;1;s
+mage;mage, buk;belly|stomach|abdomen;1;s
+brost;bröst, bröstkorg;chest|breast;3;s
+hjarta;hjärta;heart;2;s
+magsack;magsäck;stomach;3;s
+blod;blod;blood;2;s
+skelettben;skelettben, ben i kroppen;bone;3;s
+har;hår;hair;2;s
+
+# --- sjuk och frisk ---
+halsa;hälsa;health;1;s
+sjukdom;sjukdom;illness|disease|sickness;2;s
+sjuk;sjuk;sick|ill;1;a
+frisk;frisk;healthy;2;a
+smarta;smärta, värk;pain|ache;1;s
+gora-ont;att göra ont;hurt|ache|pain;1;v
+ma;att må, känna sig;feel;2;v
+vara-sjuk;att vara sjuk;be ill|be sick|ail;3;v
+behandla;att behandla, bota;treat|cure|heal;3;v
+andas;att andas;breathe;3;v
+hosta;att hosta;cough;3;v
+temperatur;temperatur (också: feber);temperature|fever;1;s
+hosta-2;hosta;cough;2;s
+snuva;snuva;runny nose|cold|rhinitis|coryza;2;s
+forkylning;förkylning;cold|chill;1;s
+influensa;influensa;flu|influenza|grippe;3;s
+sar;sår;wound;2;s
+brannskada;brännskada;burn;3;s
+bett;bett, stick;bite|sting;3;s
+blodtryck;blodtryck (också: tryck);pressure;3;s
+gravid;gravid;pregnant;2;a
+somn;sömn (också: dröm);sleep|dream;2;s
+stress;stress;stress;3;s
+
+# --- vård och apotek ---
+lakare;läkare;doctor|physician;1;s
+sjukhus;sjukhus;hospital;1;s
+sjukskoterska;sjuksköterska;nurse;3;s
+tandlakare;tandläkare;dentist|stomatologist;2;s
+apotek;apotek;pharmacy|drugstore|chemist;1;s
+medicin;medicin, läkemedel;medicine|medication|drug;1;s
+tablett;tablett;tablet|pill;1;s
+recept;recept;prescription|recipe;2;s
+smartstillande;smärtstillande;;2;s
+antibiotika;antibiotika;antibiotic;3;s
+salva;salva;ointment|salve;3;s
+droppar;droppar;drop;3;s
+plaster;plåster;plaster|patch|band-aid;2;s
+bandage;bandage;bandage;3;s
+spruta;spruta, injektion;injection|shot|prick|jab;3;s
+vaccination;vaccination;vaccination|inoculation|grafting;3;s
+prov;prov, analys;analysis|test;3;s
+operation;operation;operation|surgery;3;s
+tandborste;tandborste;;2;f
+tandkram;tandkräm;;2;f
+kam;kam;comb;3;s
+
+# --- fraser ---
+f-jag-mar-daligt;Jag mår dåligt.;;1;f
+f-jag-har-ont-i-huvudet;Jag har ont i huvudet.;;1;f
+f-jag-har-ont-i-magen;Jag har ont i magen.;;1;f
+f-jag-har-feber;Jag har feber.;;1;f
+f-var-ligger-narmaste-apotek;Var ligger närmaste apotek?;;1;f
+f-det-gor-ont-har;Det gör ont här.;;1;f
+f-har-ni-nagot-mot-hosta;Har ni något mot hosta?;;2;f
+f-jag-ar-forkyld;Jag är förkyld.;;2;f
+f-jag-mar-illa;Jag mår illa.;;2;f
+f-jag-ar-yr;Jag är yr.;;2;f
+f-jag-ar-gravid;Jag är gravid.;;2;f
+f-hur-mar-ni;Hur mår ni?;;2;f
+f-jag-mar-redan-battre;Jag mår redan bättre.;;2;f
+f-krya-pa-dig;Krya på dig!;;2;f
+f-prosit;Prosit!;;2;f
+f-jag-tar-den-har-medicinen;Jag tar den här medicinen.;;3;f
+f-ring-efter-en-lakare;Ring efter en läkare!;;3;f
+f-behover-jag-recept;Behöver jag recept?;;3;f

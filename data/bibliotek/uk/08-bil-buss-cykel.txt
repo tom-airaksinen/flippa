@@ -1,0 +1,104 @@
+# Ukrainska till master/08-bil-buss-cykel.txt
+# Kärnrader:  id;ukrainska;svenska (bara när masterns svenska ska bytas, t.ex. ortnamn)
+# Lokala ord: +;ukrainska;svenska;prio
+# Ingen minnesregel i paketen: fältet är inlärarens eget minnesknep, inte en plats för förklaringar.
+# Genusmarkör och verbformer hämtas ur ordboken av scripts/bygg-paket.py. Skriv dem här –
+# "ord (n)" eller "ord {böjning}" – bara när ordboken saknar ordet eller har fel verbformer.
+# Ingen betoning på korten (beslut 2026-11-24): den lärs via uppläsningen.
+
+
+# --- bil och väg ---
+bil;машина
+bil-2;автомобіль
+biluthyrning;прокат автомобілів
+hyra;орендувати {орендую, орендуєш, орендують}
+korkort;водійське посвідчення
+forare;водій
+kora;водити
+vag;дорога
+motorvag;траса
+korsning;перехрестя
+trafikljus;світлофор
+bro;міст
+tunnel;тунель
+vagmarke;дорожній знак
+hastighet;швидкість
+fartgrans;обмеження швидкості
+trafik;дорожній рух
+bilko;затор
+parkering;парковка
+parkera;паркувати
+bensinmack;заправка
+bensin;бензин
+diesel;дизель
+hjul;колесо
+dack;шина
+motor;двигун
+bromsar;гальма
+ratt;кермо
+bagagelucka;багажник
+navigator;навігатор
+boter;штраф
+bilverkstad;автосервіс
+lastbil;вантажівка
+motorcykel;мотоцикл
+svanga;повертати
+riktning;напрямок
+avstand;відстань
+kilometer;кілометр
+vanster;лівий
+hoger;правий
+
+# --- buss och lokaltrafik ---
+buss;автобус
+sparvagn;трамвай
+tradbuss;тролейбус
+taxi;таксі
+hallplats;зупинка
+busstation;автовокзал
+linje;маршрут
+resa;проїзд
+kontrollant;контролер
+nasta-hallplats;наступна зупинка
+andhallplats;кінцева зупинка
+rusningstid;година пік
+
+# --- cykel och till fots ---
+cykel;велосипед
+cykla;їздити на велосипеді
+cykelbana;велосипедна доріжка
+hjalm;шолом
+elsparkcykel;електросамокат
+fotgangare;пішохід
+overgangsstalle;пішохідний перехід
+gangtunnel;підземний перехід
+trottoar;тротуар
+till-fots;пішки
+ga-over;переходити
+
+# --- fraser ---
+f-var-ar-busshallplatsen;Де автобусна зупинка?
+f-vilken-buss-gar-till-centrum;Який автобус їде до центру?
+f-hur-tar-jag-mig-till;Як доїхати до вокзалу?;Hur tar jag mig till stationen? (med fordon)
+f-stanna-har-tack;Зупиніть тут, будь ласка.
+f-till-den-har-adressen-tack;За цією адресою, будь ласка.
+f-jag-vill-hyra-en-bil;Я хочу орендувати машину.
+f-vad-kostar-hyran-per-dygn;Скільки коштує оренда за добу?
+f-var-kan-jag-parkera;Де можна припаркуватися?
+f-var-ligger-narmaste-mack;Де найближча заправка?
+f-full-tank-tack;Повний бак, будь ласка.
+f-ska-ni-av-vid-nasta;Ви виходите на наступній?
+f-kan-ni-ringa-efter-en;Викличте таксі, будь ласка.
+f-ar-det-langt-att-ga;Це далеко пішки?
+f-bilen-har-gatt-sonder;Машина зламалася.
+f-jag-har-fatt-punktering;У мене пробите колесо.
+f-far-man-parkera-har;Тут можна паркуватися?
+
+# --- lokalt: ukrainsk lokaltrafik och bilvardag ---
++;маршрутка;minibuss i linjetrafik (stannar där man ber om det);1
++;На зупинці, будь ласка!;Stanna vid hållplatsen, tack! (ropas till föraren i en маршрутка);2
++;Передайте, будь ласка.;Skicka vidare, tack. (när pengarna för resan skickas fram till föraren);3
++;права;körkort (vardagligt);2
++;АЗС;bensinstation (förkortning på skyltar);3
++;шиномонтаж;däckverkstad (vanlig skylt längs vägarna);3
++;евакуатор;bärgningsbil;3
