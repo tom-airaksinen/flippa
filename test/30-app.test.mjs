@@ -861,3 +861,29 @@ test("kollen är kopplad till återkomst, storleksändring, tryck och utflykt", 
   const vanta = sandlada([konstant("app.js", "FONSTER_VANTA_MS")], {}).FONSTER_VANTA_MS;
   sant(reserv < vanta, `reservtimern (${reserv}) ska hinna före mätningen (${vanta})`);
 });
+
+grupp("Trädgården – vilka dagar som lämnas");
+
+test("ett avbrutet pass är 1, ett klart är 2, och andras pass räknas inte", () => {
+  const { tradgardDagar } = sandlada([funktion("app.js", "tradgardDagar")], {});
+  const nu = Date.parse("2026-12-25T12:00:00"), r = (d, o) => ({ d, user: "tom", reviews: 3, ...o });
+  lika(tradgardDagar([r("2026-12-25"), r("2026-12-24", { klar: true }), r("2026-12-24"),
+    r("2026-12-23", { user: "hedvig", klar: true }), r("2026-12-22", { reviews: 0 }), r("2026-08-01")], "tom", nu),
+    { "2026-12-25": 1, "2026-12-24": 2 });
+});
+
+await testAsync("utan nät ligger dagen kvar och skickas nästa gång, sedan aldrig igen", async () => {
+  const store = { "flippa-tradgard": '{"nyckel":"n","user":"tom"}' }, skickat = [];
+  let nat = false;
+  const { skickaTradgard } = sandlada(["tradgardDagar", "skickaTradgard"].map((n) => funktion("app.js", n)), {
+    TRADGARD_KEY: "flippa-tradgard", TRADGARD_URL: "https://x",
+    loadLS: (k) => JSON.parse(store[k] || "{}"), lsSet: (k, v) => { store[k] = v; },
+    getStats: () => [{ d: new Date().toLocaleDateString("sv-SE"), user: "tom", reviews: 2, klar: true }],
+    fetch: async (u, o) => { if (!nat) throw new Error("offline"); skickat.push(JSON.parse(o.body).dagar); return { ok: true }; },
+  });
+  lika(await skickaTradgard(), null);
+  nat = true;
+  lika(await skickaTradgard(), 1);
+  lika(await skickaTradgard(), 0);
+  lika(skickat.length, 1);
+});

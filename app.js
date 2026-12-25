@@ -2004,7 +2004,7 @@ function renderSettingsScreen() {
     <div class="set-card">
       <button class="set-row" id="set-backup" type="button">
         <span class="set-body"><span class="set-t">Säkerhetskopiera</span><span class="set-d">Exportera / importera statistik</span></span>
-        <span class="set-chev">›</span></button>
+        <span class="set-chev">›</span></button>${tradgardRad()}
     </div>
     <div class="set-sec">Om</div>
     <div class="set-card">
@@ -2020,6 +2020,8 @@ function renderSettingsScreen() {
   $("set-levels").onclick = openLevelsModal;
   $("set-ai").onclick = openAiPrefModal;
   $("set-backup").onclick = openBackup;
+  const tg = $("set-tradgard");
+  if (tg) tg.onclick = openTradgard;
   const pt = $("push-toggle");
   if (pt) pt.onclick = () => { const l = pushLocal(); if (l.enabled) disablePush(); else enablePush(l.time || "08:00"); };
   const ptime = $("push-time");
@@ -3168,12 +3170,84 @@ function commitSessionStats() {
     subject: s.statsSubject || null,
     user: s.statsUser || null,
     dir: s.dirMode || null,
+    klar: !!s.klar,                           // hela passet, inte avbrutet
   };
   const arr = getStats();
   const i = arr.findIndex((r) => r.ts === s.startedAt);
   if (i >= 0) arr[i] = rec; else arr.push(rec);
   if (arr.length > 5000) arr.splice(0, arr.length - 5000); // backstopp mot obegränsad tillväxt
   lsSet(STATS_KEY, JSON.stringify(arr));
+  skickaTradgard();
+}
+
+// ---- Trädgården (Toms andra app) ----
+// Lämnar VILKA dagar det flippats: 1 = något svar, 2 = minst ett pass klart. Inga ord,
+// språk eller tider. Kräver en nyckel som klistras in i Inställningar, och raden
+// finns bara i Toms profil. Andra profilers pass på samma enhet räknas aldrig.
+const TRADGARD_KEY = "flippa-tradgard";
+const TRADGARD_URL = "https://tradgarden-halsa.tomairaksinen.workers.dev/flippa";
+function tradgardDagar(stats, user, nu) {
+  const forst = new Date(nu - 57 * 86400000).toLocaleDateString("sv-SE"), ut = {};
+  stats.forEach((r) => {
+    if (!r || r.user !== user || !r.d || r.d < forst || !(r.reviews > 0)) return;
+    ut[r.d] = Math.max(ut[r.d] || 0, r.klar ? 2 : 1);
+  });
+  return ut;
+}
+// Skickar bara det mottagaren inte redan bekräftat. Utan nät ligger det kvar i
+// statistiken och följer med nästa gång. Returnerar antal dagar, eller null vid fel.
+async function skickaTradgard() {
+  const k = loadLS(TRADGARD_KEY);
+  if (!k.nyckel) return null;
+  const alla = tradgardDagar(getStats(), k.user, Date.now()), nya = {};
+  for (const d in alla) if (alla[d] > ((k.skickat || {})[d] || 0)) nya[d] = alla[d];
+  const antal = Object.keys(nya).length;
+  if (!antal && k.skickat) return 0;
+  try {
+    const r = await fetch(TRADGARD_URL, { method: "POST", keepalive: true,
+      headers: { Authorization: "Bearer " + k.nyckel }, body: JSON.stringify({ dagar: nya }) });
+    const nu = loadLS(TRADGARD_KEY);
+    if (nu.nyckel !== k.nyckel) return null; // bytt eller bortkopplad under tiden
+    if (!r.ok) { if (r.status === 403) lsSet(TRADGARD_KEY, JSON.stringify({ ...nu, fel: true })); return null; }
+    const skickat = {};
+    for (const d in alla) skickat[d] = Math.max((nu.skickat || {})[d] || 0, nya[d] || 0);
+    lsSet(TRADGARD_KEY, JSON.stringify({ nyckel: k.nyckel, user: k.user, skickat }));
+    return antal;
+  } catch (_) { return null; }
+}
+window.addEventListener("online", () => skickaTradgard());
+setTimeout(skickaTradgard, 4000); // det som inte kom iväg förra gången
+
+function openTradgard() {
+  const k = loadLS(TRADGARD_KEY);
+  const m = openModal(`
+    <h3>Trädgården</h3>
+    <p class="modal-hint">Dagar du flippar växer i Trädgården, och ett helt pass ger lite mer. Skapa nyckeln där: Inställningar → Fler val → Koppla Flippa.</p>
+    <input id="tg-nyckel" type="text" placeholder="Klistra in nyckeln" autocomplete="off" autocapitalize="none" spellcheck="false">
+    <div class="modal-actions">
+      <button class="btn-secondary" id="tg-av">${k.nyckel ? "Koppla bort" : "Avbryt"}</button>
+      <button class="btn-primary" id="tg-spara">Koppla</button>
+    </div>`);
+  m.querySelector("#tg-av").onclick = () => { if (k.nyckel) localStorage.removeItem(TRADGARD_KEY); closeModal(); renderSettingsScreen(); };
+  m.querySelector("#tg-spara").onclick = async () => {
+    const nyckel = m.querySelector("#tg-nyckel").value.trim();
+    if (!nyckel) return;
+    lsSet(TRADGARD_KEY, JSON.stringify({ nyckel, user: currentUser }));
+    closeModal();
+    const n = await skickaTradgard();
+    const fel = loadLS(TRADGARD_KEY).fel;
+    if (n == null) toast(fel ? "Nyckeln stämmer inte" : "Kopplad, men ingen kontakt just nu. Dagarna skickas senare.", 3500, fel ? "error" : undefined);
+    else toast(n ? `Kopplad. ${n} ${n === 1 ? "dag" : "dagar"} skickades` : "Kopplad", 3000);
+    if (activeScreen === "settings") renderSettingsScreen();
+  };
+}
+function tradgardRad() {
+  if (currentUser !== "tom") return "";
+  const k = loadLS(TRADGARD_KEY);
+  return `
+      <button class="set-row" id="set-tradgard" type="button">
+        <span class="set-body"><span class="set-t">Trädgården</span><span class="set-d">${k.fel ? "Nyckeln stämmer inte" : k.nyckel ? "Kopplad" : "Inte kopplad"}</span></span>
+        <span class="set-chev">›</span></button>`;
 }
 // Logga även om appen göms/stängs mitt i ett pass
 window.addEventListener("pagehide", commitSessionStats);
@@ -4055,7 +4129,7 @@ function beginSession({ queue, dirMode, label, note, kind, lessonId, forced, con
   session = { queue: queue.slice(), dirMode, total: queue.length, done: 0, label, note: note || "",
               graded: new Set(), kind: kind || null, lessonId: lessonId || null, forced: forced || false, continueLimit: continueLimit || 0,
               // träningsstatistik (loggas lokalt per pass)
-              startedAt: Date.now(), reviewCount: 0, cardSet: new Set(),
+              startedAt: Date.now(), klar: false, reviewCount: 0, cardSet: new Set(),
               statsSubject: currentSubject ? currentSubject.name : null, statsUser: currentUser || null };
   undoStack = []; // ny session → inget att ångra
   updateUndoBtn();
@@ -4150,6 +4224,7 @@ function continueLabel(remaining, limit) {
 
 function finishSession() {
   const wasHF = handsfreeActive;
+  if (session) session.klar = true;
   commitSessionStats(); // logga passet innan vi släpper session-objektet
   track("pass-klart");
   track("pass-klart-sprak/" + trackLang());
@@ -8873,7 +8948,7 @@ function hfStartListening(resetTimer) {
 // =========================================================================
 //  PWA + start
 // =========================================================================
-const APP_VERSION = "v456";
+const APP_VERSION = "v457";
 const versionTag = $("version-tag"); // kan saknas om en gammal cachad index.html serveras
 let availableVersion = null; // version som ligger på servern, om den skiljer sig
 // Är appen sparad för offline? Går annars inte att veta förrän man står utan nät och
