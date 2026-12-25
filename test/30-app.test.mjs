@@ -866,10 +866,10 @@ grupp("Trädgården – vilka dagar som lämnas");
 
 test("ett avbrutet pass är 1, ett klart är 2, och andras pass räknas inte", () => {
   const { tradgardDagar } = sandlada([funktion("app.js", "tradgardDagar")], {});
-  const nu = Date.parse("2026-12-25T12:00:00"), r = (d, o) => ({ d, user: "tom", reviews: 3, ...o });
+  const r = (d, o) => ({ d, user: "tom", reviews: 3, ...o });
   lika(tradgardDagar([r("2026-12-25"), r("2026-12-24", { klar: true }), r("2026-12-24"),
-    r("2026-12-23", { user: "hedvig", klar: true }), r("2026-12-22", { reviews: 0 }), r("2026-08-01")], "tom", nu),
-    { "2026-12-25": 1, "2026-12-24": 2 });
+    r("2026-12-23", { user: "hedvig", klar: true }), r("2026-12-22", { reviews: 0 }), r("2026-08-01")], "tom"),
+    { "2026-12-25": 1, "2026-12-24": 2, "2026-08-01": 1 });
 });
 
 await testAsync("utan nät ligger dagen kvar och skickas nästa gång, sedan aldrig igen", async () => {

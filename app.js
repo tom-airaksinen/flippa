@@ -3186,10 +3186,10 @@ function commitSessionStats() {
 // finns bara i Toms profil. Andra profilers pass på samma enhet räknas aldrig.
 const TRADGARD_KEY = "flippa-tradgard";
 const TRADGARD_URL = "https://tradgarden-halsa.tomairaksinen.workers.dev/flippa";
-function tradgardDagar(stats, user, nu) {
-  const forst = new Date(nu - 57 * 86400000).toLocaleDateString("sv-SE"), ut = {};
+function tradgardDagar(stats, user) {
+  const ut = {};
   stats.forEach((r) => {
-    if (!r || r.user !== user || !r.d || r.d < forst || !(r.reviews > 0)) return;
+    if (!r || r.user !== user || !r.d || !(r.reviews > 0)) return;
     ut[r.d] = Math.max(ut[r.d] || 0, r.klar ? 2 : 1);
   });
   return ut;
@@ -3199,7 +3199,7 @@ function tradgardDagar(stats, user, nu) {
 async function skickaTradgard() {
   const k = loadLS(TRADGARD_KEY);
   if (!k.nyckel) return null;
-  const alla = tradgardDagar(getStats(), k.user, Date.now()), nya = {};
+  const alla = tradgardDagar(getStats(), k.user), nya = {};
   for (const d in alla) if (alla[d] > ((k.skickat || {})[d] || 0)) nya[d] = alla[d];
   const antal = Object.keys(nya).length;
   if (!antal && k.skickat) return 0;
@@ -8948,7 +8948,7 @@ function hfStartListening(resetTimer) {
 // =========================================================================
 //  PWA + start
 // =========================================================================
-const APP_VERSION = "v457";
+const APP_VERSION = "v458";
 const versionTag = $("version-tag"); // kan saknas om en gammal cachad index.html serveras
 let availableVersion = null; // version som ligger på servern, om den skiljer sig
 // Är appen sparad för offline? Går annars inte att veta förrän man står utan nät och
