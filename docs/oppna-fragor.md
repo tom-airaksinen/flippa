@@ -101,7 +101,7 @@
 - [ ] Vilka språk får färdiga paket först? (italienska redan på gång)
 - [ ] Engelsk master som mellanled, eller generera direkt svenska↔målspråk?
 - [ ] Distribution längre fram: i-app-bibliotek vs delade CSV-filer?
-- [ ] Hur mycket parentes får svenskan i bibliotekspaketen bära? v459 tog bort allt som citerar målspråket eller översätter ordagrant (366 kort i fem språk). Kvar att bestämma: **"också: annan betydelse"** ("slott (också: lås)", 28–69 kort per språk, 253 totalt), **kultur- och faktakommentarer** ("nyårsafton (tolv vindruvor vid tolvslaget)", "kamomillte (huskuren mot det mesta)", ca 35–40 per språk) och **situationsetiketter** ("Ingen orsak. (svar på tack)", "(läkarens fråga)"). Förslag: särskiljande etiketter som "(språket)", "(om person)", "(vardagligt)", "(skylt)" stannar, annars blir två kort likadana på svenska. (2026-12-26)
+- [x] Hur mycket parentes får svenskan i bibliotekspaketen bära? → **Svar:** Det som citerar målspråket eller översätter ordagrant är borta (v459, 366 kort i fem språk). Allt annat stannar: "också: annan betydelse" ("slott (också: lås)"), kultur- och faktakommentarer ("nyårsafton (tolv vindruvor vid tolvslaget)"), situationsetiketter ("Ingen orsak. (svar på tack)") och särskiljare som "(språket)", "(skylt)". Toms hämtade ukrainska rättad på 36 kort. (2026-12-26)
 
 ## Lägg till ord – flödet
 - [x] Vilken variant av "Lägg till ord" ska vi gå på? → **Svar: A2** – dagens flöde
