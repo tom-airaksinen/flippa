@@ -3,7 +3,7 @@
 # Lokala ord: +;spanska;svenska;prio;klass
 
 # --- vara, göra, röra sig ---
-vara;ser;att vara (egenskap och identitet: soy sueco)
+vara;ser;att vara (egenskap och identitet)
 gora;hacer
 ga;ir;att gå, åka (ta sig någonstans)
 ga-v;andar;att gå (till fots)
@@ -33,7 +33,7 @@ svara;contestar
 beratta;contar;att berätta (också: att räkna)
 tanka;pensar
 tro;creer
-minnas;acordarse;att minnas, komma ihåg (acordarse de algo)
+minnas;acordarse;att minnas, komma ihåg
 glomma;olvidar
 lasa;leer
 skriva;escribir
@@ -85,9 +85,9 @@ dricka;beber
 laga-mat;cocinar
 tvatta;lavar;att tvätta
 kla-pa-sig;vestirse
-alska;encantar {me encanta, me encantan · me encantó · encantado};att älska, tycka väldigt mycket om (me encanta = jag älskar det)
-alska-v;amar;att älska (högtidligt, till vardags säger man te quiero)
-falla-i-smaken;gustar {me gusta, me gustan · me gustó · gustado};att falla i smaken (me gusta = jag tycker om det)
+alska;encantar {me encanta, me encantan · me encantó · encantado};att älska, tycka väldigt mycket om
+alska-v;amar;att älska (högtidligt)
+falla-i-smaken;gustar {me gusta, me gustan · me gustó · gustado};att falla i smaken
 kunna;poder
 kunna-v;-
 vara-tvungen;tener que
@@ -96,10 +96,10 @@ kanna-nagon;conocer
 skratta;reírse
 grata;llorar
 le;sonreír
-traffa;encontrarse;att träffa, stöta på (encontrarse con alguien)
+traffa;encontrarse;att träffa, stöta på
 hoppas;esperar;att vänta, hoppas
 vara-radd;tener miedo
-bli;hacerse;att bli (med tiden eller genom eget val: hacerse médico, hacerse tarde)
+bli;hacerse;att bli (med tiden eller genom eget val)
 handa;pasar {pasa · pasó · pasado};att hända (också: att gå förbi, tillbringa)
 roka;fumar
 
@@ -121,12 +121,12 @@ f-jag-har-glomt;Se me ha olvidado.
 f-jag-alskar-dig;Te quiero.
 
 # --- lokalt: verb och uppmaningar utan rak svensk motsvarighet ---
-+;estar;att vara (tillstånd och plats: estoy cansado, estoy en casa);1;v
-+;tomar;att ta, dricka, äta (tomar un café, tomar algo = ta något att dricka);1;v
++;estar;att vara (tillstånd och plats);1;v
++;tomar;att ta, dricka, äta;1;v
 +;probar;att prova, smaka på;2;v
 +;sentarse;att sätta sig;2;v
-+;apetecer {apetece · apeteció · apetecido};att locka, ha lust med (me apetece un café = jag är sugen på kaffe);2;v
-+;soler {suelo, suele · solía};att bruka (suelo desayunar a las ocho = jag brukar äta frukost klockan åtta);3;v
++;apetecer {apetece · apeteció · apetecido};att locka, ha lust med;2;v
++;soler {suelo, suele · solía};att bruka;3;v
 +;madrugar;att stiga upp tidigt, i ottan;3;v
 +;trasnochar;att vara uppe sent, vaka in på småtimmarna;3;v
 +;¡Oiga!;Hallå där!, Ursäkta! (artigt, för att få någons uppmärksamhet);2;f

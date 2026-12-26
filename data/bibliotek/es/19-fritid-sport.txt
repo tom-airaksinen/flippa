@@ -12,7 +12,7 @@ traff;la cita;träff, avtalat möte (också: dejt, läkartid)
 inbjudan;la invitación
 klubb;el club
 samla;coleccionar;att samla (på något)
-traffas;quedar;att träffas, stämma träff (quedamos a las siete = vi ses klockan sju)
+traffas;quedar;att träffas, stämma träff
 
 # --- sport ---
 sport;el deporte
@@ -74,7 +74,7 @@ f-vill-du-folja-med-mig;¿Te vienes conmigo?
 f-vilken-musik-lyssnar-du-pa;¿Qué música escuchas?
 f-jag-gillar-den-har-filmen;Me gusta esta película.
 f-ska-vi-ses-klockan-sju;¿Quedamos a las siete?
-f-det-var-jattekul;Me lo he pasado genial.;Det var jättekul. (ordagrant: jag hade jättekul)
+f-det-var-jattekul;Me lo he pasado genial.;Det var jättekul.
 f-vad-star-det;¿Cómo van?
 f-vem-vann;¿Quién ha ganado?
 f-vilket-lag-haller-du-pa;¿De qué equipo eres?
@@ -87,6 +87,6 @@ f-vilket-lag-haller-du-pa;¿De qué equipo eres?
 +;el empate;oavgjort;3;s
 +;el pádel;padel (Spaniens stora motionssport);3;s
 +;el flamenco;flamenco (sång, gitarr och dans från Andalusien);2;s
-+;la feria;stadsfest med tivoli och dans (mest känd: Feria de Abril i Sevilla);3;s
++;la feria;stadsfest med tivoli och dans;3;s
 +;ir de copas;att gå ut och ta ett glas;3;f
 +;dar una vuelta;att ta en sväng, gå en runda;2;f

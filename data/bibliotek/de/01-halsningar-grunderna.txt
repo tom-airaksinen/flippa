@@ -58,7 +58,7 @@ engelska;Englisch
 jag;ich
 du;du
 han;er
-hon;sie;hon, de (med stor bokstav, Sie: artigt ni)
+hon;sie;hon, de (också: ni, artigt)
 det;es
 vi;wir
 ni;ihr;ni (flera som man duar)
@@ -72,8 +72,8 @@ varifran;woher
 nar;wann
 varfor;warum
 hur;wie
-hur-mycket;wie viel;hur mycket, hur många (wie viele)
-vilken;welcher;vilken (welcher, welche, welches)
+hur-mycket;wie viel {wie viel, wie viele};hur mycket, hur många
+vilken;welcher {welcher, welche, welches};vilken
 vems;wessen
 
 # --- förstå varandra ---
@@ -114,7 +114,7 @@ f-kan-ni-skriva-det;Können Sie das aufschreiben?
 +;Wie bitte?;Hursa?, Vad sa du?;1;f
 +;Bitte schön!;Varsågod! (när man räcker över något);2;f
 +;alles klar;okej, uppfattat;2;f
-+;Herr Müller;herr Müller (artigt tilltal: Herr och efternamn);2;f
++;Herr Müller;herr Müller (artigt tilltal);2;f
 +;Frau Müller;fru Müller (artigt tilltal till alla vuxna kvinnor);2;f
 +;der Vorname;förnamn;2;s
 +;Moin!;Hej! (i norra Tyskland, hela dagen);3;f

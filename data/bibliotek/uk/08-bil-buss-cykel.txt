@@ -96,7 +96,7 @@ f-far-man-parkera-har;Тут можна паркуватися?
 
 # --- lokalt: ukrainsk lokaltrafik och bilvardag ---
 +;маршрутка;minibuss i linjetrafik (stannar där man ber om det);1
-+;На зупинці, будь ласка!;Stanna vid hållplatsen, tack! (ropas till föraren i en маршрутка);2
++;На зупинці, будь ласка!;Stanna vid hållplatsen, tack! (ropas till föraren i minibussen);2
 +;Передайте, будь ласка.;Skicka vidare, tack. (när pengarna för resan skickas fram till föraren);3
 +;права;körkort (vardagligt);2
 +;АЗС;bensinstation (förkortning på skyltar);3

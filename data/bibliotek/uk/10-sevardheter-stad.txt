@@ -96,7 +96,7 @@ f-vad-ar-det-dar-for;Що це за будівля?
 f-finns-det-studentrabatt;Є знижка для студентів?
 
 # --- lokalt: ukrainska platser och ord ur historien ---
-+;майдан;torg (Майдан Незалежності = Självständighetstorget i Kyiv);1
++;майдан;torg (som Självständighetstorget i Kyiv);1
 +;Дніпро;Dnipro (både floden och staden);2
 +;лавра;lavra, stort ortodoxt kloster;2
 +;козак;kosack;2

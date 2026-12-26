@@ -12,7 +12,7 @@ hej-da;arrivederci
 hej-da-2;-
 vi-ses;ci vediamo
 vi-ses-i-morgon;a domani
-valkommen;benvenuto;välkommen (till en kvinna: benvenuta)
+valkommen;benvenuto;välkommen
 ha-det-bra;stammi bene;ha det bra, sköt om dig (till någon man duar)
 lycka-till;buona fortuna
 
@@ -58,21 +58,21 @@ engelska;l'inglese (m) {-}
 jag;io
 du;tu
 han;lui
-hon;lei;hon (med stor bokstav, Lei: ni, artigt till en person)
+hon;lei;hon (också: ni, artigt)
 det;-
 vi;noi
 ni;voi
 de;loro
 det-har;questo
 vem;chi
-f-vad;che cosa;vad (i tal ofta bara cosa)
+f-vad;che cosa;vad
 var;dove;var, vart
 vart;-
 varifran;da dove
 nar;quando
 varfor;perché;varför (också: därför att)
 hur;come
-hur-mycket;quanto;hur mycket (hur många: quanti)
+hur-mycket;quanto {quanto, quanta, quanti, quante};hur mycket
 vilken;quale
 vems;di chi
 
@@ -86,7 +86,7 @@ sprak;la lingua
 ord;la parola
 fraga;la domanda
 svar;la risposta
-finns;c'è;det finns, det är (flera: ci sono)
+finns;c'è;det finns, det är
 finns-inte;non c'è;det finns inte
 har;qui
 dar;lì
@@ -116,7 +116,7 @@ f-kan-ni-skriva-det;Me lo può scrivere?
 +;a presto;vi ses snart;2;f
 +;di niente;ingen orsak (vardagligt svar på tack);2;f
 +;permesso;ursäkta, får jag komma förbi? (också när man kliver in hos någon);2;o
-+;signora;frun (artigt tilltal: Buongiorno, signora. Till en man: signore);2;o
++;signora;frun (artigt tilltal);2;o
 +;Pronto?;Hallå? (när man svarar i telefon);2;f
-+;in bocca al lupo;lycka till (ordagrant: i vargens gap, man svarar crepi);2;f
++;in bocca al lupo;lycka till (vardagligt uttryck);2;f
 +;Tanti auguri!;Grattis!, Lyckönskningar! (födelsedag och högtider);2;f

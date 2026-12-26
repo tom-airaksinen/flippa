@@ -91,7 +91,7 @@ pa-dagen;tagsüber
 pa-kvallen;am Abend
 pa-natten;in der Nacht
 tid;die Zeit
-timme;die Stunde;timme (klockslag heter Uhr)
+timme;die Stunde;timme
 minut;die Minute
 sekund;die Sekunde
 klocka;die Uhr

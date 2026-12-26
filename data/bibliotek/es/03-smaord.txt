@@ -47,7 +47,7 @@ ensam;-
 # --- prepositioner ---
 i;en;i, på
 hos;en casa de;hos, hemma hos
-pa;a;till (en plats), vid (ett klockslag: a las tres)
+pa;a;till (en plats), vid (ett klockslag)
 med;con
 till;hasta;till, fram till, ända till
 fran;desde;från, sedan (en startpunkt)
@@ -94,10 +94,10 @@ hennes;-
 var;nuestro {nuestro, nuestra, nuestros, nuestras}
 er;vuestro {vuestro, vuestra, vuestros, vuestras};er (till flera man duar)
 deras;-
-sin;propio;egen (su propio coche = sin egen bil)
+sin;propio;egen
 den-har;este {este, esta, estos, estas}
 den-dar;ese {ese, esa, esos, esas}
-sadan;así;så, sådan (una cosa así = en sådan sak)
+sadan;así;så, sådan
 
 # --- sätt ---
 daligt;mal
@@ -126,7 +126,7 @@ f-jag-ar-hemma;Estoy en casa.
 f-ar-det-har-ditt;¿Esto es tuyo?
 
 # --- lokalt: småord och utfyllnad i talspråket ---
-+;de;av, från (ursprung och ägande: soy de Suecia, el coche de Ana);1;o
++;de;av, från (ursprung och ägande);1;o
 +;tampoco;inte heller;2;o
 +;ahí;där (nära den man talar med);2;o
 +;delante de;framför;2;f

@@ -14,8 +14,8 @@ lamna-kvar;lasciare;att lämna, lämna kvar (också: låta)
 stanna;fermarsi
 springa;correre {avere}
 sta;stare in piedi {sto in piedi}
-sitta;sedersi;att sätta sig (att sitta: essere seduto)
-ligga;sdraiarsi;att lägga sig ner (att ligga: essere sdraiato)
+sitta;sedersi;att sätta sig
+ligga;sdraiarsi;att lägga sig ner
 bara;portare;att bära, ta med (också: ha på sig)
 ta-med;-
 falla;cadere
@@ -39,7 +39,7 @@ lara-sig;imparare
 forklara;spiegare
 visa;mostrare
 ringa;chiamare;att ringa (någon), kalla på, ropa
-betyda;significare {significa · ha significato};att betyda (i tal ofta voler dire)
+betyda;significare {significa · ha significato};att betyda
 tycka;-
 halla-med;essere d'accordo {sono d'accordo}
 
@@ -83,13 +83,13 @@ dricka;bere
 laga-mat;cucinare
 tvatta;lavare
 kla-pa-sig;vestirsi
-alska;voler bene {voglio bene · ho voluto bene};att tycka mycket om, älska (familj och vänner: ti voglio bene)
-alska-v;amare;att älska (romantiskt, eller en sak: amo il mare)
-falla-i-smaken;piacere {mi piace, mi piacciono · mi è piaciuto};att tycka om, falla i smaken (mi piace: jag tycker om)
+alska;voler bene {voglio bene · ho voluto bene};att tycka mycket om, älska (familj och vänner)
+alska-v;amare;att älska (romantiskt)
+falla-i-smaken;piacere {mi piace, mi piacciono · mi è piaciuto};att tycka om, falla i smaken
 kunna;potere {avere}
 kunna-v;-
 vara-tvungen;dovere {avere}
-kanna;sentirsi;att känna sig, må (mi sento bene)
+kanna;sentirsi;att känna sig, må
 kanna-nagon;conoscere
 skratta;ridere
 grata;piangere
@@ -119,13 +119,13 @@ f-jag-har-glomt;L'ho dimenticato.;Jag har glömt det.
 f-jag-alskar-dig;Ti amo.
 
 # --- lokalt: verb och uttryck utan rak svensk motsvarighet ---
-+;stare;att må, befinna sig, stanna (Come stai?, Sto bene.);1;v
++;stare;att må, befinna sig, stanna;1;v
 +;abitare;att bo;1;v
 +;mi dispiace;jag är ledsen, jag beklagar, tyvärr;1;f
-+;avere bisogno di;att behöva (ho bisogno di aiuto);1;f
++;avere bisogno di;att behöva;1;f
 +;avere voglia di;att ha lust med, vara sugen på;2;f
 +;secondo me;enligt mig, jag tycker;2;f
 +;andare via;att gå sin väg, ge sig av;2;f
-+;Dimmi.;Ja, vad är det? (ordagrant: säg mig, svaret när någon vill en något);2;f
-+;Ce la faccio.;Jag klarar det. (av farcela: att klara, orka);3;f
-+;Figurati!;Äsch, ingen orsak!, Det var så lite! (artigt: Si figuri!);3;f
++;Dimmi.;Ja, vad är det? (när någon vill en något);2;f
++;Ce la faccio.;Jag klarar det.;3;f
++;Figurati!;Äsch, ingen orsak!, Det var så lite!;3;f

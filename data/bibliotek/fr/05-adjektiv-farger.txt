@@ -18,7 +18,7 @@ rosa;rose
 lila;violet
 gyllene;doré
 ljus;clair
-mork;sombre;mörk (om färg: foncé)
+mork;sombre;mörk
 fargad;coloré {coloré, colorée, colorés, colorées};färgglad, färgad
 
 # --- storlek och form ---
@@ -30,7 +30,7 @@ hog;haut;hög
 lag;bas;låg
 bred;large
 smal;étroit
-tjock;gros;tjock, stor (tjock om tyg och skivor: épais)
+tjock;gros;tjock, stor
 tunn;mince;tunn, smal (om person)
 tung;lourd
 latt;léger;lätt (inte tung)
@@ -85,7 +85,7 @@ konstig;bizarre
 bekvam;confortable;bekväm
 gratis;gratuit
 nodvandig;nécessaire
-battre;meilleur {meilleur, meilleure, meilleurs, meilleures};bättre (adjektiv, adverbet heter mieux)
+battre;meilleur {meilleur, meilleure, meilleurs, meilleures};bättre (adjektiv)
 bast;le meilleur
 storre;plus grand
 underbar;magnifique

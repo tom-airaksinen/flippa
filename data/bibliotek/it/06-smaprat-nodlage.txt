@@ -30,7 +30,7 @@ hjalp;l'aiuto (m)
 polis;la polizia {chiamare la polizia}
 polis-2;il poliziotto
 ambulans;l'ambulanza (f) {un'ambulanza, due ambulanze}
-brandman;il pompiere;brandman (officiellt: il vigile del fuoco)
+brandman;il pompiere;brandman
 brand;l'incendio (m)
 olycka;l'incidente (m) {un incidente, due incidenti}
 trafikolycka;l'incidente stradale (m);trafikolycka
@@ -52,7 +52,7 @@ forsvinna;sparire
 
 # --- fraser: småprat ---
 f-jag-ar-har-pa-semester;Sono qui in vacanza.
-f-jag-ar-turist;Sono un turista.;Jag är turist. (en kvinna säger una turista)
+f-jag-ar-turist;Sono un turista.;Jag är turist.
 f-jag-trivs-valdigt-bra-har;Mi trovo molto bene qui.
 f-ha-en-bra-dag;Buona giornata!
 f-inga-problem;Nessun problema.
@@ -63,7 +63,7 @@ f-ar-du-har-for-forsta;È la prima volta che vieni qui?
 f-tycker-du-om;Ti piace l'Italia?;Tycker du om Italien?
 f-tack-detsamma;Grazie, altrettanto!
 f-vad-synd;Che peccato!
-f-jag-ar-trott;Sono stanco.;Jag är trött. (en kvinna säger stanca)
+f-jag-ar-trott;Sono stanco.;Jag är trött.
 f-jag-haller-med;Sono d'accordo.
 f-det-spelar-ingen-roll;Non importa.
 f-det-var-trevligt-att-prata;È stato un piacere parlare con te.
@@ -74,7 +74,7 @@ f-jag-behover-hjalp;Ho bisogno di aiuto.
 f-ring-polisen;Chiami la polizia!
 f-ring-efter-ambulans;Chiami un'ambulanza!
 f-jag-behover-en-lakare;Ho bisogno di un medico.
-f-jag-har-gatt-vilse;Mi sono perso.;Jag har gått vilse. (en kvinna säger persa)
+f-jag-har-gatt-vilse;Mi sono perso.;Jag har gått vilse.
 f-jag-har-tappat-mitt-pass;Ho perso il passaporto.
 f-se-upp-forsiktigt;Attenzione!
 f-min-planbok-har-blivit-stulen;Mi hanno rubato il portafoglio.
@@ -82,11 +82,11 @@ f-var-ligger-narmaste-sjukhus;Dov'è l'ospedale più vicino?
 f-vad-har-hant;Che cosa è successo?
 f-allt-ar-i-sin-ordning;Tutto a posto.
 f-det-ar-brattom;È urgente.
-f-lamna-mig-i-fred;Mi lasci in pace!;Lämna mig i fred! (artigt, till någon man duar: Lasciami in pace!)
+f-lamna-mig-i-fred;Mi lasci in pace!;Lämna mig i fred! (artigt)
 f-far-jag-lana-er-telefon;Posso usare il Suo telefono?
 
 # --- lokalt: nödnummer och det man möter i en kris i Italien ---
-+;il 112;nödnumret i Italien och hela EU (sägs uno uno due);1;f
++;il 112;nödnumret i Italien och hela EU;1;f
 +;il pronto soccorso {al pronto soccorso};akutmottagning;1;s
 +;il cellulare;mobiltelefon;1;s
 +;i carabinieri;karabinjärerna (militär poliskår som också sköter vanligt polisarbete);2;s

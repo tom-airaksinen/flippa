@@ -23,13 +23,13 @@ fargad;colorato
 stor;grande {grande, grandi}
 liten;piccolo
 lang;lungo;lång (om saker och tid)
-kort;corto;kort (om saker, om tid: breve)
+kort;corto;kort (om saker)
 hog;alto
 lag;basso
 bred;largo;bred, vid
 smal;stretto
-tjock;grosso;tjock, grov, stor (om person: grasso)
-tunn;sottile;tunn (om person: magro)
+tjock;grosso;tjock, grov, stor (om saker)
+tunn;sottile;tunn (om saker)
 tung;pesante;tung
 latt;leggero;lätt (i vikt)
 rund;rotondo
@@ -55,7 +55,7 @@ kall;freddo
 ren;pulito
 smutsig;sporco
 vat;bagnato
-torr;asciutto;torr (om vin, klimat och hud: secco)
+torr;asciutto;torr
 hard;duro
 mjuk;morbido
 stark;forte
@@ -83,7 +83,7 @@ konstig;strano
 bekvam;comodo
 gratis;gratis
 nodvandig;necessario
-battre;migliore;bättre (adjektiv, som adverb: meglio)
+battre;migliore;bättre (adjektiv)
 bast;il migliore;bäst, den bästa
 storre;più grande
 underbar;meraviglioso
@@ -101,13 +101,13 @@ f-allt-ar-klart;È tutto pronto.
 f-ratt-det-stammer;Esatto!
 
 # --- lokalt: vardagliga omdömen ---
-+;bravo;duktig (Bravo!: Bra gjort!, till en kvinna Brava!);1;a
++;bravo;duktig;1;a
 +;facile;lätt (att göra);1;a
 +;simpatico;trevlig, sympatisk (om person);1;a
-+;brutto;ful, dålig (brutto tempo: dåligt väder);1;a
++;brutto;ful, dålig;1;a
 +;divertente;rolig, kul;2;a
 +;carino;söt, gullig, trevlig;2;a
-+;bellissimo;jättefin, underbar (ändelsen -issimo förstärker: buonissimo, carissimo);2;a
++;bellissimo;jättefin, underbar;2;a
 +;Perfetto!;Perfekt!, Toppen!;1;f
-+;in gamba;duktig, skärpt (ordagrant: i benet);3;f
++;in gamba;duktig, skärpt;3;f
 +;gli Azzurri;de blå (smeknamn på Italiens landslag);3;s

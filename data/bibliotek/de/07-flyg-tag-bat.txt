@@ -19,14 +19,14 @@ bagage;das Gepäck {das Gepäck, kein Plural}
 resvaska;der Koffer
 vaska;die Tasche
 ryggsack;der Rucksack
-pass;der Reisepass;pass (kort: der Pass)
+pass;der Reisepass;pass
 passagerare;der Passagier
 tidtabell;der Fahrplan
 avgang;die Abfahrt
 ankomst;die Ankunft
 forsening;die Verspätung
 bli-forsenad;sich verspäten
-installd;ausgefallen;inställd (der Zug fällt aus = tåget är inställt)
+installd;ausgefallen;inställd
 vanta;warten
 aka;mit dem Zug fahren;att åka tåg
 komma-fram;ankommen
@@ -38,7 +38,7 @@ stiga-av;aussteigen
 ingang;der Eingang
 utgang;der Ausgang
 kassa;der Schalter;biljettlucka, disk
-ko;die Warteschlange;kö (i tal oftast bara die Schlange)
+ko;die Warteschlange;kö
 upplysning;die Auskunft
 grans;die Grenze
 tull;der Zoll
@@ -56,7 +56,7 @@ sovvagn;der Schlafwagen
 restaurangvagn;der Speisewagen
 tagvard;der Schaffner
 nattag;der Nachtzug
-snabbtag;der ICE;snabbtåg (Intercity-Express hos Deutsche Bahn)
+snabbtag;der ICE;snabbtåg
 tunnelbana;die U-Bahn
 jarnvag;die Eisenbahn
 nasta-station;nächster Halt;nästa station (i utrop ombord)
@@ -119,11 +119,11 @@ f-har-bokning;Ich habe eine Reservierung.
 f-hur-lang-tid;Wie lange dauert die Fahrt?
 
 # --- lokalt: tyska tåg och det man möter på stationen ---
-+;der Hauptbahnhof;centralstation (förkortas Hbf);1;s
++;der Hauptbahnhof;centralstation;1;s
 +;das Ticket;biljett (flyg, också tåg och evenemang);1;s
 +;die S-Bahn;pendeltåg (i och runt storstäderna);1;s
-+;die Bahn;tåget, järnvägen (vardagligt, också bolaget Deutsche Bahn);2;s
-+;der Regionalexpress;regionaltåg (RE);2;s
++;die Bahn;tåget, järnvägen (vardagligt);2;s
++;der Regionalexpress;regionaltåg;2;s
 +;das Deutschlandticket;månadsbiljett för all lokal- och regionaltrafik i Tyskland;2;s
 +;zweite Klasse;andra klass;2;f
 +;der Anschluss;anslutning (nästa tåg vid byte);2;s

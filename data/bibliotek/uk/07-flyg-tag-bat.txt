@@ -118,7 +118,7 @@ f-vilken-perrong;З якої платформи?
 f-gar-taget-till;Цей поїзд їде до Києва?;Går det här tåget till Kyiv?
 f-var-byta;Де мені пересідати?
 f-taget-forsenat;Поїзд запізнюється.
-f-missat-taget;Я запізнився на поїзд.;Jag har missat tåget. (en kvinna säger запізнилася)
+f-missat-taget;Я запізнився на поїзд.;Jag har missat tåget.
 f-har-bokning;У мене є бронювання.
 f-hur-lang-tid;Скільки триває поїздка?
 

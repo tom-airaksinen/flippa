@@ -74,7 +74,7 @@ f-smaklig-maltid;Guten Appetit!
 f-det-var-jattegott;Es war sehr lecker.
 f-vad-rekommenderar-ni;Was empfehlen Sie?
 f-ar-det-ledigt-har;Ist hier noch frei?
-f-jag-ar-vegetarian;Ich bin Vegetarier.;Jag är vegetarian. (en kvinna säger Vegetarierin)
+f-jag-ar-vegetarian;Ich bin Vegetarier.;Jag är vegetarian.
 f-jag-ar-allergisk-mot;Ich bin allergisch gegen Nüsse.;Jag är allergisk mot nötter.
 f-utan-kott-tack;Ohne Fleisch, bitte.
 f-en-ol-till-tack;Noch ein Bier, bitte.
@@ -82,7 +82,7 @@ f-ata-har-eller-ta-med;Zum Hieressen oder zum Mitnehmen?
 f-jag-tar-med-det;Zum Mitnehmen, bitte.;Att ta med, tack.
 f-vi-vill-betala-var-for;Wir möchten getrennt zahlen.
 f-det-har-har-jag-inte;Das habe ich nicht bestellt.
-f-behall-vaxeln;Stimmt so.;Behåll växeln. (ordagrant: det stämmer så)
+f-behall-vaxeln;Stimmt so.;Behåll växeln.
 f-har-ni-en-meny-pa;Haben Sie eine Speisekarte auf Englisch?
 
 # --- lokalt ---

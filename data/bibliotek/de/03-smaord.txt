@@ -8,7 +8,7 @@ och;und
 f-och-men;-
 men;aber
 eller;oder
-f-eller;ob;om, huruvida (ich weiß nicht, ob …)
+f-eller;ob;om, huruvida
 darfor-att;weil
 darfor;deshalb
 om;wenn;om (villkor), när
@@ -26,8 +26,8 @@ mycket;sehr;mycket, väldigt (framför adjektiv)
 lite;ein bisschen
 mer;mehr
 mindre;weniger
-manga;viel;mycket, många (viele)
-fa;wenig;lite, få (wenige)
+manga;viel {viel, viele};mycket, många
+fa;wenig {wenig, wenige};lite, få
 nagra;ein paar
 alla;alle
 allt;alles
@@ -35,27 +35,27 @@ ingenting;nichts
 nagonting;etwas
 nagon;jemand
 ingen;niemand
-varje;jeder;varje, var och en (jeder, jede, jedes)
+varje;jeder {jeder, jede, jedes};varje, var och en
 annan;andere
-samma;derselbe;samma (derselbe, dieselbe, dasselbe)
+samma;derselbe {derselbe, dieselbe, dasselbe};samma
 ungefar;ungefähr
 nastan;fast
 tillrackligt;genug;tillräckligt
-for;zu;för (zu viel, zu groß), också: till (zum Bahnhof)
+for;zu;för (alltför), också: till
 tillsammans;zusammen
 ensam;allein
 
 # --- prepositioner ---
 i;in
 hos;bei
-pa;auf;på (ovanpå, auf dem Tisch)
+pa;auf;på (ovanpå)
 med;mit
-till;bis;till, fram till (bis morgen, bis Berlin)
+till;bis;till, fram till
 fran;von;från, av
 utan;ohne
 for-2;für
 om-2;über;över, ovanför, också: om (angående)
-efter;nach;efter, också: till (städer och länder, nach Berlin)
+efter;nach;efter, också: till (städer och länder)
 fore;vor;före, framför
 under;unter
 over;-
@@ -64,7 +64,7 @@ mellan;zwischen
 bredvid;neben;bredvid
 genom;durch
 langs;entlang
-runt;um;runt, omkring (också vid klockslag: um fünf Uhr)
+runt;um;runt, omkring (också vid klockslag)
 mittemot;gegenüber
 
 # --- riktning och läge ---
@@ -91,14 +91,14 @@ nagonstans;irgendwo
 min;mein, meine
 din;dein, deine
 hans;sein, seine;hans, sin, dess
-hennes;ihr, ihre;hennes, deras (med stor bokstav, Ihr: er, artigt)
+hennes;ihr, ihre;hennes, deras (också: er, artigt)
 var;unser, unsere
 er;euer, eure;er (till flera som man duar)
 deras;-
 sin;-
-den-har;dieser;den här (dieser, diese, dieses)
-den-dar;der da;den där (i tal: der da, die da, das da)
-sadan;so ein;sådan, en sån (so ein, so eine)
+den-har;dieser {dieser, diese, dieses};den här
+den-dar;der da {der da, die da, das da};den där
+sadan;so ein {so ein, so eine};sådan, en sån
 
 # --- sätt ---
 daligt;-
@@ -128,11 +128,11 @@ f-ar-det-har-ditt;Ist das deins?
 
 # --- lokalt: partiklar och småord utan rak svensk motsvarighet ---
 +;doch;jo (ja på en nekad fråga), ändå;1;o
-+;kein;ingen, inget (kein, keine);1;o
++;kein {kein, keine};ingen, inget;1;o
 +;aus;ur, från (ett land, en stad, ett rum);1;o
 +;an;vid, intill, på (en vägg);2;o
-+;sondern;utan (efter nekande: nicht heute, sondern morgen);2;o
-+;mal;partikel som mjukar upp en uppmaning (Schau mal!);2;o
++;sondern;utan (efter nekande);2;o
++;mal;partikel som mjukar upp en uppmaning;2;o
 +;ziemlich;ganska;2;o
 +;gleich;strax, genast;2;o
 +;gar nicht;inte alls;2;f

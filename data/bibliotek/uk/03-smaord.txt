@@ -50,8 +50,8 @@ tillsammans;разом
 ensam;сам
 
 # --- prepositioner ---
-i;в;i, in i (skrivs у mellan konsonanter)
-hos;у;hos (у мене є = jag har), variant av в
+i;в;i, in i
+hos;у;hos (också: i)
 pa;на
 med;з;med (också: från, ur)
 till;до
@@ -116,7 +116,7 @@ vanligtvis;зазвичай
 plotsligt;раптом
 antligen;нарешті
 tyvarr;на жаль
-behovs;потрібно;behövs (мені потрібно = jag behöver)
+behovs;потрібно;behövs
 
 # --- fraser ---
 f-jag-ocksa;Я теж.
@@ -131,10 +131,10 @@ f-jag-ar-hemma;Я вдома.
 f-ar-det-har-ditt;Це твоє?
 
 # --- lokalt: ukrainska småord ---
-+;ось;här (när man pekar eller räcker över: ось квиток = här är biljetten);2
++;ось;här (när man pekar eller räcker över);2
 +;ось так;så här;3
 +;ну;nå, tja (inleder ofta en mening);3
 +;же;ju, då (förstärker ordet före);3
-+;хай;låt, må (хай буде = låt gå);3
++;хай;låt, må;3
 +;ага;jaha, mm (vardagligt ja);3
-+;та;och, men (vardagligt för і eller але);3
++;та;och, men (vardagligt);3

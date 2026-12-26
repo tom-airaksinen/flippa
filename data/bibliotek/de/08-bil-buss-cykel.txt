@@ -35,19 +35,19 @@ bagagelucka;der Kofferraum;bagagelucka, bagageutrymme
 navigator;das Navi
 boter;das Bußgeld
 bilverkstad;die Autowerkstatt
-lastbil;der Lkw;lastbil (uttalas el-ka-ve)
+lastbil;der Lkw;lastbil
 motorcykel;das Motorrad
 svanga;abbiegen {sein};att svänga (av)
 riktning;die Richtung
 avstand;die Entfernung
 kilometer;der Kilometer
-vanster;linke;vänster (die linke Seite)
-hoger;rechte;höger (die rechte Seite)
+vanster;linke;vänster
+hoger;rechte;höger
 
 # --- buss och lokaltrafik ---
 buss;der Bus
 sparvagn;die Straßenbahn
-tradbuss;der Oberleitungsbus;trådbuss (kort: O-Bus, ovanlig i Tyskland)
+tradbuss;der Oberleitungsbus;trådbuss
 taxi;das Taxi
 hallplats;die Haltestelle
 busstation;der Busbahnhof
@@ -85,7 +85,7 @@ f-full-tank-tack;Einmal volltanken, bitte.
 f-ska-ni-av-vid-nasta;Steigen Sie an der nächsten Haltestelle aus?
 f-kan-ni-ringa-efter-en;Können Sie mir ein Taxi rufen?
 f-ar-det-langt-att-ga;Ist es weit zu Fuß?
-f-bilen-har-gatt-sonder;Ich habe eine Panne.;Bilen har gått sönder. (ordagrant: Jag har ett haveri.)
+f-bilen-har-gatt-sonder;Ich habe eine Panne.;Bilen har gått sönder.
 f-jag-har-fatt-punktering;Ich habe einen Platten.
 f-far-man-parkera-har;Darf man hier parken?
 

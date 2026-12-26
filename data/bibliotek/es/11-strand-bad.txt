@@ -72,4 +72,4 @@ f-jag-har-brant-mig-i;Me he quemado con el sol.
 +;las Baleares;Balearerna (Mallorca, Menorca, Ibiza);3;s
 +;el flotador;badring;3;s
 +;la marea;tidvatten;3;s
-+;¿Aquí cubre?;Är det djupt här? (ordagrant: bottnar man inte här?);3;f
++;¿Aquí cubre?;Bottnar man inte här?;3;f

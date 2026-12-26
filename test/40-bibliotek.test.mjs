@@ -19,6 +19,16 @@ test("inget paket fyller i minnesregeln åt inläraren", () => {
   lika(med, []);
 });
 
+// v459: svenskan bar ledtrådar som nästan gav bort svaret när kortet visas med svenskan
+// först – "Jag är vegetarian. (en kvinna säger вегетаріанка)", "(ordagrant: …)",
+// "(me gusta = jag tycker om det)". Svenskan ska vara svenska; böjningar hör hemma i form.
+test("svenskan citerar inte målspråket och översätter inte ordagrant", () => {
+  const LEDTRAD = /[а-яіїєґ]|ordagrant|kvinna (säger|skriver)|\([^)]*=[^)]*\)/i;
+  const med = paket.flatMap(([f, p]) => p.lektioner.flatMap((l) =>
+    l.kort.filter((k) => LEDTRAD.test(k.b)).map((k) => `${f}: ${k.f} = ${k.b}`)));
+  lika(med, []);
+});
+
 // v454: paketet växte från 1 till 20 lektioner. Appen visar siffrorna ur index.json och
 // hoppar tyst över en framsida som redan finns – båda ska stämma med det som faktiskt hämtas.
 const index = JSON.parse(readFileSync(join(BIB, "index.json"), "utf8")).paket;

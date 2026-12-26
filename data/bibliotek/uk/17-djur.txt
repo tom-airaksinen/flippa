@@ -10,7 +10,7 @@
 # --- husdjur och gårdens djur ---
 djur;тварина
 husdjur;домашня тварина
-hund;собака;hund (maskulinum trots ändelsen: мій собака)
+hund;собака;hund (maskulinum trots ändelsen)
 katt;кіт;katt (hankatt, eller katt i allmänhet)
 katt-2;кішка
 hast;кінь

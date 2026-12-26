@@ -61,7 +61,7 @@ tvattinrattning;пральня
 pool;басейн
 
 # --- fraser ---
-f-jag-har-bokat-ett-rum;Я забронював номер.;Jag har bokat ett rum. (en kvinna säger забронювала)
+f-jag-har-bokat-ett-rum;Я забронював номер.;Jag har bokat ett rum.
 f-har-ni-lediga-rum;У вас є вільні номери?
 f-for-tva-natter;На дві ночі.
 f-hur-mycket-kostar-rummet-per;Скільки коштує номер за ніч?

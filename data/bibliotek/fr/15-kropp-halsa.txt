@@ -71,7 +71,7 @@ salva;la pommade
 droppar;les gouttes (f pl.)
 plaster;le pansement
 bandage;le bandage
-spruta;l'injection (f);spruta, injektion (vardagligt: la piqûre)
+spruta;l'injection (f);spruta, injektion
 vaccination;le vaccin;vaccin, vaccination
 prov;l'analyse (f);prov, analys (t.ex. blodprov)
 operation;l'opération (f)
@@ -87,7 +87,7 @@ f-jag-har-feber;J'ai de la fièvre.
 f-var-ligger-narmaste-apotek;Où est la pharmacie la plus proche?
 f-det-gor-ont-har;J'ai mal ici.
 f-har-ni-nagot-mot-hosta;Vous avez quelque chose contre la toux?
-f-jag-ar-forkyld;Je suis enrhumé.;Jag är förkyld. (en kvinna skriver enrhumée)
+f-jag-ar-forkyld;Je suis enrhumé.;Jag är förkyld.
 f-jag-mar-illa;J'ai la nausée.
 f-jag-ar-yr;J'ai la tête qui tourne.
 f-jag-ar-gravid;Je suis enceinte.
@@ -109,4 +109,4 @@ f-behover-jag-recept;Il faut une ordonnance?
 +;la carte Vitale;det franska sjukförsäkringskortet;3;s
 +;le Doliprane;paracetamol (det vanligaste märket);3;s
 +;la tisane;örtte (klassisk huskur);3;s
-+;la crise de foie;magbesvär efter för mycket mat (ordagrant: leveranfall);3;s
++;la crise de foie;magbesvär efter för mycket mat;3;s

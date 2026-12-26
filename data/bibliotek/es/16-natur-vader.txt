@@ -72,10 +72,10 @@ f-det-regnar;Está lloviendo.
 f-det-snoar;Está nevando.
 f-jag-fryser;Tengo frío.
 f-jag-ar-varm-jag-svettas;Tengo calor, estoy sudando.
-f-solen-skiner;Hace sol.;Solen skiner. (ordagrant: det gör sol)
+f-solen-skiner;Hace sol.;Solen skiner.
 f-hur-blir-vadret-i-morgon;¿Qué tiempo va a hacer mañana?
 f-hur-manga-grader-ar-det;¿Cuántos grados hace?
-f-minus-fem;Cinco bajo cero.;Minus fem. (ordagrant: fem under noll)
+f-minus-fem;Cinco bajo cero.;Minus fem.
 f-det-blaser-hart;Hace mucho viento.
 f-det-blir-aska;Va a haber tormenta.
 f-sa-vackert;¡Qué bonito!

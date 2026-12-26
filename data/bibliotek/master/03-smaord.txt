@@ -9,7 +9,7 @@ och;och;and;1;o
 f-och-men;och, men (vid kontrast: och du då?);and|but;2;o
 men;men;but;1;o
 eller;eller;or;1;o
-f-eller;eller (också frågeord: чи є …? = finns det …?);or|whether;2;o
+f-eller;eller (också frågeord);or|whether;2;o
 darfor-att;därför att, eftersom;;1;f
 darfor;därför, så;therefore|so;2;o
 om;om (villkor);if;1;o

@@ -13,7 +13,7 @@ bokning;la prenotazione
 plats;il posto
 ledig;libero
 upptagen;occupato
-bagage;il bagaglio;bagage (oftast i plural: i bagagli)
+bagage;il bagaglio;bagage
 resvaska;la valigia
 vaska;la borsa
 ryggsack;lo zaino
@@ -26,7 +26,7 @@ forsening;il ritardo
 bli-forsenad;essere in ritardo {sono in ritardo};att vara försenad, komma för sent
 installd;cancellato
 vanta;aspettare
-aka;andare in treno {vado in treno · sono andato in treno};att åka tåg (andare in macchina: åka bil)
+aka;andare in treno {vado in treno · sono andato in treno};att åka tåg
 komma-fram;arrivare {essere}
 avga;partire;att avgå, ge sig av, resa iväg
 byta;cambiare treno {cambio treno · ho cambiato treno};att byta tåg
@@ -46,7 +46,7 @@ passkontroll;il controllo passaporti
 tag;il treno
 jarnvagsstation;la stazione;station, järnvägsstation
 station;la stazione centrale;centralstationen
-perrong;il binario;spår, perrong (tåget går från binario 5)
+perrong;il binario;spår, perrong
 spar;-
 vagn;la carrozza
 kupe;lo scompartimento
@@ -55,7 +55,7 @@ restaurangvagn;la carrozza ristorante
 tagvard;il capotreno;tågmästare, konduktör
 nattag;il treno notturno
 snabbtag;il treno ad alta velocità;snabbtåg, höghastighetståg
-tunnelbana;la metropolitana;tunnelbana (i tal: la metro)
+tunnelbana;la metropolitana;tunnelbana
 jarnvag;la ferrovia
 nasta-station;la prossima stazione
 slutstation;il capolinea;slutstation, ändhållplats
@@ -67,7 +67,7 @@ flyg;il volo
 flyga;volare {avere}
 flygbolag;la compagnia aerea
 terminal;il terminal
-gate;il gate;gate (på skyltar också: uscita)
+gate;il gate;gate
 incheckning;il check-in;incheckning (på flyget och på hotell)
 boardingkort;la carta d'imbarco
 ombordstigning;l'imbarco (m)
@@ -81,7 +81,7 @@ sakerhetsbalte;la cintura di sicurezza
 start;il decollo
 landning;l'atterraggio (m)
 pilot;il pilota
-flygvardinna;la hostess;flygvärdinna (könsneutralt: l'assistente di volo)
+flygvardinna;la hostess;flygvärdinna
 
 # --- båt & färja ---
 bat;la barca
@@ -119,10 +119,10 @@ f-hur-lang-tid;Quanto dura il viaggio?
 # --- lokalt: italienska tåg och båtar ---
 +;convalidare il biglietto;att stämpla biljetten (måste göras före avgång på regionaltåg, annars böter);1;f
 +;il treno regionale;regionaltåg (billigt, stannar överallt, inga platsbiljetter);2;s
-+;la Freccia;Trenitalias snabbtåg (Frecciarossa, Frecciargento);2;s
++;la Freccia;Trenitalias snabbtåg;2;s
 +;la coincidenza;anslutning (nästa tåg vid ett byte);2;s
 +;lo sciopero;strejk (vanligt i trafiken, aviseras i förväg);2;s
-+;la prima classe;första klass (andra klass: la seconda classe);2;s
++;la prima classe;första klass;2;s
 +;il vaporetto;båtbussen i Venedig;2;s
 +;soppresso;inställt (om tåg, på avgångstavlan);3;a
 +;la cuccetta;liggvagnsplats;3;s

@@ -25,7 +25,7 @@ parkering;el aparcamiento
 parkera;aparcar
 bensinmack;la gasolinera
 bensin;la gasolina
-diesel;el gasóleo;diesel (på pumpen står gasóleo eller diésel)
+diesel;el gasóleo;diesel
 hjul;la rueda
 dack;el neumático
 motor;el motor
@@ -41,8 +41,8 @@ svanga;girar
 riktning;el sentido;riktning, körriktning
 avstand;la distancia
 kilometer;el kilómetro
-vanster;la izquierda;vänster, vänster sida (a la izquierda = till vänster)
-hoger;la derecha;höger, höger sida (a la derecha = till höger)
+vanster;la izquierda;vänster, vänster sida
+hoger;la derecha;höger, höger sida
 
 # --- buss och lokaltrafik ---
 buss;el autobús
@@ -59,7 +59,7 @@ andhallplats;la última parada
 rusningstid;la hora punta
 
 # --- cykel och till fots ---
-cykel;la bicicleta;cykel (vardagligt: la bici)
+cykel;la bicicleta;cykel
 cykla;ir en bicicleta
 cykelbana;el carril bici
 hjalm;el casco
@@ -90,9 +90,9 @@ f-jag-har-fatt-punktering;He pinchado una rueda.
 f-far-man-parkera-har;¿Se puede aparcar aquí?
 
 # --- lokalt: spanska vägar, skyltar och biljetter ---
-+;la autovía;motorväg utan tull (autopista har ofta vägtull);2;s
++;la autovía;motorväg utan tull;2;s
 +;la zona azul;blå zon (avgiftsbelagd gatuparkering med tidsgräns);2;s
-+;sin plomo;blyfri (bensin, på pumpen: sin plomo 95);2;f
++;sin plomo;blyfri (bensin);2;f
 +;ceda el paso;väjningsplikt (på skylt);3;f
 +;el desvío;omledning, avfart (på skylt);3;s
 +;la grúa;bärgningsbil (felparkerade bilar bärgas snabbt);3;s

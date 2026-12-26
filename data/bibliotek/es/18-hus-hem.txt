@@ -5,9 +5,9 @@
 
 # --- huset ---
 hus;la casa;hus, hem
-hem;el hogar;hem (högtidligare än la casa)
+hem;el hogar;hem (högtidligt)
 lagenhet;el piso;lägenhet (också: våning)
-rum;el cuarto;rum (i en bostad, vardagligare än la habitación)
+rum;el cuarto;rum (i en bostad, vardagligt)
 kok;la cocina;kök (också: spis)
 sovrum;el dormitorio
 vardagsrum;el salón
@@ -72,12 +72,12 @@ f-var-bor-du;¿Dónde vives?
 f-jag-bor-i-lagenhet;Vivo en un piso.
 f-kom-in;¡Adelante!;Kom in!, Stig på!
 f-varsagod-och-sitt;Siéntese, por favor.
-f-kann-er-som-hemma;Estás en tu casa.;Känn dig som hemma. (ordagrant: du är i ditt hus)
+f-kann-er-som-hemma;Estás en tu casa.;Känn dig som hemma.
 f-tand-lampan;Enciende la luz.
 f-slack-lampan;Apaga la luz.
 f-stang-dorren-tack;Cierra la puerta, por favor.
 f-oppna-fonstret;Abre la ventana.
-f-vad-mysigt-ni-har-det;¡Qué casa más acogedora!;Vad mysigt ni har det! (ordagrant: vilket mysigt hem)
+f-vad-mysigt-ni-har-det;¡Qué casa más acogedora!;Vad mysigt ni har det!
 f-jag-hyr-en-lagenhet;Alquilo un piso.
 f-hur-manga-rum-har-lagenheten;¿Cuántas habitaciones tiene el piso?
 f-var-kan-jag-tvatta-klader;¿Dónde puedo lavar la ropa?

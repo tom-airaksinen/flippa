@@ -59,7 +59,7 @@ forsvinna;зникати
 
 # --- fraser: småprat ---
 f-jag-ar-har-pa-semester;Я тут у відпустці.
-f-jag-ar-turist;Я турист.;Jag är turist. (en kvinna säger туристка)
+f-jag-ar-turist;Я турист.;Jag är turist.
 f-jag-trivs-valdigt-bra-har;Мені тут дуже подобається.
 f-ha-en-bra-dag;Гарного дня!
 f-inga-problem;Без проблем.
@@ -70,8 +70,8 @@ f-ar-du-har-for-forsta;Ти тут уперше?
 f-tycker-du-om;Тобі подобається Київ?;Tycker du om Kyiv?
 f-tack-detsamma;Навзаєм!
 f-vad-synd;Як шкода!
-f-jag-ar-trott;Я втомився.;Jag är trött. (en kvinna säger втомилася)
-f-jag-haller-med;Я згоден.;Jag håller med. (en kvinna säger згодна)
+f-jag-ar-trott;Я втомився.;Jag är trött.
+f-jag-haller-med;Я згоден.;Jag håller med.
 f-det-spelar-ingen-roll;Це не має значення.
 f-det-var-trevligt-att-prata;Було приємно поспілкуватися.
 
@@ -81,8 +81,8 @@ f-jag-behover-hjalp;Мені потрібна допомога.
 f-ring-polisen;Викличте поліцію!
 f-ring-efter-ambulans;Викличте швидку!
 f-jag-behover-en-lakare;Мені потрібен лікар.
-f-jag-har-gatt-vilse;Я заблукав.;Jag har gått vilse. (en kvinna säger заблукала)
-f-jag-har-tappat-mitt-pass;Я загубив паспорт.;Jag har tappat mitt pass. (en kvinna säger загубила)
+f-jag-har-gatt-vilse;Я заблукав.;Jag har gått vilse.
+f-jag-har-tappat-mitt-pass;Я загубив паспорт.;Jag har tappat mitt pass.
 f-se-upp-forsiktigt;Обережно!
 f-min-planbok-har-blivit-stulen;У мене вкрали гаманець.
 f-var-ligger-narmaste-sjukhus;Де найближча лікарня?

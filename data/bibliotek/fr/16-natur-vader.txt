@@ -85,7 +85,7 @@ f-vadret-ar-underbart;Il fait un temps magnifique.
 +;pleuvoir {il pleut · il a plu};att regna;2;v
 +;neiger {il neige · il a neigé};att snöa;2;v
 +;la canicule;värmebölja;2;s
-+;le fleuve;flod (som rinner ut i havet, t.ex. la Seine och la Loire);2;s
++;le fleuve;flod (som rinner ut i havet);2;s
 +;les Alpes (f pl.);Alperna;2;s
 +;le mont Blanc;Mont Blanc (Västeuropas högsta berg);3;s
 +;le mistral;mistralen (kall nordanvind i Provence);3;s

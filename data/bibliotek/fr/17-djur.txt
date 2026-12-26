@@ -81,7 +81,7 @@ f-varning-for-hunden;Attention au chien!
 f-jag-tycker-om-djur;J'aime les animaux.
 
 # --- lokalt: franska djur, smeknamn och läten ---
-+;Chien méchant;Varning för hunden (skylt, ordagrant: elak hund);2;f
++;Chien méchant;Varning för hunden (skylt);2;f
 +;le coq gaulois;den galliska tuppen (Frankrikes symbol);3;s
 +;cocorico;kuckeliku (också franskt segerrop);3;o
 +;le minou;kisse (smeknamn på katt);3;s
@@ -90,4 +90,4 @@ f-jag-tycker-om-djur;J'aime les animaux.
 +;la cigale;cikada (Provences ljud om sommaren);3;s
 +;le sanglier;vildsvin;3;s
 +;la marmotte;murmeldjur (i Alperna);3;s
-+;ma puce;gumman, gubben (smeknamn, ordagrant: min loppa);3;f
++;ma puce;gumman, gubben (smeknamn);3;f

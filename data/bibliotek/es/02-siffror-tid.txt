@@ -137,11 +137,11 @@ i-ar;este año
 forra-aret;el año pasado
 
 # --- lokalt: klockslag i talspråk, spanska helger ---
-+;Es la una.;Klockan är ett. (bara ett står i singular: es la una, son las dos);2;f
++;Es la una.;Klockan är ett.;2;f
 +;las ocho y cuarto;kvart över åtta;2;f
 +;las ocho menos cuarto;kvart i åtta;2;f
-+;en punto;prick, på slaget (a las dos en punto);3;f
-+;la madrugada;småtimmarna, natten efter midnatt (las tres de la madrugada);2;s
++;en punto;prick, på slaget;3;f
++;la madrugada;småtimmarna, natten efter midnatt;2;s
 +;la siesta;siesta, middagsvila (många butiker stänger mellan två och fem);2;s
 +;quince días;två veckor (spanjoren räknar femton dagar);3;f
 +;la Semana Santa;påskveckan, stilla veckan (processioner i hela landet);2;s

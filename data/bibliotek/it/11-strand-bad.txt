@@ -60,7 +60,7 @@ f-jag-kan-inte-simma;Non so nuotare.
 f-vi-gar-och-badar;Andiamo a fare il bagno!
 bad-forbjudet;Divieto di balneazione
 f-kan-ni-halla-ett-oga;Può dare un'occhiata alle mie cose?
-f-jag-har-brant-mig-i;Mi sono scottato al sole.;Jag har bränt mig i solen. (en kvinna säger scottata)
+f-jag-har-brant-mig-i;Mi sono scottato al sole.;Jag har bränt mig i solen.
 
 # --- lokalt: italienskt strandliv ---
 +;lo stabilimento balneare;strandanläggning med solstolar och parasoll mot avgift;2;s

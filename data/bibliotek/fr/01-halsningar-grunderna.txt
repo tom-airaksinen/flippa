@@ -38,7 +38,7 @@ efternamn;le nom;namn, efternamn
 f-vad-heter-du;Comment tu t'appelles?
 f-vad-heter-ni;Comment vous appelez-vous?
 f-jag-heter;Je m'appelle Anna.;Jag heter Anna.
-f-trevligt-att-traffas;Enchanté.;Trevligt att träffas. (en kvinna skriver Enchantée)
+f-trevligt-att-traffas;Enchanté.;Trevligt att träffas.
 f-hur-ar-laget;Ça va?
 f-bra-tack;Ça va bien, merci.
 f-och-du;Et toi?
@@ -62,10 +62,10 @@ hon;elle
 det;c'est;det är
 vi;nous
 ni;vous;ni (flera, eller artigt till en)
-de;ils;de (elles om alla är kvinnor)
+de;ils;de
 det-har;ça;det här, det där, det
 vem;qui
-f-vad;quoi;vad (ensamt och efter verbet: Tu fais quoi?)
+f-vad;quoi;vad (ensamt och efter verbet)
 var;où;var, vart
 vart;-
 varifran;d'où
@@ -73,13 +73,13 @@ nar;quand
 varfor;pourquoi
 hur;comment
 hur-mycket;combien
-vilken;quel;vilken (femininum: quelle)
+vilken;quel {quel, quelle};vilken
 vems;à qui
 
 # --- förstå varandra ---
 tala;parler
 forsta;comprendre
-veta;savoir;att veta, kunna (ha lärt sig: je sais nager = jag kan simma)
+veta;savoir;att veta, kunna (ha lärt sig)
 vilja;vouloir
 ha;avoir
 sprak;la langue
@@ -110,13 +110,13 @@ f-jag-lar-mig;J'apprends le français.;Jag lär mig franska.
 f-kan-ni-skriva-det;Vous pouvez l'écrire?
 
 # --- lokalt: tilltal och småord man hör första dagen ---
-+;monsieur;herrn (artigt tilltal: Bonjour, monsieur!);1;o
-+;madame;frun, damen (artigt tilltal: Merci, madame!);1;o
++;monsieur;herrn (artigt tilltal);1;o
++;madame;frun, damen (artigt tilltal);1;o
 +;s'il te plaît;snälla, tack (när man ber någon man duar om något);1;f
 +;je vous en prie;varsågod, ingen orsak (artigt svar på tack);2;f
 +;volontiers;gärna (svar på ett erbjudande);2;o
 +;d'accord;okej, överens;1;o
 +;on;man (i talspråk också: vi);1;o
-+;qu'est-ce que;vad (inleder frågan: Qu'est-ce que tu fais?);1;f
-+;désolé;förlåt, jag är ledsen (en kvinna skriver désolée);1;o
++;qu'est-ce que;vad (inleder frågan);1;f
++;désolé;förlåt, jag är ledsen;1;o
 +;bonne soirée;ha en trevlig kväll (när man skiljs åt);2;f

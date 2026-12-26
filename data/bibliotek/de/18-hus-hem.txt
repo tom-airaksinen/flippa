@@ -60,8 +60,8 @@ sopor;der Müll
 dammsugare;der Staubsauger
 strykjarn;das Bügeleisen
 gas;das Gas
-sla-pa;einschalten;att slå på, sätta på (vardagligt: anmachen)
-stanga-av;ausschalten;att stänga av, släcka (vardagligt: ausmachen)
+sla-pa;einschalten;att slå på, sätta på
+stanga-av;ausschalten;att stänga av, släcka
 tvatta;Wäsche waschen {wäscht Wäsche · wusch Wäsche · hat Wäsche gewaschen}
 bygga;bauen
 flytta;umziehen {sein}
@@ -82,7 +82,7 @@ f-hur-manga-rum-har-lagenheten;Wie viele Zimmer hat die Wohnung?
 f-var-kan-jag-tvatta-klader;Wo kann ich Wäsche waschen?
 
 # --- lokalt ---
-+;die WG;kollektiv, delad lägenhet (kort för Wohngemeinschaft);2;s
++;die WG;kollektiv, delad lägenhet;2;s
 +;die Hausschuhe (pl.);tofflor, inneskor (gäster får ofta ett par);2;s
 +;lüften;att vädra (görs flera gånger om dagen, också på vintern);2;v
 +;die Mülltrennung;sopsortering;2;s

@@ -65,7 +65,7 @@ f-ar-du-har-for-forsta;¿Es tu primera vez aquí?
 f-tycker-du-om;¿Te gusta España?;Tycker du om Spanien?
 f-tack-detsamma;¡Igualmente!
 f-vad-synd;¡Qué pena!
-f-jag-ar-trott;Estoy cansado.;Jag är trött. (en kvinna säger cansada)
+f-jag-ar-trott;Estoy cansado.;Jag är trött.
 f-jag-haller-med;Estoy de acuerdo.
 f-det-spelar-ingen-roll;Da igual.
 f-det-var-trevligt-att-prata;Ha sido un placer hablar contigo.;Det var trevligt att prata med dig.
@@ -88,7 +88,7 @@ f-lamna-mig-i-fred;¡Déjeme en paz!
 f-far-jag-lana-er-telefon;¿Puedo usar su teléfono?
 
 # --- lokalt: nödnummer, polis och det man hör i vardagen ---
-+;Llame al 112.;Ring 112. (nödnumret i hela Spanien, uttalas uno uno dos);1;f
++;Llame al 112.;Ring 112.;1;f
 +;la comisaría;polisstation;1;s
 +;la denuncia;polisanmälan (behövs för försäkringen);2;s
 +;Quiero poner una denuncia.;Jag vill göra en polisanmälan.;2;f

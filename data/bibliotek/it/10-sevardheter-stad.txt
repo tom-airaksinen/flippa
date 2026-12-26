@@ -3,32 +3,32 @@
 # --- i staden ---
 stad;la città
 centrum;il centro
-gata;la via;gata (i adresser: Via Roma)
+gata;la via;gata (i adresser)
 torg;la piazza
 aveny;il viale;aveny, bred gata med träd
 grand;il vicolo
 stadsdel;il quartiere
 adress;l'indirizzo (m)
-karta;la cartina;karta (över en stad, också: la mappa)
+karta;la cartina;karta (över en stad)
 byggnad;l'edificio (m)
 park;il parco
 bank;la banca
 bankomat;il bancomat;bankomat (också: bankkort)
-post;la posta;post, postkontor (också: l'ufficio postale)
+post;la posta;post, postkontor
 bibliotek;la biblioteca
 gathorn;l'angolo (m);hörn, gathörn
 by;il paesino;by, liten ort
 huvudstad;la capitale
 invanare;l'abitante (m)
 manniska;la persona
-manniskor;la gente {tanta gente};människor, folk (böjs i singular: la gente è simpatica)
+manniskor;la gente {tanta gente};människor, folk (böjs i singular)
 
 # --- sevärdheter ---
 sevardhet;l'attrazione turistica (f);sevärdhet, turistattraktion
 museum;il museo
 kyrka;la chiesa
 katedral;la cattedrale
-kloster;il monastero;kloster (inne i städer oftast: il convento)
+kloster;il monastero;kloster
 slott;il castello
 fastning;la fortezza
 palats;il palazzo;palats (också: större hus, hyreshus)
@@ -47,9 +47,9 @@ krig;la guerra
 fred;la pace {in pace}
 gamla-stan;il centro storico;gamla stan, den historiska stadskärnan
 guidad-tur;la visita guidata;guidad tur, visning
-guide;la guida;guide (person och guidebok, alltid la)
+guide;la guida;guide (person och guidebok)
 intradesbiljett;il biglietto d'ingresso
-fritt-intrade;ingresso gratuito;fritt inträde (på skylt också: ingresso libero)
+fritt-intrade;ingresso gratuito;fritt inträde
 oppettider;l'orario di apertura (m)
 stangt;-
 oppet;-
@@ -59,7 +59,7 @@ souvenir;il souvenir
 vykort;la cartolina
 fontan;la fontana
 kyrkogard;il cimitero
-utsiktsplats;il belvedere;utsiktsplats (också: il punto panoramico)
+utsiktsplats;il belvedere;utsiktsplats
 besoka;visitare
 promenera;passeggiare
 promenad;la passeggiata

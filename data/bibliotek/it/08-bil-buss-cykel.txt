@@ -2,7 +2,7 @@
 
 # --- bil och väg ---
 bil;la macchina
-bil-2;l'auto (f);bil (kort för automobile, så står det i text och på skyltar)
+bil-2;l'auto (f);bil (i text och på skyltar)
 biluthyrning;l'autonoleggio (m) {un autonoleggio, due autonoleggi}
 hyra;noleggiare;att hyra (bil, cykel)
 korkort;la patente
@@ -13,7 +13,7 @@ motorvag;l'autostrada (f);motorväg
 korsning;l'incrocio (m)
 trafikljus;il semaforo
 bro;il ponte;bro (också: däck på fartyg)
-tunnel;il tunnel;tunnel (på vägskyltar: galleria)
+tunnel;il tunnel;tunnel
 vagmarke;il cartello stradale;vägmärke, vägskylt
 hastighet;la velocità
 fartgrans;il limite di velocità
@@ -57,7 +57,7 @@ andhallplats;-
 rusningstid;l'ora di punta (f) {un'ora di punta, due ore di punta}
 
 # --- cykel och till fots ---
-cykel;la bicicletta;cykel (i tal: la bici)
+cykel;la bicicletta;cykel
 cykla;andare in bicicletta
 cykelbana;la pista ciclabile
 hjalm;il casco
@@ -88,7 +88,7 @@ f-jag-har-fatt-punktering;Ho bucato una gomma.
 f-far-man-parkera-har;Si può parcheggiare qui?
 
 # --- lokalt: på italienska vägar ---
-+;la ZTL;zona a traffico limitato: stadskärna där bara behöriga får köra (kameror och dryga böter);1;s
++;la ZTL;trafikzon i stadskärnan där bara behöriga får köra (kameror och dryga böter);1;s
 +;il pedaggio;vägtull (på motorvägen);2;s
 +;l'autogrill (m);rastplats med bar och restaurang vid motorvägen;2;s
 +;la rotonda;rondell;2;s

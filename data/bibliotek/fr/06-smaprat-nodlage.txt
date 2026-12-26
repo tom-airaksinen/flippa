@@ -7,7 +7,7 @@ van;l'ami (m)
 vaninna;l'amie (f)
 bekant;la connaissance;bekant (någon man känner lite)
 gast;l'invité (m);gäst (som man bjudit)
-turist;le touriste;turist (en kvinna: la touriste)
+turist;le touriste;turist
 utlanning;l'étranger (m)
 land;le pays
 alder;l'âge (m)
@@ -47,8 +47,8 @@ ambassad;l'ambassade (f)
 konsulat;le consulat
 forsakring;l'assurance (f)
 nodutgang;la sortie de secours
-forbjudet;interdit;förbjudet (på skyltar också: défense de …)
-trasig;cassé;trasig, sönder (om apparater: en panne)
+forbjudet;interdit;förbjudet
+trasig;cassé;trasig, sönder
 ga-sonder;se casser {ça se casse · ça s'est cassé};att gå sönder (om saker)
 forsvinna;disparaître {avoir}
 
@@ -65,7 +65,7 @@ f-ar-du-har-for-forsta;C'est la première fois que tu viens ici?
 f-tycker-du-om;Tu aimes la France?;Tycker du om Frankrike?
 f-tack-detsamma;Merci, à vous aussi!;Tack detsamma! (till någon man niar)
 f-vad-synd;Quel dommage!
-f-jag-ar-trott;Je suis fatigué.;Jag är trött. (en kvinna skriver fatiguée)
+f-jag-ar-trott;Je suis fatigué.;Jag är trött.
 f-jag-haller-med;Je suis d'accord.
 f-det-spelar-ingen-roll;Ça m'est égal.;Det spelar ingen roll (för mig).
 f-det-var-trevligt-att-prata;Ça m'a fait plaisir de discuter.
@@ -76,7 +76,7 @@ f-jag-behover-hjalp;J'ai besoin d'aide.
 f-ring-polisen;Appelez la police!
 f-ring-efter-ambulans;Appelez une ambulance!
 f-jag-behover-en-lakare;J'ai besoin d'un médecin.
-f-jag-har-gatt-vilse;Je suis perdu.;Jag har gått vilse. (en kvinna skriver perdue)
+f-jag-har-gatt-vilse;Je suis perdu.;Jag har gått vilse.
 f-jag-har-tappat-mitt-pass;J'ai perdu mon passeport.
 f-se-upp-forsiktigt;Attention!
 f-min-planbok-har-blivit-stulen;On m'a volé mon portefeuille.
@@ -90,7 +90,7 @@ f-far-jag-lana-er-telefon;Je peux emprunter votre téléphone?
 # --- lokalt: nödnummer och det man behöver i en kris, vardagsord ---
 +;le 112;europeiska nödnumret (fungerar i hela Frankrike);1;f
 +;le 15;numret till SAMU (ambulans och akutläkare);2;f
-+;le 18;numret till brandkåren (les pompiers rycker också ut vid olyckor);2;f
++;le 18;numret till brandkåren;2;f
 +;les urgences (f pl.);akuten, akutmottagningen;1;s
 +;le commissariat;polisstation;2;s
 +;la gendarmerie;gendarmeriet (polisen på landsbygden);3;s

@@ -117,10 +117,10 @@ f-kan-ni-skriva-det;Напишіть, будь ласка.
 # --- lokalt: ukrainska hälsningar och tilltal ---
 +;вітаю;hej, jag hälsar er (också: grattis);2
 +;добридень;god dag (ihopskrivet, vardagligt);3
-+;пан;herr (artigt tilltal: пане!);2
++;пан;herr (artigt tilltal);2
 +;пані;fru (artigt tilltal);2
-+;Слава Україні!;Ära åt Ukraina! (hälsning som besvaras med Героям слава!);2
-+;Героям слава!;Ära åt hjältarna! (svaret på Слава Україні!);2
++;Слава Україні!;Ära åt Ukraina! (hälsning);2
++;Героям слава!;Ära åt hjältarna! (svaret på Ära åt Ukraina!);2
 +;З днем народження!;Grattis på födelsedagen!;2
 +;З Новим роком!;Gott nytt år!;3
 +;З Різдвом!;God jul!;3

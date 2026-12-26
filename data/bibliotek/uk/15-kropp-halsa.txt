@@ -92,14 +92,14 @@ f-jag-har-feber;У мене температура.
 f-var-ligger-narmaste-apotek;Де найближча аптека?
 f-det-gor-ont-har;Тут болить.
 f-har-ni-nagot-mot-hosta;У вас є щось від кашлю?
-f-jag-ar-forkyld;Я застудився.;Jag är förkyld. (en kvinna säger застудилася)
+f-jag-ar-forkyld;Я застудився.;Jag är förkyld.
 f-jag-mar-illa;Мене нудить.
 f-jag-ar-yr;У мене паморочиться голова.
 f-jag-ar-gravid;Я вагітна.
 f-hur-mar-ni;Як ви себе почуваєте?
 f-jag-mar-redan-battre;Мені вже краще.
 f-krya-pa-dig;Одужуй!
-f-prosit;Будь здоровий!;Prosit! (till en kvinna: будь здорова)
+f-prosit;Будь здоровий!;Prosit!
 f-jag-tar-den-har-medicinen;Я приймаю ці ліки.
 f-ring-efter-en-lakare;Викличте лікаря!
 f-behover-jag-recept;Потрібен рецепт?

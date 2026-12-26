@@ -20,7 +20,7 @@ kontanter;el efectivo
 betalkort;la tarjeta;kort (betalkort)
 vaxel;el cambio;växel (pengar tillbaka), växling
 portion;la ración;portion (på bar: stor tallrik att dela)
-lunch;el almuerzo;lunch (i vardagen säger man oftast la comida)
+lunch;el almuerzo;lunch
 middag;la cena
 ata-frukost;desayunar
 ata-lunch;almorzar
@@ -74,12 +74,12 @@ f-smaklig-maltid;¡Buen provecho!
 f-det-var-jattegott;Estaba muy rico.
 f-vad-rekommenderar-ni;¿Qué me recomienda?
 f-ar-det-ledigt-har;¿Está libre esta mesa?;Är det här bordet ledigt?
-f-jag-ar-vegetarian;Soy vegetariano.;Jag är vegetarian. (en kvinna säger vegetariana)
-f-jag-ar-allergisk-mot;Soy alérgico a los frutos secos.;Jag är allergisk mot nötter. (en kvinna säger alérgica)
+f-jag-ar-vegetarian;Soy vegetariano.;Jag är vegetarian.
+f-jag-ar-allergisk-mot;Soy alérgico a los frutos secos.;Jag är allergisk mot nötter.
 f-utan-kott-tack;Sin carne, por favor.
 f-en-ol-till-tack;Otra cerveza, por favor.
 f-ata-har-eller-ta-med;¿Para tomar aquí o para llevar?
-f-jag-tar-med-det;Para llevar.;Jag tar med det. (ordagrant: för att ta med)
+f-jag-tar-med-det;Para llevar.;Jag tar med det.
 f-vi-vill-betala-var-for;Pagamos por separado.;Vi betalar var för sig.
 f-det-har-har-jag-inte;Yo no he pedido esto.
 f-behall-vaxeln;Quédese con el cambio.

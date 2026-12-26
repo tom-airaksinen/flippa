@@ -8,7 +8,7 @@ bil-2;le véhicule;fordon (på skyltar och i formell text)
 biluthyrning;la location de voitures
 hyra;louer
 korkort;le permis de conduire
-forare;le conducteur;förare (chaufför: le chauffeur)
+forare;le conducteur;förare
 kora;conduire
 vag;la route
 motorvag;l'autoroute (f);motorväg
@@ -46,7 +46,7 @@ hoger;droit
 
 # --- buss och lokaltrafik ---
 buss;le bus
-sparvagn;le tramway;spårvagn (i tal oftast le tram)
+sparvagn;le tramway;spårvagn
 tradbuss;le trolleybus
 taxi;le taxi
 hallplats;l'arrêt (m)
@@ -95,7 +95,7 @@ f-far-man-parkera-har;On peut se garer ici?
 +;la priorité à droite;högerregeln;3;f
 +;sens interdit;förbud mot infart (skylt vid enkelriktad gata);2;f
 +;le bouchon;bilkö (vardagligt, egentligen: kork);2;s
-+;la panne;motorstopp, driftstopp (en panne = ur funktion);2;s
++;la panne;motorstopp, driftstopp;2;s
 +;le sans-plomb;blyfri bensin (95 eller 98 på pumpen);3;s
 +;le ticket;biljett (buss, tunnelbana, parkering);1;s
 +;le car;långfärdsbuss, turistbuss;2;s

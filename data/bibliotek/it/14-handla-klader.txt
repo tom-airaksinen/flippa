@@ -67,7 +67,7 @@ smycke;il gioiello
 ring;l'anello (m)
 bomull;il cotone
 ull;la lana
-lader;il cuoio;läder (i skor och bälten, i kläder säger man pelle)
+lader;il cuoio;läder (i skor och bälten)
 
 # --- fraser ---
 f-jag-tittar-bara;Sto solo guardando, grazie.

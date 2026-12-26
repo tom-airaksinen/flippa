@@ -54,7 +54,7 @@ forsvinna;verschwinden
 
 # --- fraser: småprat ---
 f-jag-ar-har-pa-semester;Ich bin hier im Urlaub.
-f-jag-ar-turist;Ich bin Tourist.;Jag är turist. (en kvinna säger Touristin)
+f-jag-ar-turist;Ich bin Tourist.;Jag är turist.
 f-jag-trivs-valdigt-bra-har;Mir gefällt es hier sehr gut.
 f-ha-en-bra-dag;Schönen Tag noch!
 f-inga-problem;Kein Problem.

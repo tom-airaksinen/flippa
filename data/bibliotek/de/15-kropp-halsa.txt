@@ -57,7 +57,7 @@ drom;der Traum
 stress;der Stress {der Stress, kein Plural}
 
 # --- vård och apotek ---
-lakare;der Arzt;läkare (kvinna: die Ärztin)
+lakare;der Arzt;läkare
 sjukhus;das Krankenhaus
 sjukskoterska;die Krankenschwester
 tandlakare;der Zahnarzt

@@ -104,7 +104,7 @@ f-vad-ar-det-har-for;¿Qué lleva este plato?;Vad är det i den här rätten?
 f-jag-ater-inte-kott;No como carne.
 f-ar-det-starkt;¿Es picante?
 f-vill-du-ha-mer;¿Quieres más?
-f-tack-jag-ar-matt;Gracias, estoy lleno.;Tack, jag är mätt. (en kvinna säger llena)
+f-tack-jag-ar-matt;Gracias, estoy lleno.;Tack, jag är mätt.
 f-ett-halvt-kilo-tomater-tack;Medio kilo de tomates, por favor.
 
 # --- ur det gamla paketet ---

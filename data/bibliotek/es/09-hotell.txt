@@ -15,8 +15,8 @@ vaning;la planta;våning, plan (också: växt)
 hiss;el ascensor
 trappa;la escalera
 korridor;el pasillo
-incheckning;el check-in;incheckning (på hotell, på skylt också: entrada)
-utcheckning;el check-out;utcheckning (från hotell, på skylt också: salida)
+incheckning;el check-in;incheckning (på hotell)
+utcheckning;el check-out;utcheckning (från hotell)
 dygn;-
 overnatta;pasar la noche
 pris-per-natt;el precio por noche
@@ -28,11 +28,11 @@ deposition;la fianza
 sang;la cama
 dubbelsang;la cama de matrimonio
 kudde;la almohada
-tacke;la manta;filt (täcke heter el edredón)
+tacke;la manta;filt
 lakan;la sábana
 handduk;la toalla
 dusch;la ducha
-toalett;los servicios;toalett (på restaurang och offentliga platser, skyltas också aseos)
+toalett;los servicios;toalett (på restaurang och offentliga platser)
 toalettpapper;el papel higiénico
 tval;el jabón
 schampo;el champú {un champú, dos champús}
@@ -41,7 +41,7 @@ varmvatten;el agua caliente
 luftkonditionering;el aire acondicionado
 uppvarmning;la calefacción
 balkong;el balcón
-utsikt;las vistas;utsikt (con vistas al mar = med havsutsikt)
+utsikt;las vistas;utsikt
 ljus;la luz
 wifi;el wifi
 losenord;la contraseña

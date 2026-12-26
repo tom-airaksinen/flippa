@@ -56,7 +56,7 @@ halla;halten;att hålla (också: att stanna, om buss och tåg)
 oppna;öffnen
 stanga;schließen
 leta;suchen
-hitta;finden;att hitta (också: att tycka, ich finde das gut)
+hitta;finden;att hitta (också: att tycka)
 tappa-bort;verlieren
 betala;bezahlen
 kosta;kosten
@@ -88,7 +88,7 @@ tvatta;waschen;att tvätta
 kla-pa-sig;sich anziehen
 alska;mögen;att tycka om, gilla
 alska-v;lieben;att älska
-falla-i-smaken;gefallen;att falla i smaken (das gefällt mir = jag gillar det)
+falla-i-smaken;gefallen;att falla i smaken
 kunna;können;att kunna
 kunna-v;-
 vara-tvungen;müssen

@@ -65,7 +65,7 @@ f-jag-kan-inte-simma;Я не вмію плавати.
 f-vi-gar-och-badar;Ходімо купатися!
 bad-forbjudet;Купатися заборонено
 f-kan-ni-halla-ett-oga;Подивіться за моїми речами, будь ласка.
-f-jag-har-brant-mig-i;Я згорів на сонці.;Jag har bränt mig i solen. (en kvinna säger згоріла)
+f-jag-har-brant-mig-i;Я згорів на сонці.;Jag har bränt mig i solen.
 
 # --- lokalt: ukrainska hav och stränder ---
 +;Чорне море;Svarta havet;1

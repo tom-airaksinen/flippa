@@ -105,7 +105,7 @@ f-jag-ater-inte-kott;Je ne mange pas de viande.
 f-ar-det-starkt;C'est épicé?
 f-vill-du-ha-mer;Tu en veux encore?
 f-tack-jag-ar-matt;Merci, je n'ai plus faim.
-f-ett-halvt-kilo-tomater-tack;Une livre de tomates, s'il vous plaît.;Ett halvt kilo tomater, tack. (une livre = 500 g)
+f-ett-halvt-kilo-tomater-tack;Une livre de tomates, s'il vous plaît.;Ett halvt kilo tomater, tack.
 
 # --- lokalt: franskt vardagskök ---
 +;la baguette;baguette;1;s
@@ -117,4 +117,4 @@ f-ett-halvt-kilo-tomater-tack;Une livre de tomates, s'il vous plaît.;Ett halvt 
 +;la quiche;quiche (ägg- och ostpaj);3;s
 +;le saucisson;lufttorkad korv (äts i skivor);3;s
 +;le cidre;cider (från Normandie och Bretagne);3;s
-+;l'expresso (m);espresso (det man får när man beställer un café);2;s
++;l'expresso (m);espresso;2;s

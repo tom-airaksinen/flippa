@@ -4,7 +4,7 @@
 
 # --- siffror ---
 noll;zéro
-ett;un;ett, en (femininum: une)
+ett;un {un, une};ett, en
 tva;deux
 tre;trois
 fyra;quatre
@@ -139,11 +139,11 @@ forra-aret;l'année dernière
 # --- lokalt: klockslag i talspråk, franska helger ---
 +;l'après-midi (m);eftermiddag (också: på eftermiddagen);1;s
 +;minuit;midnatt, klockan tolv på natten;2;o
-+;et quart;kvart över (trois heures et quart = kvart över tre);2;f
-+;moins le quart;kvart i (quatre heures moins le quart = kvart i fyra);2;f
++;et quart;kvart över;2;f
++;moins le quart;kvart i;2;f
 +;quinze jours;två veckor (fransmän räknar femton dagar);2;f
 +;le jour férié;helgdag, röd dag (mycket är stängt);2;s
 +;le 14 Juillet;nationaldagen den 14 juli;2;f
-+;faire le pont;att ta ledigt på klämdagen (ordagrant: göra bron);3;f
++;faire le pont;att ta ledigt på klämdagen;3;f
 +;la rentrée;skolstarten i september, när vardagen börjar om efter sommaren;3;s
 +;Noël;jul;2;o

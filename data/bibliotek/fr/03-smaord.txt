@@ -7,15 +7,15 @@ och;et
 f-och-men;-
 men;mais
 eller;ou
-f-eller;est-ce que;gör en mening till en ja/nej-fråga (Est-ce qu'il y a …? = Finns det …?)
+f-eller;est-ce que;gör en mening till en ja/nej-fråga
 darfor-att;parce que
 darfor;donc;därför, så, alltså
 om;si;om (villkor), också: jo (ja som svar på en nekande fråga)
 ocksa;aussi
 ocksa-2;-
-inte;ne … pas;inte (i talspråk ofta bara pas)
+inte;ne … pas;inte
 bara;seulement
-mer-an;plus que;mer än (framför tal: plus de)
+mer-an;plus que;mer än
 aven;même
 da;alors;då, i så fall, alltså
 till-exempel;par exemple
@@ -25,8 +25,8 @@ mycket;très
 lite;un peu
 mer;plus
 mindre;moins
-manga;beaucoup;många, mycket (beaucoup de + substantiv)
-fa;peu;få, för lite (peu de + substantiv)
+manga;beaucoup;många, mycket
+fa;peu;få, för lite
 nagra;quelques
 alla;tout le monde;alla (om människor)
 allt;tout
@@ -36,13 +36,13 @@ nagon;quelqu'un
 ingen;personne;ingen (om människor)
 varje;chaque;varje
 annan;autre
-samma;le même;samma (femininum: la même)
+samma;le même {le même, la même};samma
 ungefar;environ
 nastan;presque
 tillrackligt;assez
 for;trop
 tillsammans;ensemble
-ensam;seul;ensam, själv (femininum: seule)
+ensam;seul {seul, seule};ensam, själv
 
 # --- prepositioner ---
 i;dans
@@ -50,7 +50,7 @@ hos;chez
 pa;sur;på, ovanpå
 med;avec
 till;jusqu'à;till, fram till, ända till
-fran;de;från, av (också ägande: la valise de Tom)
+fran;de;från, av (också ägande)
 utan;sans
 for-2;pour
 om-2;à propos de;om, angående
@@ -74,7 +74,7 @@ till-vanster;à gauche
 rakt-fram;tout droit
 tillbaka;en arrière;bakåt, tillbaka (om riktning)
 framat;en avant
-nara;près;nära (près de la gare = nära stationen)
+nara;près;nära
 langt-bort;loin
 uppe;en haut
 nere;en bas
@@ -87,17 +87,17 @@ ingenstans;nulle part
 nagonstans;quelque part
 
 # --- min, din, den här ---
-min;mon;min (femininum: ma, plural: mes)
-din;ton;din (femininum: ta, plural: tes)
-hans;son;hans, hennes, sin (femininum: sa, plural: ses)
+min;mon {mon, ma, mes};min
+din;ton {ton, ta, tes};din
+hans;son {son, sa, ses};hans, hennes, sin
 hennes;-
-var;notre;vår (som tillhör oss, plural: nos)
-er;votre;er, också din när man niar (plural: vos)
-deras;leur;deras (plural: leurs)
+var;notre {notre, nos};vår (som tillhör oss)
+er;votre {votre, vos};er, också din när man niar
+deras;leur {leur, leurs};deras
 sin;-
-den-har;ce;den här, den där (framför substantiv, femininum: cette, plural: ces)
-den-dar;celui-là;den där (när man pekar, femininum: celle-là)
-sadan;comme ça;sådan, så där (un sac comme ça = en sådan väska)
+den-har;ce {ce, cette, ces};den här, den där (framför substantiv)
+den-dar;celui-là {celui-là, celle-là};den där (när man pekar)
+sadan;comme ça;sådan, så där
 
 # --- sätt ---
 daligt;mal
@@ -111,7 +111,7 @@ vanligtvis;d'habitude
 plotsligt;tout à coup
 antligen;enfin
 tyvarr;malheureusement
-behovs;avoir besoin de;att behöva (j'ai besoin de … = jag behöver …)
+behovs;avoir besoin de;att behöva
 
 # --- fraser ---
 f-jag-ocksa;Moi aussi.
@@ -126,10 +126,10 @@ f-jag-ar-hemma;Je suis à la maison.
 f-ar-det-har-ditt;C'est à toi?
 
 # --- lokalt: småord som franskan har och svenskan saknar, utfyllnadsord ---
-+;à;i, på, till (à Paris, à la gare, à midi);1;o
-+;en;i, på, med (en France, en été, en train);1;o
++;à;i, på, till;1;o
++;en;i, på, med;1;o
 +;devant;framför;1;o
-+;y;dit, där (j'y vais = jag går dit);2;o
++;y;dit, där;2;o
 +;voilà;här är, varsågod, så där ja;1;o
 +;quand même;ändå, i alla fall;2;f
 +;en fait;faktiskt, egentligen;2;f

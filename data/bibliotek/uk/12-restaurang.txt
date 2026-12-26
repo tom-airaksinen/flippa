@@ -72,28 +72,28 @@ servett;серветка
 # --- fraser ---
 f-ett-bord-for-tva-tack;Столик на двох, будь ласка.
 f-kan-jag-fa-menyn;Можна меню, будь ласка?
-f-jag-tar;Я буду борщ.;Jag tar borsjtj. (ordagrant: jag ska ha)
+f-jag-tar;Я буду борщ.;Jag tar borsjtj.
 f-notan-tack;Рахунок, будь ласка.
 f-kan-jag-betala-med-kort;Можна оплатити карткою?
 f-smaklig-maltid;Смачного!
 f-det-var-jattegott;Було дуже смачно.
 f-vad-rekommenderar-ni;Що ви порадите?
 f-ar-det-ledigt-har;Тут вільно?
-f-jag-ar-vegetarian;Я вегетаріанець.;Jag är vegetarian. (en kvinna säger вегетаріанка)
+f-jag-ar-vegetarian;Я вегетаріанець.;Jag är vegetarian.
 f-jag-ar-allergisk-mot;У мене алергія на горіхи.;Jag är allergisk mot nötter.
 f-utan-kott-tack;Без м'яса, будь ласка.
 f-en-ol-till-tack;Ще одне пиво, будь ласка.
 f-ata-har-eller-ta-med;Тут чи з собою?
 f-jag-tar-med-det;З собою, будь ласка.
 f-vi-vill-betala-var-for;Ми хочемо заплатити окремо.
-f-det-har-har-jag-inte;Я цього не замовляв.;Det här har jag inte beställt. (en kvinna säger замовляла)
+f-det-har-har-jag-inte;Я цього не замовляв.;Det här har jag inte beställt.
 f-behall-vaxeln;Решти не треба.
 f-har-ni-en-meny-pa;У вас є меню англійською?
 
 # --- lokalt: ukrainska rätter och skålar ---
 +;борщ;borsjtj (rödbetssoppa, nationalrätten);1
 +;вареники;varenyky (kokta degknyten med fyllning: potatis, kål, körsbär);1
-+;Будьмо!;Skål! (ordagrant: låt oss vara);1
++;Будьмо!;Skål!;1
 +;сало;späck (saltat, äts på bröd);2
 +;деруни;raggmunkar;2
 +;голубці;kåldolmar;2
@@ -103,6 +103,6 @@ f-har-ni-en-meny-pa;У вас є меню англійською?
 +;котлета по-київськи;kyckling Kyiv;3
 +;холодець;kött i aladåb;3
 +;узвар;dryck på torkad frukt;3
-+;горілка;vodka (ukrainsk: horilka);2
++;горілка;vodka (ukrainsk);2
 +;квас;kvass (läsk av jäst bröd);3
 +;За здоров'я!;Skål!, För hälsan!;3

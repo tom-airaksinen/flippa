@@ -18,8 +18,8 @@ barn;el niño;barn, pojke
 barn-2;los niños
 man;el hombre
 make;el marido
-kvinna;la mujer;kvinna (också: fru, mi mujer = min fru)
-fru;la esposa;fru, hustru (något formellare än mi mujer)
+kvinna;la mujer;kvinna (också: fru)
+fru;la esposa;fru, hustru (formellt)
 kille;el chico
 pojkvan;el novio;pojkvän (också: brudgum)
 tjej;la chica
@@ -45,7 +45,7 @@ chef;el jefe
 kontor;la oficina
 foretag;la empresa
 lon;el sueldo
-arbetslos;en paro;arbetslös (estoy en paro = jag är arbetslös)
+arbetslos;en paro;arbetslös
 pension;la jubilación;pension (att vara pensionerad)
 erfarenhet;la experiencia
 tjana;cobrar;att få lön, tjäna (också: att ta betalt)
@@ -95,10 +95,10 @@ f-det-har-ar-min-fru;Esta es mi mujer.
 f-var-jobbar-du;¿Dónde trabajas?
 f-jag-studerar;Estudio español.;Jag studerar spanska.
 f-har-du-syskon;¿Tienes hermanos?
-f-jag-ar-gift;Estoy casado.;Jag är gift. (en kvinna säger casada)
-f-jag-ar-ingenjor;Soy ingeniero.;Jag är ingenjör. (en kvinna säger ingeniera)
+f-jag-ar-gift;Estoy casado.;Jag är gift.
+f-jag-ar-ingenjor;Soy ingeniero.;Jag är ingenjör.
 f-jag-ar-student;Soy estudiante.
-f-jag-ar-pensionar;Estoy jubilado.;Jag är pensionär. (en kvinna säger jubilada)
+f-jag-ar-pensionar;Estoy jubilado.;Jag är pensionär.
 f-hur-stavas-det;¿Cómo se escribe?
 f-jag-har-gjort-ett-fel;Me he equivocado.
 f-halsa-dina-foraldrar;¡Recuerdos a tus padres!

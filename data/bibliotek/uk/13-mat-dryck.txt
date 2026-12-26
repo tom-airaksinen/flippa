@@ -100,8 +100,8 @@ paj;пиріг
 pizza;піца
 
 # --- fraser ---
-f-jag-ar-hungrig;Я хочу їсти.;Jag är hungrig. (ordagrant: jag vill äta)
-f-jag-ar-torstig;Я хочу пити.;Jag är törstig. (ordagrant: jag vill dricka)
+f-jag-ar-hungrig;Я хочу їсти.;Jag är hungrig.
+f-jag-ar-torstig;Я хочу пити.;Jag är törstig.
 f-kaffe-med-mjolk-tack;Каву з молоком, будь ласка.
 f-ett-glas-vatten-tack;Склянку води, будь ласка.
 f-te-utan-socker;Чай без цукру.
@@ -109,7 +109,7 @@ f-vad-ar-det-har-for;Що це таке?
 f-jag-ater-inte-kott;Я не їм м'яса.
 f-ar-det-starkt;Це гостре?
 f-vill-du-ha-mer;Хочеш ще?
-f-tack-jag-ar-matt;Дякую, я наївся.;Tack, jag är mätt. (en kvinna säger наїлася)
+f-tack-jag-ar-matt;Дякую, я наївся.;Tack, jag är mätt.
 f-ett-halvt-kilo-tomater-tack;Пів кіло помідорів, будь ласка.
 
 # --- lokalt: ukrainska råvaror ---

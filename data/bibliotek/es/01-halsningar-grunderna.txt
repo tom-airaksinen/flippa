@@ -12,7 +12,7 @@ hej-da;adiós
 hej-da-2;hasta luego;hej då, vi ses (det vanligaste avskedet)
 vi-ses;nos vemos
 vi-ses-i-morgon;hasta mañana
-valkommen;bienvenido;välkommen (till en kvinna: bienvenida)
+valkommen;bienvenido {bienvenido, bienvenida};välkommen
 ha-det-bra;que te vaya bien
 lycka-till;buena suerte
 
@@ -38,7 +38,7 @@ efternamn;el apellido
 f-vad-heter-du;¿Cómo te llamas?
 f-vad-heter-ni;¿Cómo se llama usted?
 f-jag-heter;Me llamo Anna.;Jag heter Anna.
-f-trevligt-att-traffas;Encantado.;Trevligt att träffas. (en kvinna säger encantada)
+f-trevligt-att-traffas;Encantado.;Trevligt att träffas.
 f-hur-ar-laget;¿Qué tal?
 f-bra-tack;Bien, gracias.
 f-och-du;¿Y tú?
@@ -59,7 +59,7 @@ jag;yo
 du;tú
 han;él
 hon;ella
-det;lo;det, den (som objekt: lo sé = jag vet det)
+det;lo;det, den (som objekt)
 vi;nosotros
 ni;vosotros;ni (flera, till personer man duar)
 de;ellos
@@ -79,7 +79,7 @@ vems;de quién
 # --- förstå varandra ---
 tala;hablar
 forsta;entender
-veta;saber;att veta, kunna (ha lärt sig: sé nadar = jag kan simma)
+veta;saber;att veta, kunna (ha lärt sig)
 vilja;querer;att vilja (också: att tycka om, älska någon)
 ha;tener
 sprak;el idioma
@@ -113,8 +113,8 @@ f-kan-ni-skriva-det;¿Me lo puede escribir?
 +;vale;okej, visst (hörs i varannan mening i Spanien);1;o
 +;usted;ni (artigt till en person, verbet står i tredje person);1;o
 +;ustedes;ni (artigt till flera);2;o
-+;el señor;herre, herr (tilltal utan artikel: señor García);2;s
-+;la señora;dam, fru (tilltal utan artikel: señora García);2;s
++;el señor;herre, herr;2;s
++;la señora;dam, fru;2;s
 +;¿Cómo estás?;Hur mår du?, Hur har du det?;1;f
 +;hasta pronto;vi ses snart;2;f
 +;a lo mejor;kanske (vardagligt);2;f

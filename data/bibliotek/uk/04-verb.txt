@@ -92,7 +92,7 @@ tvatta;мити
 kla-pa-sig;одягатися
 alska;любити
 alska-v;кохати
-falla-i-smaken;подобатися;att falla i smaken (мені подобається = jag gillar)
+falla-i-smaken;подобатися;att falla i smaken
 kunna;могти
 kunna-v;вміти
 vara-tvungen;мусити
@@ -122,12 +122,12 @@ f-kom-hit;Іди сюди!
 f-titta;Дивись!
 f-jag-vill-sova;Я хочу спати.
 f-jag-minns-inte;Я не пам'ятаю.
-f-jag-har-glomt;Я забув.;Jag har glömt. (en kvinna säger забула)
+f-jag-har-glomt;Я забув.;Jag har glömt.
 f-jag-alskar-dig;Я тебе кохаю.
 
 # --- lokalt: uppmaningar och vändningar ---
 +;Можна?;Får jag?, Går det bra? (när man vill förbi, sätta sig eller komma in);1
-+;давай;kom igen, vi gör det (давай підемо = kom så går vi);2
++;давай;kom igen, vi gör det;2
 +;давайте;kom igen, låt oss (till flera eller till någon man niar);2
 +;Не треба.;Det behövs inte., Låt bli.;2
 +;йти пішки;att gå till fots;2

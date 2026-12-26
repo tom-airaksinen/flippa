@@ -34,7 +34,7 @@ nittio;novanta
 hundra;cento
 tvahundra;duecento
 femhundra;cinquecento
-tusen;mille;tusen (två tusen: duemila)
+tusen;mille;tusen
 miljon;il milione {un milione, due milioni}
 tal;il numero;tal, siffra, nummer
 forsta;primo
@@ -50,13 +50,13 @@ dag;il giorno
 vecka;la settimana
 manad;il mese
 ar;l'anno (m)
-mandag;lunedì;måndag (il lunedì: på måndagar)
+mandag;lunedì;måndag
 tisdag;martedì
 onsdag;mercoledì
 torsdag;giovedì
 fredag;venerdì
 lordag;sabato
-sondag;domenica;söndag (la domenica: på söndagar)
+sondag;domenica;söndag
 helg;il fine settimana
 arbetsdag;il giorno feriale
 helgdag;la festa
@@ -71,7 +71,7 @@ tidigt;presto;tidigt (också: snart, fort)
 sent;tardi
 snart;tra poco;snart, om en liten stund
 alltid;sempre
-aldrig;mai;aldrig (i en mening: non … mai)
+aldrig;mai;aldrig
 ofta;spesso
 ibland;a volte
 sallan;raramente
@@ -94,7 +94,7 @@ timme;l'ora (f)
 minut;il minuto
 sekund;il secondo
 klocka;l'orologio (m)
-kvart;il quarto;kvart, fjärdedel (un quarto d'ora: en kvart)
+kvart;il quarto;kvart, fjärdedel
 en-halvtimme;mezz'ora
 
 # --- månader och årstider ---
@@ -122,10 +122,10 @@ lov;le vacanze scolastiche;skollov
 f-vad-ar-klockan;Che ore sono?
 f-klockan-ar-tre;Sono le tre.
 f-klockan-fem;Alle cinque.
-f-halv-fyra;Le tre e mezza.;Halv fyra. (ordagrant: tre och en halv)
+f-halv-fyra;Le tre e mezza.;Halv fyra.
 f-vilken-dag-ar-det-idag;Che giorno è oggi?
 f-idag-ar-det-mandag;Oggi è lunedì.
-f-vilket-datum-ar-det-idag;Quanti ne abbiamo oggi?;Vilket datum är det idag? (ordagrant: hur många har vi idag?)
+f-vilket-datum-ar-det-idag;Quanti ne abbiamo oggi?;Vilket datum är det idag?
 f-pa-mandag;Arrivo lunedì.;Jag kommer på måndag. (ingen preposition före dagen)
 f-om-en-timme;Tra un'ora.
 f-for-en-vecka-sedan;Una settimana fa.
@@ -142,6 +142,6 @@ forra-aret;l'anno scorso
 +;È l'una.;Klockan är ett.;2;f
 +;Sono le tre meno un quarto.;Klockan är kvart i tre.;2;f
 +;la mezzanotte {a mezzanotte};midnatt;3;s
-+;le ferie;semester, ledighet från jobbet (Buone ferie!);2;s
++;le ferie;semester, ledighet från jobbet;2;s
 +;Ferragosto;den 15 augusti, helgdagen då hela Italien har semester;2;o
-+;fare il ponte;att ta klämdag (ordagrant: göra bron);3;f
++;fare il ponte;att ta klämdag;3;f

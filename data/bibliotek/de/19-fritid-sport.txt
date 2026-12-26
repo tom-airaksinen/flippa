@@ -81,10 +81,10 @@ f-vilket-lag-haller-du-pa;Für welchen Verein bist du?
 # --- lokalt ---
 +;die Bundesliga;Bundesliga (högsta fotbollsserien);2;s
 +;das Tor;mål (i fotboll, också: port);2;s
-+;der Feierabend;ledig kväll efter jobbet (Schönen Feierabend! säger man när någon går hem);2;s
++;der Feierabend;ledig kväll efter jobbet;2;s
 +;der Stammtisch;stambord, fast träff på krogen;3;s
 +;das Volksfest;folkfest med tivoli och öltält;3;s
-+;der Karneval;karneval (i Rhenlandet, i söder heter det Fasching);3;s
++;der Karneval;karneval;3;s
 +;der Schlager;schlager (tysk populärmusik);3;s
 +;der Tatort;Tatort (deckarserien som halva landet ser på söndagskvällen);3;s
 +;der Skat {der Skat, kein Plural};skat (kortspel för tre);3;s

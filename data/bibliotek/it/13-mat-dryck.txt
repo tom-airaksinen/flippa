@@ -90,7 +90,7 @@ bakelse;il pasticcino
 choklad;il cioccolato
 godis;la caramella
 kakor;i biscotti
-bulle;il cornetto;söt giffel till frukosten (Italiens bulle, i norr la brioche)
+bulle;il cornetto;söt giffel till frukosten (Italiens bulle)
 paj;la crostata;paj (söt, med sylt eller frukt)
 pizza;la pizza
 
@@ -104,7 +104,7 @@ f-vad-ar-det-har-for;E questo che cos'è?
 f-jag-ater-inte-kott;Non mangio carne.
 f-ar-det-starkt;È piccante?
 f-vill-du-ha-mer;Ne vuoi ancora?
-f-tack-jag-ar-matt;Grazie, sono pieno.;Tack, jag är mätt. (en kvinna säger piena)
+f-tack-jag-ar-matt;Grazie, sono pieno.;Tack, jag är mätt.
 f-ett-halvt-kilo-tomater-tack;Mezzo chilo di pomodori, per favore.
 
 # --- lokalt: det italienska vardagsköket ---

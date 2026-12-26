@@ -16,7 +16,7 @@ byggnad;el edificio
 park;el parque
 bank;el banco;bank (också: bänk)
 bankomat;el cajero automático
-post;Correos;posten, postkontor (gula skyltar, sägs utan artikel: voy a Correos)
+post;Correos;posten, postkontor
 bibliotek;la biblioteca
 gathorn;la esquina
 by;el pueblo;by, småstad (också: folk)
@@ -56,7 +56,7 @@ oppettider;el horario de apertura
 stangt;-
 oppet;-
 foto;la foto
-fotografera;sacar fotos;att fotografera, ta bilder (också: hacer fotos)
+fotografera;sacar fotos;att fotografera, ta bilder
 souvenir;el recuerdo;souvenir (också: minne)
 vykort;la postal
 fontan;la fuente;fontän (också: källa)
@@ -67,10 +67,10 @@ promenera;pasear
 promenad;el paseo;promenad (också: strandpromenad, esplanad)
 
 # --- väderstreck ---
-norr;el norte {al norte de};norr (al norte de = norr om)
-soder;el sur {al sur de};söder (al sur de = söder om)
-oster;el este {al este de};öster (al este de = öster om)
-vaster;el oeste {al oeste de};väster (al oeste de = väster om)
+norr;el norte {al norte de};norr
+soder;el sur {al sur de};söder
+oster;el este {al este de};öster
+vaster;el oeste {al oeste de};väster
 
 # --- fraser ---
 f-var-ligger;¿Dónde está la Plaza Mayor?;Var ligger Plaza Mayor?
@@ -96,7 +96,7 @@ f-finns-det-studentrabatt;¿Hay descuento para estudiantes?
 +;la oficina de turismo;turistbyrå;1;s
 +;el plano;stadskarta, tunnelbanekarta;2;s
 +;el alcázar;alcázar (morisk borg eller kungapalats, till exempel i Sevilla);2;s
-+;la mezquita;moské (Mezquitan i Córdoba är i dag katedral);2;s
++;la mezquita;moské;2;s
 +;la judería;de gamla judiska kvarteren (till exempel i Córdoba och Toledo);3;s
 +;la plaza de toros;tjurfäktningsarena;3;s
 +;la estatua;staty;2;s

@@ -74,8 +74,8 @@ f-smaklig-maltid;Buon appetito!
 f-det-var-jattegott;Era buonissimo.
 f-vad-rekommenderar-ni;Che cosa mi consiglia?
 f-ar-det-ledigt-har;Qui è libero?
-f-jag-ar-vegetarian;Sono vegetariano.;Jag är vegetarian. (en kvinna säger vegetariana)
-f-jag-ar-allergisk-mot;Sono allergico alle noci.;Jag är allergisk mot nötter. (en kvinna säger allergica)
+f-jag-ar-vegetarian;Sono vegetariano.;Jag är vegetarian.
+f-jag-ar-allergisk-mot;Sono allergico alle noci.;Jag är allergisk mot nötter.
 f-utan-kott-tack;Senza carne, per favore.
 f-en-ol-till-tack;Un'altra birra, per favore.
 f-ata-har-eller-ta-med;Da mangiare qui o da portare via?

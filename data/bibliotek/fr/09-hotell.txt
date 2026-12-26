@@ -38,7 +38,7 @@ tval;le savon
 schampo;le shampooing
 hartork;le sèche-cheveux
 varmvatten;l'eau chaude (f)
-luftkonditionering;la climatisation;luftkonditionering (i tal: la clim)
+luftkonditionering;la climatisation;luftkonditionering
 uppvarmning;le chauffage
 balkong;le balcon
 utsikt;la vue
@@ -79,7 +79,7 @@ f-vack-mig-klockan-sju-tack;Vous pouvez me réveiller à sept heures, s'il vous 
 +;la chambre d'hôtes;rum med frukost hemma hos någon (franskt bed and breakfast);2;f
 +;le gîte;stuga eller lägenhet att hyra på landet;2;s
 +;le traversin;lång rullkudde (ligger ofta i franska hotellsängar);3;s
-+;le rez-de-chaussée;bottenvåning (le premier étage ligger en trappa upp);1;s
++;le rez-de-chaussée;bottenvåning;1;s
 +;la demi-pension;halvpension (frukost och middag ingår);3;s
 +;la taxe de séjour;turistskatt per natt (läggs på rumspriset);2;f
 +;complet;fullbelagt (på skylt);2;o

@@ -14,7 +14,7 @@ dotter;la figlia
 bror;il fratello
 syster;la sorella
 barn;il bambino;barn, pojke (ett litet barn)
-barn-2;i bambini;barn (flera barn, ens egna barn heter i figli)
+barn-2;i bambini;barn (flera barn)
 man;l'uomo (m) {un uomo, due uomini}
 make;il marito
 kvinna;la donna
@@ -94,9 +94,9 @@ f-det-har-ar-min-fru;Questa è mia moglie.
 f-var-jobbar-du;Dove lavori?
 f-jag-studerar;Studio italiano.;Jag studerar italienska.
 f-har-du-syskon;Hai fratelli o sorelle?
-f-jag-ar-gift;Sono sposato.;Jag är gift. (en kvinna säger sposata)
+f-jag-ar-gift;Sono sposato.;Jag är gift.
 f-jag-ar-ingenjor;Sono ingegnere.
-f-jag-ar-student;Sono studente.;Jag är student. (en kvinna säger studentessa)
+f-jag-ar-student;Sono studente.;Jag är student.
 f-jag-ar-pensionar;Sono in pensione.
 f-hur-stavas-det;Come si scrive?
 f-jag-har-gjort-ett-fel;Ho fatto un errore.

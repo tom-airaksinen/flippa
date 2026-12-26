@@ -18,7 +18,7 @@ barn-2;les enfants (m pl.)
 man;l'homme (m);man
 make;le mari
 kvinna;la femme;kvinna (också: fru)
-fru;l'épouse (f);hustru, maka (i tal oftast: ma femme)
+fru;l'épouse (f);hustru, maka
 kille;le mec;kille (vardagligt)
 pojkvan;le copain;pojkvän (också: kompis)
 tjej;la jeune fille;tjej, ung kvinna
@@ -31,7 +31,7 @@ barnbarn;le petit-fils;barnbarn (pojke), sonson, dotterson
 morbror;l'oncle (m)
 moster;la tante
 kusin;le cousin
-slakting;le parent;släkting (les parents = föräldrar, men också släktingar)
+slakting;le parent;släkting
 brollop;le mariage
 franskild;divorcé
 leksak;le jouet
@@ -94,9 +94,9 @@ f-det-har-ar-min-fru;C'est ma femme.
 f-var-jobbar-du;Tu travailles où?
 f-jag-studerar;J'étudie le français.;Jag studerar franska.
 f-har-du-syskon;Tu as des frères et sœurs?
-f-jag-ar-gift;Je suis marié.;Jag är gift. (en kvinna skriver mariée)
+f-jag-ar-gift;Je suis marié.;Jag är gift.
 f-jag-ar-ingenjor;Je suis ingénieur.
-f-jag-ar-student;Je suis étudiant.;Jag är student. (en kvinna säger étudiante)
+f-jag-ar-student;Je suis étudiant.;Jag är student.
 f-jag-ar-pensionar;Je suis à la retraite.
 f-hur-stavas-det;Ça s'écrit comment?
 f-jag-har-gjort-ett-fel;J'ai fait une erreur.
@@ -111,6 +111,6 @@ f-vilken-klass-gar-du-i;Tu es en quelle classe?
 +;la crèche;förskola för de minsta (0–3 år);3;s
 +;le collège;högstadium (11–15 år);2;s
 +;le lycée;gymnasium (15–18 år);2;s
-+;le bac;studentexamen (le baccalauréat);3;s
-+;le prof;lärare (vardagligt, en kvinna: la prof);2;s
-+;métro, boulot, dodo;ekorrhjulet (ordagrant: tunnelbana, jobb, sova);3;f
++;le bac;studentexamen;3;s
++;le prof;lärare (vardagligt);2;s
++;métro, boulot, dodo;ekorrhjulet;3;f

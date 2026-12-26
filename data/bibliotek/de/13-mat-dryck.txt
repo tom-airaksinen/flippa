@@ -43,7 +43,7 @@ tomat;die Tomate
 gurka;die Gurke
 lok;die Zwiebel
 vitlok;der Knoblauch
-morot;die Möhre;morot (i söder: die Karotte)
+morot;die Möhre;morot
 kal;der Kohl {der Kohl, kein Plural}
 rodbeta;die Rote Bete {die Rote Bete, die Roten Beten}
 svamp;der Pilz
@@ -91,7 +91,7 @@ choklad;die Schokolade
 godis;die Süßigkeiten (pl.);godis
 kakor;der Keks;kaka, småkaka
 bulle;das Brötchen;fralla, småfranska
-paj;der Kuchen;kaka, paj (mjuk kaka, Apfelkuchen är äppelpaj)
+paj;der Kuchen;kaka, paj (mjuk kaka)
 pizza;die Pizza
 
 # --- fraser ---

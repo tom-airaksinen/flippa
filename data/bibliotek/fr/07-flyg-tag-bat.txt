@@ -4,7 +4,7 @@
 
 # --- resa i allmänhet ---
 resa;le voyage
-tur;le tour;tur, runda (faire un tour = ta en sväng)
+tur;le tour;tur, runda
 resa-v;voyager
 biljett;le billet;biljett (tåg, flyg, inträde)
 enkelbiljett;l'aller simple (m)
@@ -38,7 +38,7 @@ stiga-av;descendre {être};att stiga av (också: gå ner)
 ingang;l'entrée (f);ingång, entré (också: förrätt)
 utgang;la sortie
 kassa;le guichet
-ko;la queue;kö (faire la queue = stå i kö), också: svans
+ko;la queue;kö (också: svans)
 upplysning;les renseignements (m pl.)
 grans;la frontière
 tull;la douane
@@ -49,14 +49,14 @@ tag;le train
 jarnvagsstation;la gare
 station;la station;station (tunnelbana, spårvagn)
 perrong;le quai;perrong (också: kaj)
-spar;la voie;spår (voie 5 = spår 5)
-vagn;le wagon;vagn (på biljetten står det voiture)
+spar;la voie;spår
+vagn;le wagon;vagn
 kupe;le compartiment
 sovvagn;le wagon-lit
 restaurangvagn;le wagon-restaurant
 tagvard;le contrôleur;tågvärd, konduktör, kontrollant
 nattag;le train de nuit
-snabbtag;le TGV;snabbtåg (train à grande vitesse)
+snabbtag;le TGV;snabbtåg
 tunnelbana;le métro
 jarnvag;le chemin de fer
 nasta-station;la prochaine station;nästa station (i tunnelbanan)
@@ -77,8 +77,8 @@ sakerhetskontroll;le contrôle de sécurité
 handbagage;le bagage à main
 bagageutlamning;la livraison des bagages
 direktflyg;le vol direct
-fonsterplats;côté fenêtre;fönsterplats (une place côté fenêtre)
-gangplats;côté couloir;gångplats (une place côté couloir)
+fonsterplats;côté fenêtre;fönsterplats
+gangplats;côté couloir;gångplats
 sakerhetsbalte;la ceinture de sécurité
 start;le décollage
 landning;l'atterrissage (m)
@@ -120,7 +120,7 @@ f-hur-lang-tid;Combien de temps dure le trajet?
 
 # --- lokalt: franska tåg och det man möter på stationen ---
 +;la SNCF;franska statens järnvägar;1;f
-+;le TER;regionaltåg (train express régional);2;f
++;le TER;regionaltåg;2;f
 +;le RER;pendeltåg i Parisregionen;2;f
 +;la couchette;liggplats på nattåg;3;s
 +;composter;att stämpla pappersbiljetten före påstigning;3;v

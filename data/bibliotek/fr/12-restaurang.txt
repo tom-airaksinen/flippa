@@ -28,7 +28,7 @@ ata-middag;dîner
 
 # --- rätter och tillagning ---
 ratt;le plat
-forratt;les entrées (f pl.);förrätter (rubrik på menyn, l'entrée betyder också ingång)
+forratt;les entrées (f pl.);förrätter (rubrik på menyn)
 varmratt;le plat principal
 efterratt;le dessert
 soppa;la soupe
@@ -49,7 +49,7 @@ sur;acide
 bitter;amer
 stark;épicé;stark, kryddstark (om mat)
 hungrig;avoir faim;att vara hungrig
-matt;rassasié;mätt (i tal hellre: je n'ai plus faim)
+matt;rassasié;mätt
 vegetarisk;végétarien
 allergi;l'allergie (f)
 
@@ -74,7 +74,7 @@ f-smaklig-maltid;Bon appétit!
 f-det-var-jattegott;C'était très bon.
 f-vad-rekommenderar-ni;Qu'est-ce que vous me conseillez?
 f-ar-det-ledigt-har;C'est libre, ici?
-f-jag-ar-vegetarian;Je suis végétarien.;Jag är vegetarian. (en kvinna säger végétarienne)
+f-jag-ar-vegetarian;Je suis végétarien.;Jag är vegetarian.
 f-jag-ar-allergisk-mot;Je suis allergique aux fruits à coque.;Jag är allergisk mot nötter.
 f-utan-kott-tack;Sans viande, s'il vous plaît.
 f-en-ol-till-tack;Une autre bière, s'il vous plaît.

@@ -28,7 +28,7 @@ forsening;el retraso
 bli-forsenad;llegar tarde
 installd;cancelado
 vanta;-
-aka;ir en tren;att åka tåg (ir en + färdmedel: ir en coche, ir en avión)
+aka;ir en tren;att åka tåg
 komma-fram;llegar
 avga;salir;att avgå, ge sig av (också: att gå ut)
 byta;hacer transbordo
@@ -121,9 +121,9 @@ f-hur-lang-tid;¿Cuánto dura el viaje?
 # --- lokalt: spanska tåg och det som ropas ut ---
 +;Renfe;Renfe (det statliga tågbolaget);2;s
 +;el AVE {un AVE, dos AVE};AVE (höghastighetståget, Madrid–Sevilla på två och en halv timme);2;s
-+;el cercanías;pendeltåg (lokaltågen kring storstäderna, skyltas Cercanías);2;s
++;el cercanías;pendeltåg;2;s
 +;la clase turista;ekonomiklass, andra klass;3;s
 +;la escala;mellanlandning;2;s
 +;facturar;att checka in (bagage);2;v
-+;con destino a;med destination, mot (i utrop: tren con destino a Madrid);3;f
++;con destino a;med destination, mot (i utrop);3;f
 +;procedente de;från, ankommande från (i utrop och på tavlor);3;f

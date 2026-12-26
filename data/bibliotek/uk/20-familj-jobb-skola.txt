@@ -99,12 +99,12 @@ f-det-har-ar-min-fru;Це моя дружина.
 f-var-jobbar-du;Де ти працюєш?
 f-jag-studerar;Я вивчаю українську.;Jag studerar ukrainska.
 f-har-du-syskon;У тебе є брати чи сестри?
-f-jag-ar-gift;Я одружений.;Jag är gift. (en kvinna säger заміжня)
+f-jag-ar-gift;Я одружений.;Jag är gift.
 f-jag-ar-ingenjor;Я інженер.
-f-jag-ar-student;Я студент.;Jag är student. (en kvinna säger студентка)
+f-jag-ar-student;Я студент.;Jag är student.
 f-jag-ar-pensionar;Я на пенсії.
 f-hur-stavas-det;Як це пишеться?
-f-jag-har-gjort-ett-fel;Я зробив помилку.;Jag har gjort ett fel. (en kvinna säger зробила)
+f-jag-har-gjort-ett-fel;Я зробив помилку.;Jag har gjort ett fel.
 f-halsa-dina-foraldrar;Передавай привіт батькам!
 f-vilken-klass-gar-du-i;У якому ти класі?
 
@@ -113,7 +113,7 @@ f-vilken-klass-gar-du-i;У якому ти класі?
 +;кума;gudmor till ens barn, eller mor till ens gudbarn;3
 +;хрещена;gudmor;3
 +;волонтер;volontär (mycket vanligt ord sedan 2014);2
-+;ЗСУ;Ukrainas försvarsmakt (Збройні сили України);2
++;ЗСУ;Ukrainas försvarsmakt (förkortning);2
 +;захисник;försvarare (hederstitel för soldater);3
 +;садочок;dagis (vardagligt);3
 +;ліцей;gymnasieskola;3

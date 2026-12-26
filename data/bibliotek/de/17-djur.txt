@@ -88,5 +88,5 @@ f-jag-tycker-om-djur;Ich mag Tiere.
 +;der Dackel;tax;3;s
 +;der Schäferhund;schäfer;3;s
 +;der Marienkäfer;nyckelpiga;3;s
-+;der Spatz;gråsparv (också smeknamn: mein Spatz = min lilla vän);3;s
++;der Spatz;gråsparv (också smeknamn);3;s
 +;Der tut nichts.;Han gör inget. (säger hundägaren);3;f

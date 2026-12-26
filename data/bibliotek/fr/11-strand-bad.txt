@@ -52,7 +52,7 @@ aventyrsbad;le parc aquatique
 # --- fraser ---
 f-var-ligger-narmaste-strand;Où est la plage la plus proche?
 f-kan-man-bada-har;On peut se baigner ici?
-f-ar-vattnet-varmt;L'eau est bonne?;Är vattnet varmt? (ordagrant: är vattnet bra?)
+f-ar-vattnet-varmt;L'eau est bonne?;Är vattnet varmt?
 f-vattnet-ar-kallt;L'eau est froide.
 f-vad-kostar-en-solstol;Combien coûte un transat?
 f-ar-det-djupt-har;C'est profond ici?
@@ -66,7 +66,7 @@ f-jag-har-brant-mig-i;J'ai pris un coup de soleil.
 +;la Méditerranée;Medelhavet;2;s
 +;l'Atlantique (m);Atlanten;2;s
 +;la Côte d'Azur;Franska rivieran;2;s
-+;la marée;tidvatten (marée haute = flod, marée basse = ebb);2;s
++;la marée;tidvatten;2;s
 +;la baignade surveillée;bevakat bad (skylt);3;s
 +;le drapeau rouge;röd flagg (badförbud);3;s
 +;la falaise;brant klippa mot havet (som i Normandie);3;s

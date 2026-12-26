@@ -112,4 +112,4 @@ f-ratt-det-stammer;Das stimmt.
 +;schick;snygg, elegant;3;a
 +;dreckig;skitig (vardagligt);3;a
 +;Schwarz-Rot-Gold;svart, rött, guld (tyska flaggans färger);3;f
-+;blau sein;att vara full (ordagrant: vara blå);3;f
++;blau sein;att vara full;3;f

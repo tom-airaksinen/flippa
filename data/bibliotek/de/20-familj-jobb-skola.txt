@@ -20,17 +20,17 @@ make;der Ehemann
 kvinna;die Frau;kvinna (också: fru)
 fru;die Ehefrau
 kille;der Typ;kille (vardagligt)
-pojkvan;der feste Freund;pojkvän (oftast bara mein Freund)
+pojkvan;der feste Freund;pojkvän
 tjej;das Mädel {das Mädel, die Mädels};tjej (vardagligt)
-flickvan;die feste Freundin;flickvän (oftast bara meine Freundin)
+flickvan;die feste Freundin;flickvän
 pojke;der Junge
 flicka;das Mädchen
 mormor;die Oma
 morfar;der Opa
-barnbarn;der Enkel;barnbarn (pojke, flicka: die Enkelin)
+barnbarn;der Enkel;barnbarn (pojke)
 morbror;der Onkel
 moster;die Tante
-kusin;der Cousin;kusin (pojke, flicka: die Cousine)
+kusin;der Cousin;kusin (pojke)
 slakting;der Verwandte {der Verwandte, die Verwandten · ein Verwandter}
 brollop;die Hochzeit
 franskild;geschieden
@@ -71,7 +71,7 @@ prov;die Prüfung
 betyg;die Note
 laxa;die Hausaufgabe
 skrivhafte;das Heft
-penna;der Kugelschreiber;kulspetspenna (vardagligt: der Kuli)
+penna;der Kugelschreiber;kulspetspenna
 blyertspenna;der Bleistift
 larobok;das Lehrbuch
 ordbok;das Wörterbuch
@@ -95,9 +95,9 @@ f-var-jobbar-du;Wo arbeitest du?
 f-jag-studerar;Ich mache einen Deutschkurs.;Jag går en tyskkurs.
 f-har-du-syskon;Hast du Geschwister?
 f-jag-ar-gift;Ich bin verheiratet.
-f-jag-ar-ingenjor;Ich bin Ingenieur.;Jag är ingenjör. (en kvinna säger Ingenieurin)
-f-jag-ar-student;Ich bin Student.;Jag är student. (en kvinna säger Studentin)
-f-jag-ar-pensionar;Ich bin Rentner.;Jag är pensionär. (en kvinna säger Rentnerin)
+f-jag-ar-ingenjor;Ich bin Ingenieur.;Jag är ingenjör.
+f-jag-ar-student;Ich bin Student.;Jag är student.
+f-jag-ar-pensionar;Ich bin Rentner.;Jag är pensionär.
 f-hur-stavas-det;Wie schreibt man das?
 f-jag-har-gjort-ett-fel;Ich habe einen Fehler gemacht.
 f-halsa-dina-foraldrar;Grüß deine Eltern von mir!
@@ -110,7 +110,7 @@ f-vilken-klass-gar-du-i;In welche Klasse gehst du?
 +;die Schwiegereltern (pl.);svärföräldrar;3;s
 +;zählen;att räkna (ett, två, tre);2;v
 +;das Gymnasium;gymnasium (teoretisk skola från årskurs 5 fram till studenten);2;s
-+;das Abitur {das Abitur, kein Plural};studentexamen (kort: das Abi);2;s
++;das Abitur {das Abitur, kein Plural};studentexamen;2;s
 +;die Ausbildung;yrkesutbildning (lärlingstid på företag och yrkesskola);2;s
-+;der Azubi;lärling (kort för Auszubildender);3;s
-+;die Kita;förskola, dagis (kort för Kindertagesstätte);3;s
++;der Azubi;lärling;3;s
++;die Kita;förskola, dagis;3;s

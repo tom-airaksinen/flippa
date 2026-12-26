@@ -84,7 +84,7 @@ f-vilken-storlek-har-ni;¿Qué talla tiene?
 f-behover-ni-en-pase;¿Quiere una bolsa?;Vill ni ha en påse?
 f-kan-jag-fa-kvittot;¿Me da el recibo, por favor?
 f-hur-lange-har-ni-oppet;¿Hasta qué hora abren?
-f-kan-jag-fa-det-billigare;¿Me hace un descuento?;Kan jag få det billigare? (ordagrant: ger ni mig rabatt?)
+f-kan-jag-fa-det-billigare;¿Me hace un descuento?;Kan jag få det billigare?
 f-jag-vill-lamna-tillbaka-den;Quiero devolver esto.
 
 # --- ur det gamla paketet ---
@@ -103,7 +103,7 @@ f-jag-vill-lamna-tillbaka-den;Quiero devolver esto.
 +;¿Me da una bolsa, por favor?;Kan jag få en påse, tack?;2;f
 
 # --- lokalt ---
-+;el tique;kassakvitto (vardagligt, skrivs också ticket);2;s
++;el tique;kassakvitto (vardagligt);2;s
 +;el mercadillo;gatumarknad, loppmarknad;2;s
 +;la frutería;frukt- och gröntaffär;2;s
 +;el estanco;tobaksaffär (säljer också frimärken och resekort);3;s

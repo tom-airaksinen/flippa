@@ -3,7 +3,7 @@
 # Lokala ord: +;italienska;svenska;prio;klass
 
 # --- väder ---
-vader;il meteo;väder, väderrapport (annars il tempo, som också betyder tid)
+vader;il meteo;väder, väderrapport
 sol;il sole
 mane;la luna
 himmel;il cielo

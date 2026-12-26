@@ -24,7 +24,7 @@ kund;покупець
 inkop;покупка
 present;подарунок
 storlek;розмір
-provrum;примірювальна;provrum (på skyltar ofta примірочна)
+provrum;примірювальна;provrum
 prova;приміряти
 byte;обмін
 valutavaxling;обмін валют

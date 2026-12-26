@@ -16,8 +16,8 @@ lamna-kvar;laisser;att lämna kvar, låta vara
 stanna;s'arrêter
 springa;courir
 sta;être debout
-sitta;être assis;att sitta (en kvinna är assise)
-ligga;être allongé;att ligga (en kvinna är allongée)
+sitta;être assis;att sitta
+ligga;être allongé;att ligga
 bara;porter;att bära (också: ha på sig)
 ta-med;apporter
 falla;tomber {être}
@@ -33,7 +33,7 @@ svara;répondre
 beratta;raconter
 tanka;penser;att tänka, tro (att något är så)
 tro;croire
-minnas;se souvenir {je me souviens, nous nous souvenons · je me suis souvenu};att minnas, komma ihåg (se souvenir de …)
+minnas;se souvenir {je me souviens, nous nous souvenons · je me suis souvenu};att minnas, komma ihåg
 glomma;oublier
 lasa;lire
 skriva;écrire
@@ -55,7 +55,7 @@ halla;tenir
 oppna;ouvrir {avoir}
 stanga;fermer
 leta;chercher
-hitta;trouver;att hitta (också tycka: je trouve que … = jag tycker att …)
+hitta;trouver;att hitta (också: att tycka)
 tappa-bort;perdre
 betala;payer
 kosta;coûter {ça coûte · ça a coûté}
@@ -83,11 +83,11 @@ stiga-upp;se lever
 ata;manger
 dricka;boire
 laga-mat;cuisiner;att laga mat
-tvatta;laver;att tvätta (diska: faire la vaisselle)
+tvatta;laver;att tvätta
 kla-pa-sig;s'habiller
 alska;aimer
 alska-v;-
-falla-i-smaken;plaire;att falla i smaken (ça me plaît = jag gillar det)
+falla-i-smaken;plaire;att falla i smaken
 kunna;pouvoir
 kunna-v;-
 vara-tvungen;devoir
@@ -100,7 +100,7 @@ traffa;rencontrer
 hoppas;espérer
 vara-radd;avoir peur
 bli;devenir
-handa;se passer {il se passe · il s'est passé};att hända (Qu'est-ce qui se passe? = Vad händer?)
+handa;se passer {il se passe · il s'est passé};att hända
 roka;fumer
 
 # --- fraser ---
@@ -124,8 +124,8 @@ f-jag-alskar-dig;Je t'aime.
 +;habiter;att bo;1;v
 +;adorer;att älska, tycka väldigt mycket om (en sak, en aktivitet);2;v
 +;aller chercher;att hämta (gå och hämta);2;v
-+;profiter;att njuta av, passa på (Profitez bien! = Ha det så bra!);2;v
-+;se débrouiller;att klara sig, reda sig (Je me débrouille = jag klarar mig);3;v
++;profiter;att njuta av, passa på;2;v
++;se débrouiller;att klara sig, reda sig;3;v
 +;flâner;att flanera, strosa utan mål;3;v
 +;râler;att gnälla, klaga högljutt;3;v
 +;faire la bise;att kindpussas som hälsning;2;v

@@ -11,7 +11,7 @@ dubbelrum;das Doppelzimmer
 reception;die Rezeption
 receptionist;der Rezeptionist {der Rezeptionist, die Rezeptionisten};receptionist
 nyckel;der Schlüssel
-vaning;der Stock {im ersten Stock};våning (im ersten Stock = en trappa upp)
+vaning;der Stock {im ersten Stock};våning
 hiss;der Aufzug
 trappa;die Treppe
 korridor;der Flur
@@ -43,7 +43,7 @@ uppvarmning;die Heizung {die Heizung, die Heizungen}
 balkong;der Balkon
 utsikt;die Aussicht
 ljus;das Licht
-wifi;das WLAN;wifi (uttalas ve-lan)
+wifi;das WLAN;wifi
 losenord;das Passwort
 eluttag;die Steckdose
 laddare;das Ladegerät
@@ -78,7 +78,7 @@ f-vack-mig-klockan-sju-tack;Wecken Sie mich bitte um sieben Uhr.
 # --- lokalt: tyska boendeformer och det man möter på hotellet ---
 +;das Erdgeschoss;bottenvåning (E i hissen, första våningen ligger en trappa upp);1;s
 +;die Pension;pensionat (litet, ofta familjedrivet);2;s
-+;die Ferienwohnung;semesterlägenhet (förkortas FeWo);2;s
++;die Ferienwohnung;semesterlägenhet;2;s
 +;Zimmer frei;lediga rum (skylt);2;f
 +;der Gasthof;värdshus med rum (på landet);3;s
 +;das Hostel;hostel (enklare vandrarhem i städerna);3;s

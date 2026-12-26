@@ -35,7 +35,7 @@ sjukdom;la enfermedad
 sjuk;enfermo
 frisk;sano
 smarta;el dolor
-gora-ont;doler {me duele, me duelen · me dolió · dolido};att göra ont (me duele = jag har ont)
+gora-ont;doler {me duele, me duelen · me dolió · dolido};att göra ont
 ma;sentirse;att känna sig, må
 vara-sjuk;estar enfermo
 behandla;curar;att bota, behandla
@@ -44,7 +44,7 @@ hosta;toser
 temperatur;la temperatura
 feber;la fiebre
 hosta-2;la tos
-snuva;los mocos;snuva, snor (tengo mocos = jag är snuvig)
+snuva;los mocos;snuva, snor
 forkylning;el resfriado
 influensa;la gripe
 sar;la herida
@@ -87,9 +87,9 @@ f-jag-har-feber;Tengo fiebre.
 f-var-ligger-narmaste-apotek;¿Dónde está la farmacia más cercana?
 f-det-gor-ont-har;Me duele aquí.
 f-har-ni-nagot-mot-hosta;¿Tienen algo para la tos?
-f-jag-ar-forkyld;Estoy resfriado.;Jag är förkyld. (en kvinna säger resfriada)
+f-jag-ar-forkyld;Estoy resfriado.;Jag är förkyld.
 f-jag-mar-illa;Tengo náuseas.
-f-jag-ar-yr;Estoy mareado.;Jag är yr. (en kvinna säger mareada)
+f-jag-ar-yr;Estoy mareado.;Jag är yr.
 f-jag-ar-gravid;Estoy embarazada.
 f-hur-mar-ni;¿Cómo se encuentra?;Hur mår ni? (artigt, till en sjuk)
 f-jag-mar-redan-battre;Ya me encuentro mejor.
@@ -112,5 +112,5 @@ f-behover-jag-recept;¿Necesito receta?
 +;la farmacia de guardia;jourapotek (öppet natt och helg);2;f
 +;la insolación;solsting;2;s
 +;el ibuprofeno;ibuprofen (vanligaste värktabletten, finns på apotek);3;s
-+;la tarjeta sanitaria;sjukförsäkringskort (EU-kortet heter tarjeta sanitaria europea);3;f
++;la tarjeta sanitaria;sjukförsäkringskort;3;f
 +;¡Que se mejore!;Krya på er! (artigt);3;f

@@ -91,7 +91,7 @@ f-jag-vill-lamna-tillbaka-den;Ich möchte das zurückgeben.
 +;der Euro {der Euro, die Euros · zehn Euro};euro;1;s
 +;der Cent {der Cent, die Cents · zehn Cent};cent;2;s
 +;der Laden;affär, butik (vardagligt);2;s
-+;der Kassenbon;kassakvitto (i kassan säger man ofta bara der Bon);2;s
++;der Kassenbon;kassakvitto;2;s
 +;die Bäckerei;bageri;2;s
 +;die Drogerie;drogeri (butik för hygien, smink och hushållsartiklar);3;s
 +;der Wochenmarkt;torgmarknad (en eller två gånger i veckan);3;s
