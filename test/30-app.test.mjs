@@ -872,18 +872,33 @@ test("ett avbrutet pass är 1, ett klart är 2, och andras pass räknas inte", (
     { "2026-12-25": 1, "2026-12-24": 2, "2026-08-01": 1 });
 });
 
+test("språken följer med: från ämnet, annars gissat på namnet, okänt utelämnas", () => {
+  const { tradgardSprak } = sandlada([konstant("app.js", "LANG_GUESS"), funktion("app.js", "subjectLang"), funktion("app.js", "tradgardSprak")], {});
+  const r = (d, subject, o) => ({ d, subject, user: "tom", reviews: 3, ...o });
+  lika(tradgardSprak([r("2026-12-25", "Ukrainska"), r("2026-12-25", "Min rumänska"), r("2026-12-25", "Ukrainska"),
+    r("2026-12-24", "Huvudstäder"), r("2026-12-23", "Ukrainska", { user: "hedvig" })], "tom", [{ name: "Min rumänska ", lang: "ro-RO" }]),
+    { "2026-12-25": ["uk-UA", "ro-RO"] });
+});
+
 await testAsync("utan nät ligger dagen kvar och skickas nästa gång, sedan aldrig igen", async () => {
   const store = { "flippa-tradgard": '{"nyckel":"n","user":"tom"}' }, skickat = [];
   let nat = false;
-  const { skickaTradgard } = sandlada(["tradgardDagar", "skickaTradgard"].map((n) => funktion("app.js", n)), {
+  const { skickaTradgard } = sandlada(["tradgardDagar", "tradgardSprak", "subjectLang", "skickaTradgard"].map((n) => funktion("app.js", n)), {
+    LANG_GUESS: {}, currentUser: "tom", content: [{ name: "Ukrainska", lang: "uk-UA" }],
     TRADGARD_KEY: "flippa-tradgard", TRADGARD_URL: "https://x",
     loadLS: (k) => JSON.parse(store[k] || "{}"), lsSet: (k, v) => { store[k] = v; },
-    getStats: () => [{ d: new Date().toLocaleDateString("sv-SE"), user: "tom", reviews: 2, klar: true }],
-    fetch: async (u, o) => { if (!nat) throw new Error("offline"); skickat.push(JSON.parse(o.body).dagar); return { ok: true }; },
+    getStats: () => [{ d: new Date().toLocaleDateString("sv-SE"), user: "tom", subject: "Ukrainska", reviews: 2, klar: true }],
+    fetch: async (u, o) => { if (!nat) throw new Error("offline"); skickat.push(JSON.parse(o.body)); return { ok: true }; },
   });
   lika(await skickaTradgard(), null);
   nat = true;
   lika(await skickaTradgard(), 1);
   lika(await skickaTradgard(), 0);
   lika(skickat.length, 1);
+  lika(Object.values(skickat[0].sprak), [["uk-UA"]]);
+  // En dag som skickades före språken kompletteras en gång
+  const k = JSON.parse(store["flippa-tradgard"]); delete k.sprak; store["flippa-tradgard"] = JSON.stringify(k);
+  await skickaTradgard(); await skickaTradgard();
+  lika(skickat.length, 2);
+  lika([Object.keys(skickat[1].dagar).length, Object.keys(skickat[1].sprak).length], [0, 1]);
 });

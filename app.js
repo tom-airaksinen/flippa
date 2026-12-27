@@ -3181,8 +3181,8 @@ function commitSessionStats() {
 }
 
 // ---- Trädgården (Toms andra app) ----
-// Lämnar VILKA dagar det flippats: 1 = något svar, 2 = minst ett pass klart. Inga ord,
-// språk eller tider. Kräver en nyckel som klistras in i Inställningar, och raden
+// Lämnar VILKA dagar det flippats: 1 = något svar, 2 = minst ett pass klart, och vilka språk det
+// var (koder, till flaggorna där). Inga ord eller tider. Kräver en nyckel som klistras in i Inställningar, och raden
 // finns bara i Toms profil. Andra profilers pass på samma enhet räknas aldrig.
 const TRADGARD_KEY = "flippa-tradgard";
 const TRADGARD_URL = "https://tradgarden-halsa.tomairaksinen.workers.dev/flippa";
@@ -3194,6 +3194,17 @@ function tradgardDagar(stats, user) {
   });
   return ut;
 }
+// Passposten bär ämnets namn. Språk som inte går att slå upp eller gissa utelämnas.
+function tradgardSprak(stats, user, amnen) {
+  const ut = {};
+  stats.forEach((r) => {
+    if (!r || r.user !== user || !r.d || !(r.reviews > 0) || !r.subject) return;
+    const namn = String(r.subject).trim().toLowerCase();
+    const kod = subjectLang(amnen.find((s) => String(s.name || "").trim().toLowerCase() === namn) || { name: r.subject });
+    if (kod && !(ut[r.d] || (ut[r.d] = [])).includes(kod)) ut[r.d].push(kod);
+  });
+  return ut;
+}
 // Skickar bara det mottagaren inte redan bekräftat. Utan nät ligger det kvar i
 // statistiken och följer med nästa gång. Returnerar antal dagar, eller null vid fel.
 async function skickaTradgard() {
@@ -3202,16 +3213,19 @@ async function skickaTradgard() {
   const alla = tradgardDagar(getStats(), k.user), nya = {};
   for (const d in alla) if (alla[d] > ((k.skickat || {})[d] || 0)) nya[d] = alla[d];
   const antal = Object.keys(nya).length;
-  if (!antal && k.skickat) return 0;
+  // Bara den egna profilens ämnen säger något om språket
+  const allaSprak = tradgardSprak(getStats(), k.user, currentUser === k.user ? content : []), sprak = {};
+  for (const d in allaSprak) if (allaSprak[d].some((s) => !((k.sprak || {})[d] || []).includes(s))) sprak[d] = allaSprak[d];
+  if (!antal && !Object.keys(sprak).length && k.skickat) return 0;
   try {
     const r = await fetch(TRADGARD_URL, { method: "POST", keepalive: true,
-      headers: { Authorization: "Bearer " + k.nyckel }, body: JSON.stringify({ dagar: nya }) });
+      headers: { Authorization: "Bearer " + k.nyckel }, body: JSON.stringify({ dagar: nya, sprak }) });
     const nu = loadLS(TRADGARD_KEY);
     if (nu.nyckel !== k.nyckel) return null; // bytt eller bortkopplad under tiden
     if (!r.ok) { if (r.status === 403) lsSet(TRADGARD_KEY, JSON.stringify({ ...nu, fel: true })); return null; }
     const skickat = {};
     for (const d in alla) skickat[d] = Math.max((nu.skickat || {})[d] || 0, nya[d] || 0);
-    lsSet(TRADGARD_KEY, JSON.stringify({ nyckel: k.nyckel, user: k.user, skickat }));
+    lsSet(TRADGARD_KEY, JSON.stringify({ nyckel: k.nyckel, user: k.user, skickat, sprak: { ...nu.sprak, ...sprak } }));
     return antal;
   } catch (_) { return null; }
 }
@@ -8948,7 +8962,7 @@ function hfStartListening(resetTimer) {
 // =========================================================================
 //  PWA + start
 // =========================================================================
-const APP_VERSION = "v459";
+const APP_VERSION = "v460";
 const versionTag = $("version-tag"); // kan saknas om en gammal cachad index.html serveras
 let availableVersion = null; // version som ligger på servern, om den skiljer sig
 // Är appen sparad för offline? Går annars inte att veta förrän man står utan nät och
